@@ -50,3 +50,9 @@ Observação: o GitHub pode atrasar agendamentos e desativa workflows agendados 
 - `server.js` — Express, arquivos estáticos e health check
 - `render.yaml` — Blueprint do Render
 - `.github/workflows/keepalive.yml` — polling a cada 10 minutos
+
+## Indicativo vs. dia anterior (pedido de Ayrton em 18/12/2026)
+
+- `public/data.json` traz `previousDay` com o fechamento do dia anterior (totais e por plataforma) e `coverageNote` quando a cobertura muda. O site exibe ▲/▼/= com variação absoluta e percentual nos cartões de views/seguidores e em cada plataforma.
+- `historico-diario.json` guarda o fechamento de cada dia (a última coleta do dia é o fechamento). A cada coleta, atualize a entrada do dia atual; na virada do dia, `previousDay` passa a ser o fechamento do dia anterior registrado no histórico.
+- Se a cobertura mudar (ex.: mais vídeos medidos numa plataforma), rotule no resumo e no `coverageNote` que parte do salto é cobertura, não crescimento.
