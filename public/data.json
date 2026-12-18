@@ -17,6 +17,29 @@
     "comments": 255,
     "shares": 1316
   },
+  "previousDay": {
+    "date": "2026-12-17",
+    "label": "vs. ontem (fechamento de 17/12)",
+    "totals": {
+      "views": 83882,
+      "followers": 624
+    },
+    "platforms": {
+      "facebook": {
+        "views": 38695,
+        "followers": 102
+      },
+      "tiktok": {
+        "views": 44608,
+        "followers": 522
+      },
+      "youtube": {
+        "views": 579,
+        "followers": null
+      }
+    },
+    "coverageNote": "Parte do salto de views é cobertura: o TikTok passou de 5 para 8 vídeos medidos; não é só crescimento."
+  },
   "platforms": [
     {
       "id": "facebook",
