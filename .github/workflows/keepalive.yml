@@ -17,8 +17,8 @@ jobs:
         env:
           RENDER_URL: ${{ vars.RENDER_URL }}
         run: |
-          if [ -z "$RENDER_URL" ]; then
-            echo "Defina a variável RENDER_URL no GitHub (Settings > Secrets and variables > Actions > Variables)."
-            exit 1
-          fi
-          curl --fail --silent --show-error --max-time 90 --retry 2 --retry-delay 10 "$RENDER_URL/healthz"
+          # Fallback fixo: se a variável do repositório faltar ou estiver errada,
+          # o ping continua no endereço real em vez de falhar e deixar o Render dormir.
+          URL="${RENDER_URL:-https://no-fio-da-meada-metricas.onrender.com}"
+          URL="${URL%/}"
+          curl --fail --silent --show-error --max-time 90 --retry 3 --retry-delay 15 --retry-all-errors "$URL/healthz"
