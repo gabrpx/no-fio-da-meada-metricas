@@ -1,0 +1,51 @@
+{
+  "descricao": "Fechamento diário das métricas da No fio da Meada para o indicativo vs. dia anterior. A última coleta de cada dia é o fechamento; previousDay no data.json aponta para o fechamento do dia anterior.",
+  "dias": [
+    {
+      "date": "2026-12-17",
+      "updatedAt": "2026-12-17T20:42:00-03:00",
+      "totals": {
+        "views": 83882,
+        "followers": 624
+      },
+      "platforms": {
+        "facebook": {
+          "views": 38695,
+          "followers": 102
+        },
+        "tiktok": {
+          "views": 44608,
+          "followers": 522
+        },
+        "youtube": {
+          "views": 579,
+          "followers": null
+        }
+      },
+      "note": "Fechamento de 17/12: TikTok com 5 vídeos medidos."
+    },
+    {
+      "date": "2026-12-18",
+      "updatedAt": "2026-12-18T08:45:54-03:00",
+      "totals": {
+        "views": 111666,
+        "followers": 646
+      },
+      "platforms": {
+        "facebook": {
+          "views": 41603,
+          "followers": 111
+        },
+        "tiktok": {
+          "views": 69471,
+          "followers": 535
+        },
+        "youtube": {
+          "views": 592,
+          "followers": null
+        }
+      },
+      "note": "Coleta da manhã de 18/12 (ainda não é fechamento); TikTok com 8 vídeos medidos."
+    }
+  ]
+}
