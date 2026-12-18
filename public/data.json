@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-18T08:45:54-03:00",
+  "updatedAt": "2026-12-18T14:49:04-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Imposto: 34.300 views no Facebook e 23,7 mil no TikTok (58 mil somadas). Conta da blitz: 259 views (01h01) + repostagem 08h30 no Facebook; ainda sem vídeo no TikTok.",
+  "highlight": "Imposto: 36.807 views no Facebook e 30,2 mil no TikTok (67.007 somadas). Conta da blitz: 345 no Facebook (01h01) + 961 no TikTok (vídeo novo, 9º público); repostagem das 08h30 não aparece mais no Facebook.",
   "caveats": [
-    "Coleta de 18/12/2026 pela manhã, America/Fortaleza. Nenhum número estimado.",
-    "Views do TikTok acima de 10 mil são exibidas arredondadas pela plataforma (23,7 mil, 13,5 mil, 12,6 mil) e entram assim nas somas.",
-    "TikTok: 8 vídeos públicos medidos (antes eram 5); 1 vídeo privado fora da soma. Curtidas do perfil: 4.990.",
+    "Coleta de 18/12/2026 à tarde, America/Fortaleza. Nenhum número estimado.",
+    "Views do TikTok acima de 10 mil são exibidas arredondadas pela plataforma (30,2 mil, 13,6 mil, 12,6 mil) e entram assim nas somas.",
+    "TikTok: 9 vídeos públicos medidos (eram 8 de manhã e 5 no fechamento de 17/12); 1 vídeo privado fora da soma. Curtidas do perfil: 5.723 (soma por vídeo: 5.726).",
     "Seguidores somados: Facebook + TikTok. Inscritos do YouTube não visíveis publicamente.",
-    "YouTube: soma individual 592; total do Sobre 579 na coleta.",
+    "YouTube: soma individual 593; total do Sobre 592 na coleta. IDs dos Shorts conferidos na página pública nesta coleta.",
+    "Facebook: repostagem da conta da blitz (08h30, 4 views de manhã) não aparece mais na lista de posts da página; fora da soma.",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados)."
   ],
   "totals": {
-    "views": 111666,
-    "followers": 646,
-    "likes": 5989,
-    "comments": 255,
-    "shares": 1316
+    "views": 122094,
+    "followers": 666,
+    "likes": 6834,
+    "comments": 277,
+    "shares": 1413
   },
   "previousDay": {
     "date": "2026-12-17",
@@ -38,7 +39,7 @@
         "followers": null
       }
     },
-    "coverageNote": "Parte do salto de views é cobertura: o TikTok passou de 5 para 8 vídeos medidos; não é só crescimento."
+    "coverageNote": "Parte do salto de views é cobertura: o TikTok passou de 5 vídeos medidos no fechamento de 17/12 para 9 nesta coleta (8 de manhã + conta da blitz à tarde); não é só crescimento."
   },
   "platforms": [
     {
@@ -46,27 +47,27 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 111,
-      "views": 41603,
-      "likes": 999,
-      "comments": 52,
-      "shares": 230,
-      "note": "Últimos 28 dias: 40.952 views, 38.626 espectadores únicos, 1.739 engajamentos, 108 novos seguidores.",
+      "followers": 119,
+      "views": 44198,
+      "likes": 1108,
+      "comments": 61,
+      "shares": 260,
+      "note": "Últimos 28 dias: 40.959 views, 38.626 espectadores únicos, 1.739 engajamentos, 108 novos seguidores.",
       "videos": [
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://facebook.com/reel/1344291294556954/",
-          "views": 34300,
-          "likes": 937,
-          "comments": 50,
-          "shares": 224,
-          "saves": 49,
-          "newFollowers": 88
+          "views": 36807,
+          "likes": 1045,
+          "comments": 58,
+          "shares": 254,
+          "saves": 58,
+          "newFollowers": 95
         },
         {
           "title": "Bandeira da Paraíba/NEGO",
           "url": "https://facebook.com/reel/1198016036023798/",
-          "views": 5712,
+          "views": 5716,
           "likes": 46,
           "comments": 0,
           "shares": 3,
@@ -74,20 +75,20 @@
           "newFollowers": 13
         },
         {
-          "title": "Eleição/blitz vale-gasolina",
-          "url": "https://facebook.com/reel/1188278690359476/",
-          "views": 291,
-          "likes": 2,
-          "comments": 0,
+          "title": "Conta da blitz (01h01)",
+          "url": "https://facebook.com/reel/2373371860128124/",
+          "views": 345,
+          "likes": 6,
+          "comments": 1,
           "shares": 0,
           "saves": 0,
           "newFollowers": 0
         },
         {
-          "title": "Conta da blitz (01h01)",
-          "url": "https://facebook.com/reel/2373371860128124/",
-          "views": 259,
-          "likes": 5,
+          "title": "Eleição/blitz vale-gasolina",
+          "url": "https://facebook.com/reel/1188278690359476/",
+          "views": 291,
+          "likes": 2,
           "comments": 0,
           "shares": 0,
           "saves": 0,
@@ -126,7 +127,7 @@
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://facebook.com/reel/1412545514100260/",
-          "views": 209,
+          "views": 211,
           "likes": 2,
           "comments": 1,
           "shares": 0,
@@ -142,16 +143,6 @@
           "shares": 0,
           "saves": 0,
           "newFollowers": 0
-        },
-        {
-          "title": "Conta da blitz (repostagem 08h30)",
-          "url": "https://facebook.com/reel/1469723758707842/",
-          "views": 4,
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "saves": 0,
-          "newFollowers": 0
         }
       ]
     },
@@ -160,28 +151,28 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 535,
-      "profileLikes": 4990,
-      "views": 69471,
-      "likes": 4990,
-      "comments": 203,
-      "shares": 1086,
-      "note": "8 vídeos públicos medidos; nenhum vídeo da conta da blitz na grade em 18/12 pela manhã.",
+      "followers": 547,
+      "profileLikes": 5723,
+      "views": 77303,
+      "likes": 5726,
+      "comments": 216,
+      "shares": 1153,
+      "note": "9 vídeos públicos medidos; conta da blitz entrou na grade (961 views).",
       "videos": [
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 23700,
-          "likes": 1633,
-          "comments": 37,
-          "shares": 137,
-          "saves": 100
+          "views": 30200,
+          "likes": 2294,
+          "comments": 48,
+          "shares": 194,
+          "saves": 148
         },
         {
           "title": "Chico/blitz BR-230",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718224531093048584",
-          "views": 13500,
-          "likes": 1246,
+          "views": 13600,
+          "likes": 1256,
           "comments": 76,
           "shares": 455,
           "saves": 89
@@ -190,25 +181,25 @@
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
           "views": 12600,
-          "likes": 893,
+          "likes": 902,
           "comments": 22,
-          "shares": 238,
-          "saves": 91
+          "shares": 241,
+          "saves": 92
         },
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 7502,
-          "likes": 394,
+          "views": 7577,
+          "likes": 398,
           "comments": 23,
-          "shares": 44,
+          "shares": 45,
           "saves": 36
         },
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 5557,
-          "likes": 426,
+          "views": 5592,
+          "likes": 428,
           "comments": 18,
           "shares": 104,
           "saves": 25
@@ -216,29 +207,38 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 3124,
-          "likes": 196,
+          "views": 3183,
+          "likes": 201,
           "comments": 8,
-          "shares": 43,
+          "shares": 45,
           "saves": 17
         },
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2132,
-          "likes": 137,
+          "views": 2148,
+          "likes": 139,
           "comments": 13,
-          "shares": 34,
+          "shares": 35,
           "saves": 4
         },
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1356,
-          "likes": 65,
-          "comments": 6,
-          "shares": 31,
+          "views": 1442,
+          "likes": 70,
+          "comments": 7,
+          "shares": 32,
           "saves": 6
+        },
+        {
+          "title": "Conta da blitz",
+          "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
+          "views": 961,
+          "likes": 38,
+          "comments": 1,
+          "shares": 2,
+          "saves": 4
         }
       ]
     },
@@ -248,30 +248,30 @@
       "handle": "@NoFioDa_Meada",
       "color": "#1B5E3A",
       "followers": null,
-      "views": 592,
+      "views": 593,
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Inscritos não visíveis publicamente; total do Sobre 579 e soma individual 592 na coleta.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Inscritos não visíveis publicamente; total do Sobre 592 e soma individual 593 na coleta.",
       "videos": [
         {
           "title": "A conta da BR-230 entre Soledade e Juazeirinho não fecha",
-          "url": "https://www.youtube.com/shorts/Lk4M4QnX2cE",
+          "url": "https://www.youtube.com/shorts/JH7VPJaxfWw",
           "views": 428
         },
         {
           "title": "Você passa todo dia pelo lugar onde Juazeirinho nasceu",
-          "url": "https://www.youtube.com/shorts/7mB0y1W7T4I",
-          "views": 72
+          "url": "https://www.youtube.com/shorts/13qBK_xAHHY",
+          "views": 73
         },
         {
           "title": "Só tem moto quem pode, não quem quer",
-          "url": "https://www.youtube.com/shorts/5nWjV5kLw6U",
+          "url": "https://www.youtube.com/shorts/mgIDLRIKsAE",
           "views": 63
         },
         {
           "title": "Em época de política, tinha vale-gasolina",
-          "url": "https://www.youtube.com/shorts/JfWcbN1p2dY",
+          "url": "https://www.youtube.com/shorts/1gcWqtbNLwY",
           "views": 29
         }
       ]
@@ -280,45 +280,45 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 58000,
-      "likes": 2570,
-      "comments": 87,
-      "shares": 361
+      "views": 67007,
+      "likes": 3339,
+      "comments": 106,
+      "shares": 448
     },
     {
       "title": "Chico/blitz BR-230",
-      "views": 14179,
-      "likes": 1249,
+      "views": 14279,
+      "likes": 1259,
       "comments": 76,
       "shares": 457,
       "partial": true
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 12672,
-      "likes": 893,
+      "views": 12673,
+      "likes": 902,
       "comments": 22,
-      "shares": 238,
+      "shares": 241,
       "partial": true
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 7711,
-      "likes": 396,
+      "views": 7788,
+      "likes": 400,
       "comments": 24,
-      "shares": 44
+      "shares": 45
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 5877,
-      "likes": 428,
+      "views": 5912,
+      "likes": 430,
       "comments": 18,
       "shares": 104,
       "partial": true
     },
     {
       "title": "Bandeira da Paraíba/NEGO",
-      "views": 5712,
+      "views": 5716,
       "likes": 46,
       "comments": 0,
       "shares": 3,
@@ -326,33 +326,32 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 3219,
-      "likes": 197,
+      "views": 3278,
+      "likes": 202,
       "comments": 8,
-      "shares": 43
+      "shares": 45
     },
     {
       "title": "Resposta ao José",
-      "views": 2440,
-      "likes": 139,
+      "views": 2456,
+      "likes": 141,
       "comments": 13,
-      "shares": 35,
+      "shares": 36,
       "partial": true
     },
     {
       "title": "Mpox",
-      "views": 1593,
-      "likes": 66,
-      "comments": 7,
-      "shares": 31
+      "views": 1679,
+      "likes": 71,
+      "comments": 8,
+      "shares": 32
     },
     {
       "title": "Conta da blitz",
-      "views": 263,
-      "likes": 5,
-      "comments": 0,
-      "shares": 0,
-      "partial": true
+      "views": 1306,
+      "likes": 44,
+      "comments": 2,
+      "shares": 2
     }
   ]
 }
