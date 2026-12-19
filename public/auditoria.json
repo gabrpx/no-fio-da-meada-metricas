@@ -1,1 +1,79 @@
-{"date":"2026-12-18","intro":"Auditoria de conteúdo do dia: 5 temas do dia a dia que geram debate político nos comentários sem o vídeo tomar partido. Conta e fato na tela, dois lados defensáveis, pergunta binária no fecho.","leituraDoCanal":"Motores atuais: imposto/contas (58 mil views somadas), blitz/PRF e história local. O debate nasce do bolso e da fiscalização, não de fala de político.","suggestions":[{"closingQuestion":"É atualização justa ou aumento abusivo?","debate":["Lado A: taxa absurda trava a casa própria e pune quem compra imóvel simples.","Lado B: tabela de 1992 estava defasada, cartório tem custo e segurança jurídica tem preço."],"fact":"Nova tabela de taxas de cartório vale a partir de 01/01/2027. Parecer das entidades do setor estima registro de condomínio de R$ 199 para até R$ 15.690 e segunda via de certidão de casamento de R$ 135,82 para R$ 265. OAB-PB pede suspensão; cartórios dizem que a tabela antiga era de 1992 e estava defasada. Auditar: número exato da lei (fontes divergem entre 14.343/2026 e 14.434/2026) e tabela oficial da Corregedoria antes de roteirizar.","hook":"Um registro de R$ 199 podendo chegar a R$ 15.690: o cartório da Paraíba muda em janeiro.","rank":1,"risk":"Valores extremos vêm de parecer de uma das partes; rotular estimativa e mostrar a resposta dos cartórios.","source":"https://creci-pb.gov.br/entidades-se-unem-em-abaixo-assinado-contra-aumento-das-taxas-de-cartorio-que-comeca-a-valer-em-2027-na-pb/","technique":"Número chocante no frame 1 + conta item a item em interface de recibo + prazo real (janeiro) criando urgência de compartilhar.","title":"Paraíba, o papel da sua casa vai custar quanto em 2027?"},{"closingQuestion":"Ferramenta de trabalho ou privilégio?","debate":["Lado A: privilégio com dinheiro público, aparelho de luxo não é necessidade.","Lado B: promotor precisa de ferramenta segura de trabalho e o processo foi suspenso justamente para revisar."],"fact":"Pregão do Ministério Público da Paraíba previa R$ 13,1 milhões por 280 iPhones em comodato por 5 anos, custo mensal de R$ 733,51 por linha com aparelho contra R$ 73,15 sem aparelho. O pregão foi suspenso após questionamentos. O MP diz que o valor é estimativa, uso só institucional e preço seguiu a lei de licitações.","hook":"R$ 13,1 milhões em iPhone para promotor: a conta que foi suspensa.","rank":2,"risk":"Não afirmar que o dinheiro foi gasto: pregão suspenso, valor estimado. Mostrar a nota do MP.","source":"https://politizabrasil.com.br/mp-paraiba-suspende-pregao-13-milhoes-fornecimento-iphones/","technique":"Comparação injusta lado a lado (R$ 733 × R$ 73) + contador de 5 anos + virada: foi suspenso, e agora?","title":"Paraíba, celular de promotor custa R$ 733 por mês?"},{"closingQuestion":"Passagem mais cara ou imposto pagando o ônibus?","debate":["Lado A: subsídio é imposto de quem nem usa ônibus pagando empresa privada.","Lado B: sem subsídio a passagem sobe ou o ônibus some, e quem sofre é o trabalhador."],"fact":"João Pessoa abriu crédito de R$ 200 mil para subsídio dos ônibus em 14/12/2026; tarifa convencional segue R$ 5,45 e o valor de 2027 não foi anunciado. Empresas alegam diesel mais caro e avaliaram suspender ônibus aos domingos; prefeitura defende dividir custo entre município, estado e União.","hook":"Passagem a R$ 5,45 e empresa ameaçando parar no domingo: quem paga essa conta?","rank":3,"risk":"Tema da capital; conectar com quem sai do interior para trabalhar/estudar. Confirmar tarifa vigente no dia da gravação.","source":"https://onibusetransporte.com/2026/12/15/joao-pessoa-credito-200-mil-subsidio-onibus/","technique":"Dilema binário real + conta do mês de quem pega 2 ônibus por dia + mapa da cidade sem ônibus no domingo.","title":"Paraíba, quem paga a conta do ônibus: você ou todo mundo?"},{"closingQuestion":"O problema é o imposto ou o preço de tudo?","debate":["Lado A: imposto na comida é o vilão, zerar resolve.","Lado B: clima, frete e entressafra pesam mais, e o preço não cai só com imposto zero."],"fact":"Cesta básica de João Pessoa em novembro/2026: R$ 736,85, alta de 5,83% no mês, 49,14% do salário mínimo líquido e 100 horas de trabalho (Conab/Dieese). Subiu nas 27 capitais. Reforma tributária promete imposto zero em 26 itens da cesta, mas tributo zero não garante preço menor na mesma proporção.","hook":"100 horas de trabalho só pra comida de uma pessoa: a cesta de João Pessoa é R$ 736,85.","rank":4,"risk":"Cesta medida na capital, não no interior; dizer isso na tela. Não prometer que imposto zero baixa o preço.","source":"https://www.gov.br/conab/pt-br/assuntos/noticias/clima-e-entressafra-influenciam-precos-de-tomate-e-carne-bovina-na-cesta-basica-de-novembro","technique":"Tradução em horas de trabalho + carrinho enchendo item a item com preço + promessa × prateleira.","title":"Paraíba, comer custa metade do seu salário?"},{"closingQuestion":"Ajuda de verdade ou só enfeite de Natal?","debate":["Lado A: R$ 64 não compra nem a ceia, e o banco ainda fica com milhões.","Lado B: para quem vive de Bolsa Família, R$ 64 no Natal é comida na mesa e gira o comércio da cidade pequena."],"fact":"Abono Natalino da Paraíba pagou R$ 64 a cerca de 621 mil famílias do Bolsa Família, investimento total de R$ 43,3 milhões, dos quais cerca de R$ 39,7 milhões às famílias e R$ 3,5 milhões em tarifas bancárias da operação.","hook":"R$ 64 pra família e R$ 3,5 milhões pro banco: a conta do abono natalino.","rank":5,"risk":"Nunca debochar de quem recebe; o alvo da conta é o desenho do programa e a tarifa, não a família.","source":"https://portalmais360.com.br/paraiba/2026/12/09/abono-natalino-paraiba-pagamento-quinta-feira-621-mil-familias.html","technique":"Contraste de escala (R$ 64 × R$ 3,5 milhões) + o que R$ 64 compra na feira + pergunta que divide sem xingar beneficiário.","title":"Paraíba, abono de Natal de R$ 64: ajuda ou migalha?"}],"timezone":"America/Fortaleza","updatedAt":"2026-12-18T11:12:00-03:00"}
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T07:41:52-03:00",
+  "timezone": "America/Fortaleza",
+  "intro": "Auditoria de conteúdo do dia: 5 temas do dia a dia que geram debate político nos comentários sem o vídeo tomar partido. Conta e fato na tela, dois lados defensáveis, pergunta binária no fecho.",
+  "leituraDoCanal": "Fechamento de 18/12: 127.240 views e 680 seguidores somados (vs 83.882 views e 624 em 17/12; parte do salto é cobertura do TikTok, de 5 para 9 vídeos medidos). Imposto Pop/R15/S 1000 RR segue o motor com 70.307 views somadas, seguido de Chico/blitz BR-230 (14.279) e Origem de Juazeirinho (12.775). Conta da blitz subiu para 2.857 somadas. Leitura: bolso, fiscalização e regra nova que mexe na rotina rendem mais que notícia solta; o cartório, nº 1 de ontem, já foi postado de madrugada, então hoje a fila é de temas novos.",
+  "suggestions": [
+    {
+      "rank": 1,
+      "title": "Paraíba, acabou o 6x1: você folga 2 dias ou trabalha 8h24?",
+      "hook": "Desde 16 de dezembro, ninguém pode trabalhar 6 dias pra folgar 1: a semana caiu pra 42 horas.",
+      "fact": "A Emenda Constitucional 141/2026, publicada em 16/10/2026, pôs fim à escala 6x1: desde 16/12/2026 a jornada máxima é de 42 horas semanais com 2 dias de repouso remunerado, sem corte de salário; em 16/12/2027 cai pra 40 horas. O STF manteve o calendário em 15/12 e permitiu, na transição e sem acordo coletivo, distribuir as 42 horas em 5 dias de até 8h24 sem hora extra pelos 24 minutos. Conta simples: quem ganhava o mínimo de R$ 1.621 passa a ter a hora valendo mais, porque o divisor cai de 220 pra 210. Auditar antes de roteirizar: texto oficial da emenda e como fica comércio pequeno e escala por acordo coletivo.",
+      "debate": [
+        "Lado A: trabalhador ganha vida fora do trabalho, 2 folgas sem perder salário é direito básico.",
+        "Lado B: comércio e serviço pequeno vão fechar mais cedo, contratar mais caro ou repassar pro preço — e o 8h24 come parte do ganho."
+      ],
+      "closingQuestion": "2 folgas de verdade ou só mudaram o relógio?",
+      "technique": "Prazo que já venceu (vale desde quarta) + conta na tela 44→42→40 horas + pegadinha do 8h24 que todo CLT vai comentar marcando o patrão.",
+      "risk": "Tema trabalhista esquenta; não tomar partido nem citar político. Mostrar a regra, a exceção do acordo coletivo e deixar os dois lados falarem.",
+      "source": "https://azevedoemaciel.adv.br/jornada-42-horas-o-que-muda-para-empresas/"
+    },
+    {
+      "rank": 2,
+      "title": "Paraíba, IPVA 2027: motorista de app não paga, e você?",
+      "hook": "Em 2027, carro de aplicativo e carro elétrico ficam sem IPVA na Paraíba. O seu continua pagando 2,5%.",
+      "fact": "Portaria 00255/2026 da Sefaz-PB, de 03/12/2026: IPVA 2027 com 10% de desconto na cota única da primeira data de cada placa (começa 29/01 pra final 1) ou em 3 parcelas. Alíquota de 2,5% pra carro e moto; moto até 170 cilindradas e veículo com mais de 15 anos já são isentos. Novidade de 2027: isenção pra veículo só elétrico e pra motorista/entregador de aplicativo que cumprir os requisitos (média de 220 viagens por mês iniciadas na Paraíba em 2026, subindo pra 300 nos anos seguintes, com lista enviada pela plataforma). Conta: carro de R$ 40 mil paga R$ 1.000 de IPVA, ou R$ 900 à vista. Auditar: decreto 49.170/2026 e quem exatamente entra na isenção.",
+      "debate": [
+        "Lado A: quem trabalha com o carro merece alívio, é ferramenta de trabalho e o elétrico polui menos.",
+        "Lado B: isenção pra uns é conta pros outros; quem usa o carro pra ir ao emprego CLT paga cheio do mesmo jeito."
+      ],
+      "closingQuestion": "Alívio pra quem trabalha ou privilégio pra poucos?",
+      "technique": "Comparação injusta lado a lado (mesma rua, um paga R$ 1.000 e o outro zero) + prazo de janeiro + todo dono de moto acima de 170cc se reconhece.",
+      "risk": "Não afirmar que todo motorista de app está isento: tem meta de viagens e lista da plataforma. Dizer isso na tela.",
+      "source": "https://paraibabusiness.com.br/ipva-2027-na-paraiba-desconto-de-10-e-novas-regras-de-isencao/"
+    },
+    {
+      "rank": 3,
+      "title": "Paraíba, salário mínimo de R$ 1.743: sobra ou só acompanha o preço?",
+      "hook": "O mínimo sobe R$ 122 em janeiro, pra R$ 1.743. A pergunta é o que esses R$ 122 compram.",
+      "fact": "Salário mínimo de 2027 fechado pela regra legal em R$ 1.743 a partir de 01/01/2027, alta de R$ 122 (cerca de 7,5%) sobre os R$ 1.621 de 2026: inflação de 4,89% em 12 meses até novembro mais ganho real de 2,5%. Confirmado pelo Ministério do Planejamento; falta o decreto presidencial, esperado antes do Natal, e é o número do decreto que vale. Efeitos na conta: cerca de 30,6 milhões de benefícios do INSS no piso sobem junto e o MEI passa a pagar R$ 87,15 por mês de INSS, contra R$ 81,05. Auditar: decreto publicado antes de gravar e preço local do que R$ 122 compra em Juazeirinho/Campina.",
+      "debate": [
+        "Lado A: aumento acima da inflação é ganho real, aposentado e CLT respiram um pouco.",
+        "Lado B: mercado, aluguel e serviço sobem atrás do mínimo e comem os R$ 122 antes de fevereiro."
+      ],
+      "closingQuestion": "R$ 122 a mais muda o mês ou só paga o aumento dos outros?",
+      "technique": "Tradução em feira: montar na tela o que R$ 122 compra hoje e o que comprava um ano atrás + contador de quem recebe (30,6 milhões).",
+      "risk": "Valor ainda depende do decreto; falar 'fechado pela regra, falta o decreto' e não cravar como oficial antes da publicação.",
+      "source": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743"
+    },
+    {
+      "rank": 4,
+      "title": "Paraíba, bom condutor voltou a pagar pra renovar a CNH?",
+      "hook": "Renovar a carteira de graça acabou dia 10: quem nunca levou multa voltou a pagar exame.",
+      "fact": "Desde 10/12/2026 acabou a renovação automática e gratuita da CNH do bom condutor (quem não cometeu infração nos 12 meses antes do vencimento, pelo app CNH do Brasil) e também a prorrogação das carteiras vencidas entre 05/06 e 08/12/2026. Na renovação simplificada, volta o exame de aptidão física e mental, informado em até R$ 180; categoria C, D e E tem ainda o toxicológico, a partir de R$ 130. Quem dirigir com a CNH vencida há mais de 30 dias comete infração gravíssima: multa de R$ 293,47 e 7 pontos. Auditar antes de roteirizar: valor exato cobrado no Detran-PB e nas clínicas da Paraíba, porque o teto nacional não é o preço local.",
+      "debate": [
+        "Lado A: exame médico é segurança, vista e reflexo de quem dirige não se renova por aplicativo.",
+        "Lado B: quem prova que dirige bem por anos não devia pagar de novo; virou taxa pra manter o documento."
+      ],
+      "closingQuestion": "Exame é segurança ou é pedágio pra dirigir?",
+      "technique": "Dilema do bom pagador punido + conta somando exame, toxicológico e multa de R$ 293,47 + prazo de 30 dias criando urgência de conferir a própria CNH.",
+      "risk": "Preço de exame varia por estado e clínica; nunca cravar R$ 180 como preço da Paraíba sem confirmar no Detran-PB.",
+      "source": "https://www.ba.gov.br/detran/noticias/2026-12/7800/fim-do-prazo-da-renovacao-automatica-da-cnh-marca-volta-do-exame-medico"
+    },
+    {
+      "rank": 5,
+      "title": "Paraíba, bandeira verde na luz: sua conta baixou ou não?",
+      "hook": "Dezembro é o terceiro mês sem cobrança extra na conta de luz. Então por que a conta não caiu?",
+      "fact": "A Aneel manteve a bandeira verde em dezembro de 2026, sem cobrança extra, como já era em outubro e novembro. O alívio é só a retirada do adicional: na bandeira amarela eram R$ 1,885 a cada 100 kWh, ou seja, R$ 3,77 numa casa que gasta 200 kWh por mês. Ao mesmo tempo, segue valendo o reajuste da Energisa Paraíba de 4,81% na tarifa residencial desde 28/08/2026, autorizado pela Aneel. Conta na tela: bandeira verde tira R$ 3,77, reajuste de agosto fica embutido no preço de cada kWh. Auditar: fatura real de uma casa da região pra mostrar os itens (energia, impostos, iluminação pública).",
+      "debate": [
+        "Lado A: bandeira verde é alívio de verdade e mostra que reservatório cheio barateia a geração.",
+        "Lado B: economia de menos de R$ 4 com reajuste de 4,81% embutido é anúncio bonito pra conta que não baixa."
+      ],
+      "closingQuestion": "Conta de luz mais barata ou só trocaram o nome da cobrança?",
+      "technique": "Promessa × fatura: abrir uma conta real item a item, destacar os R$ 3,77 que somem e o reajuste que fica + pergunta que todo mundo responde olhando a própria conta.",
+      "risk": "Não dizer que bandeira verde é desconto na tarifa: é ausência de adicional. Consumo maior no calor pode até subir a fatura.",
+      "source": "https://paraibabusiness.com.br/bandeira-verde-chega-em-outubro-mas-nao-apaga-reajuste-de-481-na-conta-de-luz/"
+    }
+  ]
+}
