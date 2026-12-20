@@ -1,79 +1,79 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T07:41:52-03:00",
-  "timezone": "America/Fortaleza",
+  "date": "2026-12-20",
   "intro": "Auditoria de conteúdo do dia: 5 temas do dia a dia que geram debate político nos comentários sem o vídeo tomar partido. Conta e fato na tela, dois lados defensáveis, pergunta binária no fecho.",
-  "leituraDoCanal": "Fechamento de 18/12: 127.240 views e 680 seguidores somados (vs 83.882 views e 624 em 17/12; parte do salto é cobertura do TikTok, de 5 para 9 vídeos medidos). Imposto Pop/R15/S 1000 RR segue o motor com 70.307 views somadas, seguido de Chico/blitz BR-230 (14.279) e Origem de Juazeirinho (12.775). Conta da blitz subiu para 2.857 somadas. Leitura: bolso, fiscalização e regra nova que mexe na rotina rendem mais que notícia solta; o cartório, nº 1 de ontem, já foi postado de madrugada, então hoje a fila é de temas novos.",
+  "leituraDoCanal": "Fechamento de 19/12 à noite: 142.464 views e 741 seguidores somados, contra 127.240 views e 680 em 18/12 (▲ +15.224 views, +12,0%; ▲ +61 seguidores) — parte do salto é cobertura, com Cartório PB e Mané Buchada/deputado entrando na soma (Facebook e TikTok de 9 para 11 vídeos medidos). Imposto Pop/R15/S 1000 RR segue o motor absoluto com 77.373 views somadas, mais da metade do canal; Mané estreou com 1.694 somadas (1.650 no Facebook e só 44 no TikTok) e o Cartório PB com 1.472. Leitura: conta no bolso com número chocante continua sendo a fórmula; hoje a fila foge dos temas dos últimos 7 dias e aposta em prazo vencendo (Refis até terça, sorteio amanhã, imposto novo em janeiro).",
   "suggestions": [
     {
+      "closingQuestion": "Imposto mais justo ou só trocaram o nome da cobrança?",
+      "debate": [
+        "Lado A: comida básica sem imposto e devolução pra quem ganha pouco é o sistema finalmente pesando menos em quem tem menos.",
+        "Lado B: 10,4% no resto da compra pode encarecer serviço e produto fora da cesta, e devolução que só cai em abril não ajuda a conta de janeiro."
+      ],
+      "fact": "A CBS, novo imposto federal sobre o consumo, substitui PIS e Cofins a partir de 01/01/2027 com alíquota-padrão de 10,4% (referência de 10,5% fixada pelo Senado em 09/12, menos 0,1 ponto da transição). Alimentos da Cesta Básica Nacional (arroz, feijão, leite, carnes, café) ficam com CBS zero. Família do CadÚnico com renda de até meio salário mínimo por pessoa recebe de volta 100% da CBS da conta de luz, água, esgoto, gás canalizado e telefone/internet (desconto na fatura), 100% do botijão de até 13 kg e 20% nas demais compras com CPF na nota — percentual sobre o imposto, não sobre a compra; compras de janeiro a março pagas até 25/04/2027. O STF manteve o início em 18/12, mas em 19/12 Fazenda, AGU e Comitê Gestor propuseram acordo pra adiar pra 01/03/2027, ainda sem homologação. Auditar antes de roteirizar: se o acordo foi homologado e a lista exata da cesta zero.",
+      "hook": "Em 1º de janeiro, arroz e feijão ficam sem o imposto federal novo — e família pobre recebe de volta o imposto da conta de luz.",
       "rank": 1,
-      "title": "Paraíba, acabou o 6x1: você folga 2 dias ou trabalha 8h24?",
-      "hook": "Desde 16 de dezembro, ninguém pode trabalhar 6 dias pra folgar 1: a semana caiu pra 42 horas.",
-      "fact": "A Emenda Constitucional 141/2026, publicada em 16/10/2026, pôs fim à escala 6x1: desde 16/12/2026 a jornada máxima é de 42 horas semanais com 2 dias de repouso remunerado, sem corte de salário; em 16/12/2027 cai pra 40 horas. O STF manteve o calendário em 15/12 e permitiu, na transição e sem acordo coletivo, distribuir as 42 horas em 5 dias de até 8h24 sem hora extra pelos 24 minutos. Conta simples: quem ganhava o mínimo de R$ 1.621 passa a ter a hora valendo mais, porque o divisor cai de 220 pra 210. Auditar antes de roteirizar: texto oficial da emenda e como fica comércio pequeno e escala por acordo coletivo.",
-      "debate": [
-        "Lado A: trabalhador ganha vida fora do trabalho, 2 folgas sem perder salário é direito básico.",
-        "Lado B: comércio e serviço pequeno vão fechar mais cedo, contratar mais caro ou repassar pro preço — e o 8h24 come parte do ganho."
-      ],
-      "closingQuestion": "2 folgas de verdade ou só mudaram o relógio?",
-      "technique": "Prazo que já venceu (vale desde quarta) + conta na tela 44→42→40 horas + pegadinha do 8h24 que todo CLT vai comentar marcando o patrão.",
-      "risk": "Tema trabalhista esquenta; não tomar partido nem citar político. Mostrar a regra, a exceção do acordo coletivo e deixar os dois lados falarem.",
-      "source": "https://azevedoemaciel.adv.br/jornada-42-horas-o-que-muda-para-empresas/"
+      "risk": "Não cravar que preço vai cair ou subir: não há estimativa oficial por produto. E confirmar o adiamento no dia da gravação, porque o calendário pode mudar.",
+      "source": "https://natividadejuridica.com/cbs-em-2027-preco-consumidor/",
+      "technique": "Prazo/urgência (vale em 12 dias, com adiamento em disputa) + conta na tela separando o que zera, o que devolve e o que paga 10,4% + todo mundo se reconhece na feira e na conta de luz.",
+      "title": "Paraíba, imposto novo em janeiro: arroz sem imposto e luz com devolução?"
     },
     {
+      "closingQuestion": "Segunda chance pra quem deve ou prêmio pra quem atrasou?",
+      "debate": [
+        "Lado A: perdão traz de volta quem estava sufocado, o estado recebe o principal e a loja continua aberta gerando emprego.",
+        "Lado B: quem pagou em dia, apertado, fez papel de bobo — atrasar virou a estratégia que compensa."
+      ],
+      "fact": "O Refis do ICMS 2026 da Paraíba teve a adesão prorrogada até 22/12/2026 pelo Decreto nº 49.367, publicado em 19/12, depois de problema técnico no sistema da Sefaz-PB no último dia do prazo original. Entram débitos de ICMS vencidos até 30/06/2026, com redução de 100% das multas e dos juros e de 95% das multas por obrigação acessória (papelada); o imposto principal não tem desconto e o pagamento em cota única vence em 23/12. Conta simples pra tela: dívida de R$ 10 mil de imposto que virou R$ 18 mil com multa e juros volta a R$ 10 mil à vista. Auditar antes de roteirizar: texto do decreto e se há parcelamento ou só cota única.",
+      "hook": "Quem deve ICMS na Paraíba pode apagar 100% da multa e dos juros — mas só até terça-feira, dia 22.",
       "rank": 2,
-      "title": "Paraíba, IPVA 2027: motorista de app não paga, e você?",
-      "hook": "Em 2027, carro de aplicativo e carro elétrico ficam sem IPVA na Paraíba. O seu continua pagando 2,5%.",
-      "fact": "Portaria 00255/2026 da Sefaz-PB, de 03/12/2026: IPVA 2027 com 10% de desconto na cota única da primeira data de cada placa (começa 29/01 pra final 1) ou em 3 parcelas. Alíquota de 2,5% pra carro e moto; moto até 170 cilindradas e veículo com mais de 15 anos já são isentos. Novidade de 2027: isenção pra veículo só elétrico e pra motorista/entregador de aplicativo que cumprir os requisitos (média de 220 viagens por mês iniciadas na Paraíba em 2026, subindo pra 300 nos anos seguintes, com lista enviada pela plataforma). Conta: carro de R$ 40 mil paga R$ 1.000 de IPVA, ou R$ 900 à vista. Auditar: decreto 49.170/2026 e quem exatamente entra na isenção.",
-      "debate": [
-        "Lado A: quem trabalha com o carro merece alívio, é ferramenta de trabalho e o elétrico polui menos.",
-        "Lado B: isenção pra uns é conta pros outros; quem usa o carro pra ir ao emprego CLT paga cheio do mesmo jeito."
-      ],
-      "closingQuestion": "Alívio pra quem trabalha ou privilégio pra poucos?",
-      "technique": "Comparação injusta lado a lado (mesma rua, um paga R$ 1.000 e o outro zero) + prazo de janeiro + todo dono de moto acima de 170cc se reconhece.",
-      "risk": "Não afirmar que todo motorista de app está isento: tem meta de viagens e lista da plataforma. Dizer isso na tela.",
-      "source": "https://paraibabusiness.com.br/ipva-2027-na-paraiba-desconto-de-10-e-novas-regras-de-isencao/"
+      "risk": "Não dizer que a dívida some: o principal é pago à vista até 23/12. Deixar claro que é só ICMS estadual, não qualquer dívida.",
+      "source": "https://portalestado.com.br/2026/12/20/prazo-de-adesao-ao-refis-do-icms-2026-e-prorrogado-na-paraiba/",
+      "technique": "Prazo/urgência de 2 dias + comparação injusta lado a lado (pagou em dia × esperou o perdão) + número chocante do 100% apagado na tela.",
+      "title": "Paraíba, quem atrasou o imposto ganha perdão total até terça?"
     },
     {
+      "closingQuestion": "Médico no interior a qualquer preço ou estrutura primeiro?",
+      "debate": [
+        "Lado A: interior sem médico não pode esperar concurso perfeito; bolsa alta é o preço de fixar profissional onde ninguém quer ir.",
+        "Lado B: R$ 14.100 sem vínculo e por 4 anos é solução temporária cara, enquanto o posto segue sem exame, remédio e estrutura."
+      ],
+      "fact": "O 46º ciclo do Mais Médicos abriu vagas em 121 municípios paraibanos, com inscrições de 17 a 26/12/2026 e bolsa-formação bruta de R$ 14.100 por mês — cerca de 8,7 salários mínimos de R$ 1.621. A jornada é de 44 horas semanais (36 de atendimento na atenção primária e o resto formação), por 48 meses, sem vínculo empregatício; resultado final previsto pra 22/02/2027. Entre as cidades estão Patos, Sousa, Cajazeiras, Guarabira, Santa Rita, Mamanguape, Pombal, Itaporanga, Areia, Pocinhos e Sumé. Auditar antes de roteirizar: lista oficial completa no edital do Ministério da Saúde e quantas vagas são de fato por cidade, porque cidade na lista não é médico garantido.",
+      "hook": "121 cidades da Paraíba estão na lista pra receber médico ganhando R$ 14.100 por mês. A sua entrou?",
       "rank": 3,
-      "title": "Paraíba, salário mínimo de R$ 1.743: sobra ou só acompanha o preço?",
-      "hook": "O mínimo sobe R$ 122 em janeiro, pra R$ 1.743. A pergunta é o que esses R$ 122 compram.",
-      "fact": "Salário mínimo de 2027 fechado pela regra legal em R$ 1.743 a partir de 01/01/2027, alta de R$ 122 (cerca de 7,5%) sobre os R$ 1.621 de 2026: inflação de 4,89% em 12 meses até novembro mais ganho real de 2,5%. Confirmado pelo Ministério do Planejamento; falta o decreto presidencial, esperado antes do Natal, e é o número do decreto que vale. Efeitos na conta: cerca de 30,6 milhões de benefícios do INSS no piso sobem junto e o MEI passa a pagar R$ 87,15 por mês de INSS, contra R$ 81,05. Auditar: decreto publicado antes de gravar e preço local do que R$ 122 compra em Juazeirinho/Campina.",
-      "debate": [
-        "Lado A: aumento acima da inflação é ganho real, aposentado e CLT respiram um pouco.",
-        "Lado B: mercado, aluguel e serviço sobem atrás do mínimo e comem os R$ 122 antes de fevereiro."
-      ],
-      "closingQuestion": "R$ 122 a mais muda o mês ou só paga o aumento dos outros?",
-      "technique": "Tradução em feira: montar na tela o que R$ 122 compra hoje e o que comprava um ano atrás + contador de quem recebe (30,6 milhões).",
-      "risk": "Valor ainda depende do decreto; falar 'fechado pela regra, falta o decreto' e não cravar como oficial antes da publicação.",
-      "source": "https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743"
+      "risk": "Não prometer médico em cidade nenhuma: é seleção aberta, resultado só em fevereiro. Bolsa é bruta e sem vínculo, dizer isso na tela.",
+      "source": "https://portalestado.com.br/2026/12/19/mais-medicos-abre-vagas-em-121-cidades-da-paraiba-com-bolsa-de-r-141-mil/",
+      "technique": "Tradução em salário (8,7 mínimos na tela) + lista de cidades que faz cada um procurar a sua nos comentários + prazo de inscrição vencendo dia 26.",
+      "title": "Paraíba, médico por R$ 14.100 em 121 cidades: sua cidade entrou?"
     },
     {
+      "closingQuestion": "CPF na nota é cidadania ou entrega da sua vida de compras?",
+      "debate": [
+        "Lado A: pedir CPF na nota obriga a loja a emitir nota, o imposto aparece e ainda concorre a prêmio — todo mundo ganha.",
+        "Lado B: o estado fica sabendo tudo que você compra por uma chance pequena de prêmio, e ainda vira isca pra golpe."
+      ],
+      "fact": "O Programa Nota Cidadã sorteia todo mês R$ 100 mil entre paraibanos cadastrados que incluem o CPF na nota fiscal: 30 prêmios de R$ 2.500 e um especial de R$ 25 mil — mais de 15 salários mínimos de R$ 1.621. O 84º sorteio é amanhã, 21/12, às 9h, valendo pras notas de novembro; as compras de dezembro concorrem no sorteio seguinte. Cadastro é gratuito no portal do programa e cada nota com CPF gera bilhete eletrônico. A Lotep alerta pra golpe no WhatsApp usando a marca do programa pra pedir acesso à conta bancária — o programa nunca cobra taxa nem pede senha. Auditar antes de roteirizar: regulamento vigente e quantos bilhetes concorrem, pra não vender chance maior do que a real.",
+      "hook": "Amanhã, dia 21, a Paraíba sorteia R$ 100 mil pra quem pediu CPF na nota. Você pede ou entrega de graça?",
       "rank": 4,
-      "title": "Paraíba, bom condutor voltou a pagar pra renovar a CNH?",
-      "hook": "Renovar a carteira de graça acabou dia 10: quem nunca levou multa voltou a pagar exame.",
-      "fact": "Desde 10/12/2026 acabou a renovação automática e gratuita da CNH do bom condutor (quem não cometeu infração nos 12 meses antes do vencimento, pelo app CNH do Brasil) e também a prorrogação das carteiras vencidas entre 05/06 e 08/12/2026. Na renovação simplificada, volta o exame de aptidão física e mental, informado em até R$ 180; categoria C, D e E tem ainda o toxicológico, a partir de R$ 130. Quem dirigir com a CNH vencida há mais de 30 dias comete infração gravíssima: multa de R$ 293,47 e 7 pontos. Auditar antes de roteirizar: valor exato cobrado no Detran-PB e nas clínicas da Paraíba, porque o teto nacional não é o preço local.",
-      "debate": [
-        "Lado A: exame médico é segurança, vista e reflexo de quem dirige não se renova por aplicativo.",
-        "Lado B: quem prova que dirige bem por anos não devia pagar de novo; virou taxa pra manter o documento."
-      ],
-      "closingQuestion": "Exame é segurança ou é pedágio pra dirigir?",
-      "technique": "Dilema do bom pagador punido + conta somando exame, toxicológico e multa de R$ 293,47 + prazo de 30 dias criando urgência de conferir a própria CNH.",
-      "risk": "Preço de exame varia por estado e clínica; nunca cravar R$ 180 como preço da Paraíba sem confirmar no Detran-PB.",
-      "source": "https://www.ba.gov.br/detran/noticias/2026-12/7800/fim-do-prazo-da-renovacao-automatica-da-cnh-marca-volta-do-exame-medico"
+      "risk": "Não prometer ganho nem esconder que é sorteio com muitos concorrentes. Reforçar o alerta de golpe sem mostrar link falso.",
+      "source": "https://www.sefaz.pb.gov.br/announcements/18222-compras-de-natal-com-cpf-na-nota-fiscal-concorrem-a-r-100-mil-em-premios-no-programa-nota-cidada",
+      "technique": "Prazo de amanhã + número chocante (R$ 25 mil por um hábito de 5 segundos no caixa) + dilema privacidade × prêmio que divide comentário.",
+      "title": "Paraíba, CPF na nota vale até R$ 25 mil amanhã: você pede?"
     },
     {
-      "rank": 5,
-      "title": "Paraíba, bandeira verde na luz: sua conta baixou ou não?",
-      "hook": "Dezembro é o terceiro mês sem cobrança extra na conta de luz. Então por que a conta não caiu?",
-      "fact": "A Aneel manteve a bandeira verde em dezembro de 2026, sem cobrança extra, como já era em outubro e novembro. O alívio é só a retirada do adicional: na bandeira amarela eram R$ 1,885 a cada 100 kWh, ou seja, R$ 3,77 numa casa que gasta 200 kWh por mês. Ao mesmo tempo, segue valendo o reajuste da Energisa Paraíba de 4,81% na tarifa residencial desde 28/08/2026, autorizado pela Aneel. Conta na tela: bandeira verde tira R$ 3,77, reajuste de agosto fica embutido no preço de cada kWh. Auditar: fatura real de uma casa da região pra mostrar os itens (energia, impostos, iluminação pública).",
+      "closingQuestion": "Direito de consertar ou conta escondida no preço?",
       "debate": [
-        "Lado A: bandeira verde é alívio de verdade e mostra que reservatório cheio barateia a geração.",
-        "Lado B: economia de menos de R$ 4 com reajuste de 4,81% embutido é anúncio bonito pra conta que não baixa."
+        "Lado A: consertar em vez de trocar economiza o bolso, gera trabalho pra oficina do bairro e corta lixo eletrônico.",
+        "Lado B: guardar peça por 20 anos custa caro e esse custo volta embutido no preço do produto novo."
       ],
-      "closingQuestion": "Conta de luz mais barata ou só trocaram o nome da cobrança?",
-      "technique": "Promessa × fatura: abrir uma conta real item a item, destacar os R$ 3,77 que somem e o reajuste que fica + pergunta que todo mundo responde olhando a própria conta.",
-      "risk": "Não dizer que bandeira verde é desconto na tarifa: é ausência de adicional. Consumo maior no calor pode até subir a fatura.",
-      "source": "https://paraibabusiness.com.br/bandeira-verde-chega-em-outubro-mas-nao-apaga-reajuste-de-481-na-conta-de-luz/"
+      "fact": "O PL 805/2024, aprovado no Senado e enviado à Câmara em 19/11/2026, cria o direito ao reparo: fabricante e importador teriam de garantir peças, ferramentas e manuais por no mínimo 5 anos depois que o produto entra no mercado, podendo chegar a 20 anos conforme a categoria, e fica proibido encurtar de propósito a vida útil do produto (obsolescência programada). Quem descumprir pagaria multa de R$ 10 mil a R$ 50 milhões; se virar lei, vale 180 dias depois da publicação. Hoje o Código de Defesa do Consumidor já exige peça por período razoável, sem prazo fechado. Auditar antes de roteirizar: andamento na Câmara e quais produtos entram em cada prazo, porque ainda é projeto, não lei.",
+      "hook": "Seu celular ou sua geladeira podem ganhar peça de reposição garantida por até 20 anos. A fábrica vai deixar?",
+      "rank": 5,
+      "risk": "Repetir que é projeto em tramitação, não direito garantido hoje. Não afirmar que todo produto terá 20 anos de peça: depende da categoria.",
+      "source": "https://portaldfnoticias.com/camara-pode-votar-projeto-proibe-obsolescencia-programada-direito-ao-reparo/",
+      "technique": "Dilema do conserto que todo mundo já viveu (peça que não existe mais) + escalada 5→20 anos na tela + multa de até R$ 50 milhões como número chocante.",
+      "title": "Paraíba, celular quebrou: peça garantida por até 20 anos?"
     }
-  ]
+  ],
+  "timezone": "America/Fortaleza",
+  "updatedAt": "2026-12-20T07:41:52-03:00"
 }
