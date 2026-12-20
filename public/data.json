@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-19T14:58:00-03:00",
+  "updatedAt": "2026-12-19T21:04:00-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Imposto: 41.773 views no Facebook e 35,2 mil no TikTok (76.973 somadas). Mané Buchada/deputado estreou hoje à tarde: 4 no Facebook + 5 no TikTok. Cartório PB: 982 + 258 (1.240 somadas).",
+  "highlight": "Imposto: 41.773 views no Facebook e 35,6 mil no TikTok (77.373 somadas). Mané Buchada/deputado no primeiro dia: 1.650 no Facebook + 44 no TikTok (1.694 somadas). Cartório PB: 1.042 + 430 (1.472 somadas).",
   "caveats": [
-    "Coleta de 19/12/2026 à tarde (~14h43–14h58), America/Fortaleza. Nenhum número estimado.",
-    "Views do TikTok acima de 10 mil são exibidas arredondadas pela plataforma (35,2 mil, 13,8 mil, 12,9 mil) e entram assim nas somas.",
-    "TikTok: 11 vídeos públicos medidos (eram 10 de manhã; entrou o Mané Buchada/deputado); 1 vídeo privado fora da soma. Curtidas do perfil: 6.479 (soma por vídeo público: 6.478; diferença de 1 pode ser do vídeo privado).",
-    "Facebook: 11 vídeos medidos (eram 10 de manhã; entrou o Mané Buchada/deputado, postado 19/12 às 14h31). Parte do salto vs. ontem é vídeos novos entrando na soma, não só crescimento dos antigos.",
+    "Coleta de 19/12/2026 à noite (Facebook ~20h28; TikTok/YouTube até ~21h04), America/Fortaleza. Nenhum número estimado.",
+    "Views do TikTok acima de 10 mil são exibidas arredondadas pela plataforma (35,6 mil, 13,8 mil, 12,9 mil) e entram assim nas somas.",
+    "TikTok: 11 vídeos públicos medidos; 1 vídeo privado fora da soma. Curtidas do perfil: 6.581 (soma por vídeo público: 6.580; diferença de 1 pode ser do vídeo privado).",
+    "Facebook: 11 vídeos medidos. Parte do salto vs. ontem é vídeos novos entrando na soma (Cartório PB e Mané Buchada/deputado), não só crescimento dos antigos.",
     "Seguidores somados: Facebook + TikTok. Inscritos do YouTube não visíveis publicamente.",
     "YouTube: soma individual 598; total do Sobre 598 na coleta.",
     "Facebook insights de 28 dias fecham em 18/12: 46.689 views, 43.379 espectadores únicos, 2.172 engajamentos incluindo cliques, 124 novos seguidores.",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 139747,
-    "followers": 712,
-    "likes": 7866,
-    "comments": 310,
-    "shares": 1569
+    "views": 142464,
+    "followers": 741,
+    "likes": 7997,
+    "comments": 315,
+    "shares": 1580
   },
   "previousDay": {
     "date": "2026-12-18",
@@ -48,27 +48,27 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 138,
-      "views": 50333,
-      "likes": 1388,
-      "comments": 75,
-      "shares": 336,
+      "followers": 160,
+      "views": 52039,
+      "likes": 1417,
+      "comments": 77,
+      "shares": 338,
       "note": "Últimos 28 dias (até 18/12): 46.689 views, 43.379 espectadores únicos, 2.172 engajamentos incluindo cliques, 124 novos seguidores.",
       "videos": [
         {
           "title": "Mané Buchada/deputado",
           "url": "https://facebook.com/reel/1214878418158275/",
-          "views": 4,
-          "likes": 0,
-          "comments": 1,
-          "shares": 0,
-          "saves": 0,
-          "newFollowers": 0
+          "views": 1650,
+          "likes": 29,
+          "comments": 3,
+          "shares": 2,
+          "saves": 1,
+          "newFollowers": 3
         },
         {
           "title": "Cartório PB 2027",
           "url": "https://facebook.com/reel/1176237554795069/",
-          "views": 982,
+          "views": 1042,
           "likes": 11,
           "comments": 1,
           "shares": 2,
@@ -172,28 +172,28 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 574,
-      "profileLikes": 6479,
-      "views": 88816,
-      "likes": 6478,
-      "comments": 235,
-      "shares": 1233,
-      "note": "11 vídeos públicos medidos; conta da blitz em 6.089 views; deputado estreou com 5.",
+      "followers": 581,
+      "profileLikes": 6581,
+      "views": 89827,
+      "likes": 6580,
+      "comments": 238,
+      "shares": 1242,
+      "note": "11 vídeos públicos medidos; conta da blitz em 6.347 views; deputado com 44 no TikTok e 1.650 no Facebook.",
       "videos": [
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 35200,
-          "likes": 2854,
+          "views": 35600,
+          "likes": 2913,
           "comments": 56,
-          "shares": 236,
+          "shares": 240,
           "saves": 185
         },
         {
           "title": "Chico/blitz BR-230",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718224531093048584",
           "views": 13800,
-          "likes": 1268,
+          "likes": 1269,
           "comments": 78,
           "shares": 460,
           "saves": 90
@@ -202,7 +202,7 @@
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
           "views": 12900,
-          "likes": 915,
+          "likes": 920,
           "comments": 21,
           "shares": 244,
           "saves": 92
@@ -210,26 +210,26 @@
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 7832,
-          "likes": 417,
-          "comments": 24,
+          "views": 7896,
+          "likes": 421,
+          "comments": 26,
           "shares": 46,
           "saves": 36
         },
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 6089,
-          "likes": 150,
-          "comments": 8,
-          "shares": 19,
-          "saves": 11
+          "views": 6347,
+          "likes": 161,
+          "comments": 9,
+          "shares": 20,
+          "saves": 14
         },
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 5689,
-          "likes": 437,
+          "views": 5712,
+          "likes": 444,
           "comments": 18,
           "shares": 104,
           "saves": 25
@@ -237,16 +237,16 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 3333,
-          "likes": 213,
+          "views": 3373,
+          "likes": 220,
           "comments": 8,
-          "shares": 53,
+          "shares": 55,
           "saves": 20
         },
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2160,
+          "views": 2167,
           "likes": 141,
           "comments": 13,
           "shares": 35,
@@ -255,7 +255,7 @@
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1550,
+          "views": 1558,
           "likes": 72,
           "comments": 7,
           "shares": 34,
@@ -264,16 +264,16 @@
         {
           "title": "Cartório PB 2027",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720889832683212052",
-          "views": 258,
-          "likes": 11,
+          "views": 430,
+          "likes": 19,
           "comments": 1,
-          "shares": 2,
-          "saves": 0
+          "shares": 4,
+          "saves": 1
         },
         {
           "title": "Mané Buchada/deputado",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721070672532884788",
-          "views": 5,
+          "views": 44,
           "likes": 0,
           "comments": 1,
           "shares": 0,
@@ -319,15 +319,15 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 76973,
-      "likes": 4164,
+      "views": 77373,
+      "likes": 4223,
       "comments": 126,
-      "shares": 564
+      "shares": 568
     },
     {
       "title": "Chico/blitz BR-230",
       "views": 14052,
-      "likes": 1271,
+      "likes": 1272,
       "comments": 78,
       "shares": 462,
       "partial": true
@@ -335,29 +335,29 @@
     {
       "title": "Origem de Juazeirinho",
       "views": 12977,
-      "likes": 915,
+      "likes": 920,
       "comments": 21,
       "shares": 244,
       "partial": true
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 8046,
-      "likes": 419,
-      "comments": 25,
+      "views": 8110,
+      "likes": 423,
+      "comments": 27,
       "shares": 46
     },
     {
       "title": "Conta da blitz",
-      "views": 6594,
-      "likes": 160,
-      "comments": 9,
-      "shares": 19
+      "views": 6852,
+      "likes": 171,
+      "comments": 10,
+      "shares": 20
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6011,
-      "likes": 439,
+      "views": 6034,
+      "likes": 446,
       "comments": 18,
       "shares": 104,
       "partial": true
@@ -372,14 +372,14 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 3431,
-      "likes": 214,
+      "views": 3471,
+      "likes": 221,
       "comments": 8,
-      "shares": 53
+      "shares": 55
     },
     {
       "title": "Resposta ao José",
-      "views": 2469,
+      "views": 2476,
       "likes": 143,
       "comments": 13,
       "shares": 36,
@@ -387,25 +387,25 @@
     },
     {
       "title": "Mpox",
-      "views": 1789,
+      "views": 1797,
       "likes": 73,
       "comments": 8,
       "shares": 34
     },
     {
-      "title": "Cartório PB 2027",
-      "views": 1240,
-      "likes": 22,
-      "comments": 2,
-      "shares": 4,
+      "title": "Mané Buchada/deputado",
+      "views": 1694,
+      "likes": 29,
+      "comments": 4,
+      "shares": 2,
       "partial": true
     },
     {
-      "title": "Mané Buchada/deputado",
-      "views": 9,
-      "likes": 0,
+      "title": "Cartório PB 2027",
+      "views": 1472,
+      "likes": 30,
       "comments": 2,
-      "shares": 0,
+      "shares": 6,
       "partial": true
     }
   ]
