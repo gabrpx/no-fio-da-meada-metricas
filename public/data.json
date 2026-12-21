@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-20T20:37:00-03:00",
+  "updatedAt": "2026-12-21T08:45:32-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Imposto: 56.326 views no Facebook e 37,2 mil no TikTok (93.526 somadas). Trajanão/Praça Ageu, novo em 20/12: 363 no Facebook + 628 no TikTok (991 somadas). Campina Grande: 806 + 431 (1.237 somadas).",
+  "highlight": "Imposto: 67.492 views no Facebook e 37,7 mil no TikTok (105.192 somadas). Trajanão/Praça Ageu: 651 + 1.142 (1.793 somadas). Campina Grande: 809 + 449 (1.258 somadas).",
   "caveats": [
-    "Coleta de 20/12/2026 à noite (Facebook ~20h28–20h31 via conector; TikTok ~20h31–20h35; YouTube ~20h35–20h36), America/Fortaleza. Nenhum número estimado.",
-    "Views do TikTok acima de 10 mil são exibidas arredondadas pela plataforma (37,2 mil, 14,1 mil, 13,1 mil) e entram assim nas somas.",
-    "TikTok: 11 vídeos públicos medidos; 1 vídeo privado fora da soma. Curtidas do perfil: 6.858; soma por vídeo público: 6.857 (diferença de 1).",
-    "Mané Buchada/deputado e Cartório PB não estavam visíveis na grade do TikTok nesta coleta; fora da soma do TikTok, sem estimativa. No Facebook seguem com 3.931 e 1.044 views.",
-    "Cobertura mudou vs. 19/12: Facebook 11→13 vídeos (Campina Grande e Trajanão/Praça Ageu entraram); TikTok segue com 11 públicos, mas Cartório PB e Mané Buchada/deputado saíram e Campina Grande e Trajanão/Praça Ageu entraram. Parte da variação é troca de cobertura, não só crescimento.",
+    "Coleta de 21/12/2026 de manhã (Facebook ~08h41 via conector; TikTok e YouTube ~08h42–08h45), America/Fortaleza. Nenhum número estimado.",
+    "Views do TikTok acima de 10 mil são exibidas arredondadas pela plataforma (37,7 mil, 14,1 mil, 13,2 mil) e entram assim nas somas.",
+    "TikTok: 11 vídeos públicos medidos; 1 vídeo privado (outra versão de Escolas, 8 views) fora da soma. Curtidas do perfil: 6.969; soma por vídeo público: 6.969.",
+    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 3.960 e 1.050 views.",
+    "Cobertura igual à de 20/12: Facebook 13 vídeos, TikTok 11 públicos, YouTube 4 shorts. Variação vs. fechamento de 20/12 é crescimento, não troca de cobertura.",
     "Seguidores somados: Facebook + TikTok. Inscritos do YouTube não visíveis publicamente.",
-    "YouTube: soma individual 599; total do Sobre 598 na coleta (diferença de 1); nenhum vídeo novo visível (sem Campina Grande/Mané/Trajanão no YouTube nesta leitura).",
-    "Facebook insights de 28 dias fecham em 19/12: 60.171 views, 54.641 espectadores únicos, 3.148 engajamentos incluindo cliques, 178 novos seguidores.",
-    "TikTok: em 2 vídeos o painel de comentários exibiu total maior que o botão (vale-gasolina 24 vs. 19; Resposta ao José 15 vs. 13); entram os números do botão, como nas coletas anteriores. Após a coleta, navegação direta a um vídeo retornou 403, sem afetar os números já lidos.",
+    "YouTube: soma individual 599 e total do Sobre 599 na coleta; nenhum vídeo novo visível.",
+    "Facebook insights de 28 dias fecham em 20/12: 76.244 views, 68.801 espectadores únicos, 4.811 engajamentos incluindo cliques, 246 novos seguidores.",
+    "TikTok: em 2 vídeos o painel de comentários exibiu total maior que o botão (vale-gasolina 24 vs. 19; Resposta ao José 15 vs. 13); entram os números do botão, como nas coletas anteriores.",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 164361,
-    "followers": 835,
-    "likes": 9221,
-    "comments": 387,
-    "shares": 1863
+    "views": 177291,
+    "followers": 870,
+    "likes": 9959,
+    "comments": 418,
+    "shares": 2027
   },
   "previousDay": {
-    "date": "2026-12-19",
-    "label": "vs. ontem (fechamento de 19/12)",
+    "date": "2026-12-20",
+    "label": "vs. ontem (fechamento de 20/12)",
     "totals": {
-      "views": 142464,
-      "followers": 741
+      "views": 164361,
+      "followers": 835
     },
     "platforms": {
       "facebook": {
-        "views": 52039,
-        "followers": 160
+        "views": 70088,
+        "followers": 234
       },
       "tiktok": {
-        "views": 89827,
-        "followers": 581
+        "views": 93674,
+        "followers": 601
       },
       "youtube": {
-        "views": 598,
+        "views": 599,
         "followers": null
       }
     },
-    "coverageNote": "Parte da variação vs. 19/12 é cobertura: Facebook 11→13 vídeos (Campina Grande e Trajanão/Praça Ageu entraram); no TikTok, Cartório PB e Mané Buchada/deputado saíram da grade e Campina Grande e Trajanão/Praça Ageu entraram. Não é só crescimento dos vídeos antigos."
+    "coverageNote": "Cobertura igual à do fechamento de 20/12 (Facebook 13 vídeos, TikTok 11 públicos, YouTube 4 shorts); a variação é crescimento dos mesmos vídeos, sem troca de cobertura."
   },
   "platforms": [
     {
@@ -50,27 +50,27 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 234,
-      "views": 70088,
-      "likes": 2364,
-      "comments": 131,
-      "shares": 565,
-      "note": "Últimos 28 dias (até 19/12): 60.171 views, 54.641 espectadores únicos, 3.148 engajamentos incluindo cliques, 178 novos seguidores.",
+      "followers": 258,
+      "views": 81590,
+      "likes": 2990,
+      "comments": 156,
+      "shares": 715,
+      "note": "Últimos 28 dias (até 20/12): 76.244 views, 68.801 espectadores únicos, 4.811 engajamentos incluindo cliques, 246 novos seguidores.",
       "videos": [
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://facebook.com/reel/2339282066945309/",
-          "views": 363,
-          "likes": 6,
+          "views": 651,
+          "likes": 10,
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "newFollowers": 0
+          "newFollowers": 1
         },
         {
           "title": "Campina Grande",
           "url": "https://facebook.com/reel/1913471863145327/",
-          "views": 806,
+          "views": 809,
           "likes": 6,
           "comments": 1,
           "shares": 2,
@@ -80,7 +80,7 @@
         {
           "title": "Mané Buchada/deputado",
           "url": "https://facebook.com/reel/1214878418158275/",
-          "views": 3931,
+          "views": 3960,
           "likes": 80,
           "comments": 7,
           "shares": 19,
@@ -90,7 +90,7 @@
         {
           "title": "Cartório PB 2027",
           "url": "https://facebook.com/reel/1176237554795069/",
-          "views": 1044,
+          "views": 1050,
           "likes": 11,
           "comments": 1,
           "shares": 2,
@@ -100,17 +100,17 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://facebook.com/reel/1344291294556954/",
-          "views": 56326,
-          "likes": 2194,
-          "comments": 119,
-          "shares": 536,
-          "saves": 128,
-          "newFollowers": 182
+          "views": 67492,
+          "likes": 2816,
+          "comments": 144,
+          "shares": 686,
+          "saves": 172,
+          "newFollowers": 220
         },
         {
           "title": "Bandeira da Paraíba/NEGO",
           "url": "https://facebook.com/reel/1198016036023798/",
-          "views": 5734,
+          "views": 5740,
           "likes": 46,
           "comments": 0,
           "shares": 3,
@@ -120,7 +120,7 @@
         {
           "title": "Conta da blitz (01h01)",
           "url": "https://facebook.com/reel/2373371860128124/",
-          "views": 526,
+          "views": 528,
           "likes": 10,
           "comments": 1,
           "shares": 0,
@@ -160,7 +160,7 @@
         {
           "title": "Mpox",
           "url": "https://facebook.com/reel/1518388083482599/",
-          "views": 241,
+          "views": 242,
           "likes": 1,
           "comments": 1,
           "shares": 0,
@@ -180,7 +180,7 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://facebook.com/reel/1835775685222552/",
-          "views": 102,
+          "views": 103,
           "likes": 1,
           "comments": 0,
           "shares": 0,
@@ -194,54 +194,54 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 601,
-      "profileLikes": 6858,
-      "views": 93674,
-      "likes": 6857,
-      "comments": 256,
-      "shares": 1298,
-      "note": "11 vídeos públicos medidos; Trajanão/Praça Ageu novo (628) e Campina Grande (431); Mané Buchada/deputado e Cartório PB não visíveis na grade nesta coleta.",
+      "followers": 612,
+      "profileLikes": 6969,
+      "views": 95102,
+      "likes": 6969,
+      "comments": 262,
+      "shares": 1312,
+      "note": "11 vídeos públicos medidos; Trajanão/Praça Ageu 1.142 e Campina Grande 449; Mané Buchada/deputado e Cartório PB seguem não visíveis na grade.",
       "videos": [
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 37200,
-          "likes": 3070,
-          "comments": 70,
-          "shares": 258,
-          "saves": 195
+          "views": 37700,
+          "likes": 3117,
+          "comments": 73,
+          "shares": 260,
+          "saves": 201
         },
         {
           "title": "Chico/blitz BR-230",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718224531093048584",
           "views": 14100,
-          "likes": 1286,
+          "likes": 1293,
           "comments": 78,
-          "shares": 462,
+          "shares": 468,
           "saves": 91
         },
         {
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
-          "views": 13100,
-          "likes": 930,
+          "views": 13200,
+          "likes": 940,
           "comments": 21,
-          "shares": 249,
-          "saves": 93
+          "shares": 251,
+          "saves": 95
         },
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 8227,
-          "likes": 443,
-          "comments": 27,
+          "views": 8359,
+          "likes": 448,
+          "comments": 28,
           "shares": 48,
           "saves": 38
         },
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 6851,
+          "views": 6869,
           "likes": 169,
           "comments": 10,
           "shares": 24,
@@ -250,8 +250,8 @@
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 5805,
-          "likes": 456,
+          "views": 5832,
+          "likes": 459,
           "comments": 19,
           "shares": 104,
           "saves": 25
@@ -259,16 +259,16 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 3546,
-          "likes": 232,
+          "views": 3640,
+          "likes": 238,
           "comments": 9,
-          "shares": 59,
+          "shares": 62,
           "saves": 23
         },
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2187,
+          "views": 2191,
           "likes": 141,
           "comments": 13,
           "shares": 36,
@@ -277,29 +277,29 @@
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1599,
-          "likes": 74,
+          "views": 1620,
+          "likes": 75,
           "comments": 7,
           "shares": 34,
           "saves": 6
         },
         {
-          "title": "Campina Grande",
-          "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721225410142326037",
-          "views": 431,
-          "likes": 22,
-          "comments": 1,
-          "shares": 2,
-          "saves": 2
-        },
-        {
           "title": "Trajanão/Praça Ageu",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721434149780753685",
-          "views": 628,
-          "likes": 34,
+          "views": 1142,
+          "likes": 66,
+          "comments": 3,
+          "shares": 23,
+          "saves": 5
+        },
+        {
+          "title": "Campina Grande",
+          "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721225410142326037",
+          "views": 449,
+          "likes": 23,
           "comments": 1,
-          "shares": 22,
-          "saves": 2
+          "shares": 2,
+          "saves": 3
         }
       ]
     },
@@ -313,7 +313,7 @@
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Inscritos não visíveis publicamente; total do Sobre 598 e soma individual 599 na coleta; sem vídeo novo visível em 20/12.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Inscritos não visíveis publicamente; total do Sobre 599 e soma individual 599 na coleta; sem vídeo novo visível em 21/12.",
       "videos": [
         {
           "title": "A conta da BR-230 entre Soledade e Juazeirinho não fecha",
@@ -341,50 +341,50 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 93526,
-      "likes": 5264,
-      "comments": 189,
-      "shares": 794
+      "views": 105192,
+      "likes": 5933,
+      "comments": 217,
+      "shares": 946
     },
     {
       "title": "Chico/blitz BR-230",
       "views": 14785,
-      "likes": 1289,
+      "likes": 1296,
       "comments": 78,
-      "shares": 464
+      "shares": 470
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 13177,
-      "likes": 930,
+      "views": 13277,
+      "likes": 940,
       "comments": 21,
-      "shares": 249,
+      "shares": 251,
       "partial": true
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 8444,
-      "likes": 445,
-      "comments": 28,
+      "views": 8576,
+      "likes": 450,
+      "comments": 29,
       "shares": 48
     },
     {
       "title": "Conta da blitz",
-      "views": 7377,
+      "views": 7397,
       "likes": 179,
       "comments": 11,
       "shares": 24
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6129,
-      "likes": 458,
+      "views": 6156,
+      "likes": 461,
       "comments": 19,
       "shares": 104
     },
     {
       "title": "Bandeira da Paraíba/NEGO",
-      "views": 5734,
+      "views": 5740,
       "likes": 46,
       "comments": 0,
       "shares": 3,
@@ -392,7 +392,7 @@
     },
     {
       "title": "Mané Buchada/deputado",
-      "views": 3931,
+      "views": 3960,
       "likes": 80,
       "comments": 7,
       "shares": 19,
@@ -400,46 +400,46 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 3648,
-      "likes": 233,
+      "views": 3743,
+      "likes": 239,
       "comments": 9,
-      "shares": 59
+      "shares": 62
     },
     {
       "title": "Resposta ao José",
-      "views": 2498,
+      "views": 2502,
       "likes": 143,
       "comments": 13,
       "shares": 37
     },
     {
       "title": "Mpox",
-      "views": 1840,
-      "likes": 75,
+      "views": 1862,
+      "likes": 76,
       "comments": 8,
       "shares": 34
     },
     {
+      "title": "Trajanão/Praça Ageu",
+      "views": 1793,
+      "likes": 76,
+      "comments": 3,
+      "shares": 23
+    },
+    {
       "title": "Campina Grande",
-      "views": 1237,
-      "likes": 28,
+      "views": 1258,
+      "likes": 29,
       "comments": 2,
       "shares": 4
     },
     {
       "title": "Cartório PB 2027",
-      "views": 1044,
+      "views": 1050,
       "likes": 11,
       "comments": 1,
       "shares": 2,
       "partial": true
-    },
-    {
-      "title": "Trajanão/Praça Ageu",
-      "views": 991,
-      "likes": 40,
-      "comments": 1,
-      "shares": 22
     }
   ]
 }
