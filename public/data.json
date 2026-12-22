@@ -1,48 +1,47 @@
 {
-  "updatedAt": "2026-12-21T21:10:00-03:00",
+  "updatedAt": "2026-12-22T08:48:02-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Imposto segue disparado: 108K no Facebook (arredondado) + 39K no TikTok. Vídeo novo do Pix entrou às 20h31 (63 views no TikTok, 0 nos insights do FB). Salário mínimo somou 3.445 views nas duas versões do FB + TikTok.",
+  "highlight": "Imposto explodiu no Facebook: 108K→167K (arredondado) da noite pra manhã. Pix taxado somou 568 views (453 FB + 115 TikTok); salário mínimo, 3.927 nas três versões.",
   "caveats": [
-    "Coleta de 21/12/2026 à noite (Facebook ~20h28–21h10 via conector; TikTok ~20h31–21h09; YouTube ~20h45), America/Fortaleza. Nenhum número estimado.",
-    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 108K (=108.000); TikTok Imposto 39K, Origem 13,4K e Chico/BR-230 14,3K.",
-    "Cobertura mudou vs. fechamento de 20/12: entraram salário mínimo (Facebook 2 versões no ar) e Pix taxado (novo às 20h31, Facebook + TikTok). Facebook 16 vídeos, TikTok 13 públicos, YouTube 4 shorts. Parte do salto é vídeo novo/cobertura; o grosso é crescimento do Imposto no Facebook.",
-    "Pix no Facebook: 0 views/reações nos insights às 21h10 (publicado 20h31) — provável atraso de atualização dos insights, registrado como exibido, sem estimativa.",
-    "TikTok: 1 vídeo privado (outra versão de Escolas, 8 views) fora da soma. Curtidas do perfil: 7.231 às 21h01; soma por vídeo público: 7.228 (números subindo durante a coleta; salário mínimo exibiu 5 curtidas no vídeo e 6 nas sugestões).",
-    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 3.967 e 1.055 views.",
+    "Coleta de 22/12/2026 de manhã (Facebook ~8h41–8h43 via conector; TikTok ~8h42–8h47; YouTube ~8h45), America/Fortaleza. Nenhum número estimado.",
+    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 167K (=167.000); TikTok Imposto 39,7K (=39.700), Origem 13,4K (=13.400) e Chico/BR-230 14,4K (=14.400).",
+    "Cobertura igual à do fechamento de 21/12: Facebook 16 vídeos, TikTok 13 públicos, YouTube 4 shorts. O salto vs. ontem é crescimento, não cobertura.",
+    "TikTok: 1 vídeo privado (outra versão de Escolas, 8 views) fora da soma. Curtidas do perfil: 7.357 às 8h42 e 7.358 às 8h45; soma por vídeo público: 7.358.",
+    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 3.984 e 1.062 views.",
     "Seguidores somados: Facebook + TikTok. Inscritos do YouTube não visíveis publicamente.",
     "YouTube: soma individual 599 e total do Sobre 599 na coleta; nenhum vídeo novo visível.",
-    "Facebook insights de 28 dias fecham em 20/12: 76.249 views, 68.801 espectadores únicos, 4.811 engajamentos incluindo cliques, 246 novos seguidores.",
+    "Facebook insights de 28 dias (24/11–21/12): 176K views e 156K espectadores únicos (arredondados pela plataforma), 11.134 engajamentos incluindo cliques, 383 novos seguidores.",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 224225,
-    "followers": 1002,
-    "likes": 11320,
-    "comments": 555,
-    "shares": 2392
+    "views": 285635,
+    "followers": 1046,
+    "likes": 12789,
+    "comments": 668,
+    "shares": 2900
   },
   "previousDay": {
-    "date": "2026-12-20",
-    "label": "vs. ontem (fechamento de 20/12)",
+    "date": "2026-12-21",
+    "label": "vs. ontem (fechamento de 21/12)",
     "totals": {
-      "views": 164361,
-      "followers": 835
+      "views": 224225,
+      "followers": 1002
     },
     "platforms": {
       "facebook": {
-        "views": 70088,
-        "followers": 234
+        "views": 125464,
+        "followers": 367
       },
       "tiktok": {
-        "views": 93674,
-        "followers": 601
+        "views": 98162,
+        "followers": 635
       },
       "youtube": {
         "views": 599,
         "followers": null
       }
     },
-    "coverageNote": "Cobertura maior que a do fechamento de 20/12: entraram salário mínimo (Facebook 13→16 vídeos com o Pix, TikTok 11→13 públicos; YouTube 4). Parte do salto é vídeo novo/cobertura; o grosso é crescimento do Imposto no Facebook."
+    "coverageNote": "Mesma cobertura do fechamento de 21/12 (Facebook 16 vídeos, TikTok 13 públicos, YouTube 4 shorts): o salto é crescimento, puxado pelo Imposto no Facebook (108K→167K, valores arredondados pela plataforma)."
   },
   "platforms": [
     {
@@ -50,29 +49,29 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 367,
-      "views": 125464,
-      "likes": 4092,
-      "comments": 282,
-      "shares": 1034,
-      "note": "Últimos 28 dias (até 20/12): 76.249 views, 68.801 espectadores únicos, 4.811 engajamentos incluindo cliques, 246 novos seguidores. Imposto exibido arredondado como 108K. Pix novo (20h31) ainda com 0 views nos insights às 21h10.",
+      "followers": 398,
+      "views": 185315,
+      "likes": 5431,
+      "comments": 392,
+      "shares": 1526,
+      "note": "Últimos 28 dias (24/11–21/12, insights): 176K views (arredondado), 156K espectadores únicos (arredondado), 11.134 engajamentos incluindo cliques, 383 novos seguidores. Imposto exibido arredondado como 167K. Pix (publicado 21/12 20h31) já com 453 views.",
       "videos": [
         {
           "title": "Pix taxado? Alberto/mercadinho (novo)",
           "url": "https://facebook.com/reel/1796931108039796/",
-          "views": 0,
-          "likes": 0,
+          "views": 453,
+          "likes": 3,
           "comments": 0,
           "shares": 0,
-          "saves": 0,
+          "saves": 1,
           "newFollowers": 0
         },
         {
           "title": "Salário mínimo R$ 1.743 (repost)",
           "url": "https://facebook.com/reel/1715491923304146/",
-          "views": 1799,
-          "likes": 24,
-          "comments": 4,
+          "views": 1880,
+          "likes": 27,
+          "comments": 5,
           "shares": 4,
           "saves": 3,
           "newFollowers": 1
@@ -80,18 +79,18 @@
         {
           "title": "Salário mínimo R$ 1.743 (versão anterior, ainda no ar)",
           "url": "https://facebook.com/reel/2134535233847607/",
-          "views": 1508,
-          "likes": 14,
+          "views": 1773,
+          "likes": 18,
           "comments": 5,
-          "shares": 3,
+          "shares": 4,
           "saves": 0,
           "newFollowers": 2
         },
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://facebook.com/reel/2339282066945309/",
-          "views": 661,
-          "likes": 10,
+          "views": 669,
+          "likes": 11,
           "comments": 0,
           "shares": 0,
           "saves": 0,
@@ -100,7 +99,7 @@
         {
           "title": "Campina Grande",
           "url": "https://facebook.com/reel/1913471863145327/",
-          "views": 817,
+          "views": 823,
           "likes": 6,
           "comments": 1,
           "shares": 2,
@@ -110,7 +109,7 @@
         {
           "title": "Mané Buchada/deputado",
           "url": "https://facebook.com/reel/1214878418158275/",
-          "views": 3967,
+          "views": 3984,
           "likes": 80,
           "comments": 12,
           "shares": 19,
@@ -120,8 +119,8 @@
         {
           "title": "Cartório PB 2027",
           "url": "https://facebook.com/reel/1176237554795069/",
-          "views": 1055,
-          "likes": 11,
+          "views": 1062,
+          "likes": 12,
           "comments": 1,
           "shares": 2,
           "saves": 1,
@@ -130,7 +129,7 @@
         {
           "title": "Conta da blitz (01h01)",
           "url": "https://facebook.com/reel/2373371860128124/",
-          "views": 531,
+          "views": 533,
           "likes": 10,
           "comments": 1,
           "shares": 0,
@@ -140,7 +139,7 @@
         {
           "title": "Bandeira da Paraíba/NEGO",
           "url": "https://facebook.com/reel/1198016036023798/",
-          "views": 5749,
+          "views": 5756,
           "likes": 46,
           "comments": 0,
           "shares": 3,
@@ -150,7 +149,7 @@
         {
           "title": "Mpox",
           "url": "https://facebook.com/reel/1518388083482599/",
-          "views": 251,
+          "views": 254,
           "likes": 1,
           "comments": 1,
           "shares": 0,
@@ -160,17 +159,17 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://facebook.com/reel/1344291294556954/",
-          "views": 108000,
-          "likes": 3880,
-          "comments": 256,
-          "shares": 998,
-          "saves": 236,
-          "newFollowers": 277
+          "views": 167000,
+          "likes": 5207,
+          "comments": 365,
+          "shares": 1489,
+          "saves": 311,
+          "newFollowers": 349
         },
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://facebook.com/reel/1835775685222552/",
-          "views": 105,
+          "views": 106,
           "likes": 1,
           "comments": 0,
           "shares": 0,
@@ -210,7 +209,7 @@
         {
           "title": "Chico/blitz BR-230",
           "url": "https://facebook.com/reel/1714057086834307/",
-          "views": 255,
+          "views": 256,
           "likes": 3,
           "comments": 0,
           "shares": 2,
@@ -224,19 +223,19 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 635,
-      "profileLikes": 7231,
-      "views": 98162,
-      "likes": 7228,
-      "comments": 273,
-      "shares": 1358,
-      "note": "13 vídeos públicos medidos (entrou o Pix taxado, 63 views); 1 privado fora da soma; Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil 7.231; soma por vídeo público 7.228 (números em movimento na coleta).",
+      "followers": 648,
+      "profileLikes": 7358,
+      "views": 99721,
+      "likes": 7358,
+      "comments": 276,
+      "shares": 1374,
+      "note": "13 vídeos públicos medidos; 1 privado (8 views) fora da soma; Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil 7.358 na reconferência das 8h45.",
       "videos": [
         {
           "title": "Pix taxado? Alberto/mercadinho (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721906050869366024",
-          "views": 63,
-          "likes": 1,
+          "views": 115,
+          "likes": 4,
           "comments": 1,
           "shares": 0,
           "saves": 0
@@ -244,25 +243,25 @@
         {
           "title": "Salário mínimo R$ 1.743",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721796872234470676",
-          "views": 138,
-          "likes": 5,
+          "views": 274,
+          "likes": 11,
           "comments": 1,
           "shares": 0,
-          "saves": 0
+          "saves": 1
         },
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721434149780753685",
-          "views": 1701,
-          "likes": 106,
-          "comments": 5,
-          "shares": 28,
-          "saves": 9
+          "views": 1993,
+          "likes": 121,
+          "comments": 6,
+          "shares": 30,
+          "saves": 10
         },
         {
           "title": "Campina Grande",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721225410142326037",
-          "views": 477,
+          "views": 481,
           "likes": 25,
           "comments": 1,
           "shares": 2,
@@ -271,17 +270,17 @@
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 6885,
-          "likes": 169,
+          "views": 6893,
+          "likes": 170,
           "comments": 10,
-          "shares": 24,
+          "shares": 25,
           "saves": 14
         },
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1652,
-          "likes": 75,
+          "views": 1662,
+          "likes": 76,
           "comments": 7,
           "shares": 34,
           "saves": 6
@@ -289,17 +288,17 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 39000,
-          "likes": 3270,
-          "comments": 80,
-          "shares": 282,
-          "saves": 214
+          "views": 39700,
+          "likes": 3352,
+          "comments": 81,
+          "shares": 293,
+          "saves": 217
         },
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 3763,
-          "likes": 242,
+          "views": 3807,
+          "likes": 244,
           "comments": 9,
           "shares": 64,
           "saves": 23
@@ -307,34 +306,34 @@
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 8638,
-          "likes": 466,
+          "views": 8808,
+          "likes": 471,
           "comments": 28,
           "shares": 54,
-          "saves": 38
+          "saves": 39
         },
         {
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
           "views": 13400,
-          "likes": 950,
+          "likes": 954,
           "comments": 21,
-          "shares": 254,
-          "saves": 95
+          "shares": 255,
+          "saves": 96
         },
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 5926,
-          "likes": 460,
-          "comments": 19,
+          "views": 5957,
+          "likes": 461,
+          "comments": 20,
           "shares": 104,
-          "saves": 25
+          "saves": 26
         },
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2219,
+          "views": 2231,
           "likes": 145,
           "comments": 13,
           "shares": 36,
@@ -343,10 +342,10 @@
         {
           "title": "Chico/blitz BR-230",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718224531093048584",
-          "views": 14300,
-          "likes": 1314,
+          "views": 14400,
+          "likes": 1324,
           "comments": 78,
-          "shares": 476,
+          "shares": 477,
           "saves": 93
         }
       ]
@@ -361,7 +360,7 @@
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Inscritos não visíveis publicamente; total do Sobre 599 e soma individual 599 na coleta; sem vídeo novo visível em 21/12.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Inscritos não visíveis publicamente; total do Sobre 599 e soma individual 599 na coleta; sem vídeo novo visível em 22/12.",
       "videos": [
         {
           "title": "A conta da BR-230 entre Soledade e Juazeirinho não fecha",
@@ -389,50 +388,50 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 147000,
-      "likes": 7150,
-      "comments": 336,
-      "shares": 1280
+      "views": 206700,
+      "likes": 8559,
+      "comments": 446,
+      "shares": 1782
     },
     {
       "title": "Chico/blitz BR-230",
-      "views": 14985,
-      "likes": 1317,
+      "views": 15086,
+      "likes": 1327,
       "comments": 78,
-      "shares": 478
+      "shares": 479
     },
     {
       "title": "Origem de Juazeirinho",
       "views": 13477,
-      "likes": 950,
+      "likes": 954,
       "comments": 21,
-      "shares": 254,
+      "shares": 255,
       "partial": true
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 8857,
-      "likes": 468,
+      "views": 9027,
+      "likes": 473,
       "comments": 29,
       "shares": 54
     },
     {
       "title": "Conta da blitz",
-      "views": 7416,
-      "likes": 179,
+      "views": 7426,
+      "likes": 180,
       "comments": 11,
-      "shares": 24
+      "shares": 25
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6252,
-      "likes": 462,
-      "comments": 19,
+      "views": 6283,
+      "likes": 463,
+      "comments": 20,
       "shares": 104
     },
     {
       "title": "Bandeira da Paraíba/NEGO",
-      "views": 5749,
+      "views": 5756,
       "likes": 46,
       "comments": 0,
       "shares": 3,
@@ -440,66 +439,66 @@
     },
     {
       "title": "Mané Buchada/deputado",
-      "views": 3967,
+      "views": 3984,
       "likes": 80,
       "comments": 12,
       "shares": 19,
       "partial": true
     },
     {
+      "title": "Salário mínimo R$ 1.743",
+      "views": 3927,
+      "likes": 56,
+      "comments": 11,
+      "shares": 8
+    },
+    {
       "title": "Escolas/ficar ou sair",
-      "views": 3868,
-      "likes": 243,
+      "views": 3913,
+      "likes": 245,
       "comments": 9,
       "shares": 64
     },
     {
-      "title": "Salário mínimo R$ 1.743",
-      "views": 3445,
-      "likes": 43,
-      "comments": 10,
-      "shares": 7
+      "title": "Trajanão/Praça Ageu",
+      "views": 2662,
+      "likes": 132,
+      "comments": 6,
+      "shares": 30
     },
     {
       "title": "Resposta ao José",
-      "views": 2532,
+      "views": 2544,
       "likes": 147,
       "comments": 13,
       "shares": 37
     },
     {
-      "title": "Trajanão/Praça Ageu",
-      "views": 2362,
-      "likes": 116,
-      "comments": 5,
-      "shares": 28
-    },
-    {
       "title": "Mpox",
-      "views": 1903,
-      "likes": 76,
+      "views": 1916,
+      "likes": 77,
       "comments": 8,
       "shares": 34
     },
     {
       "title": "Campina Grande",
-      "views": 1294,
+      "views": 1304,
       "likes": 31,
       "comments": 2,
       "shares": 4
     },
     {
       "title": "Cartório PB 2027",
-      "views": 1055,
-      "likes": 11,
+      "views": 1062,
+      "likes": 12,
       "comments": 1,
       "shares": 2,
       "partial": true
     },
     {
       "title": "Pix taxado? Alberto/mercadinho",
-      "views": 63,
-      "likes": 1,
+      "views": 568,
+      "likes": 7,
       "comments": 1,
       "shares": 0
     }
