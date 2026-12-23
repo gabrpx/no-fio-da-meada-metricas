@@ -1,79 +1,79 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T07:41:52-03:00",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T07:42:40-03:00",
   "timezone": "America/Fortaleza",
   "intro": "Auditoria de conteúdo do dia: 5 temas do dia a dia que geram debate político nos comentários sem o vídeo tomar partido. Conta e fato na tela, dois lados defensáveis, pergunta binária no fecho.",
-  "leituraDoCanal": "Fechamento de 21/12 à noite: 224.225 views e 1.002 seguidores somados, contra 164.361 views e 835 em 20/12 (▲ +59.864 views, +36,4%; ▲ +167 seguidores, +20,0%) — cobertura maior, com salário mínimo e Pix taxado entrando, mas o grosso é o Imposto Pop/R15/S 1000 RR, que chegou a 147.000 views somadas (65,6% do canal), 336 comentários e 1.280 compartilhamentos. Salário mínimo somou 3.445 views nas versões medidas e o Pix estreou com 63 views no TikTok (Facebook ainda zerado nos insights na coleta). Leitura: conta no bolso com prazo e dois lados segue o motor; hoje a fila aposta em prazo vencendo hoje (Refis), multa com data marcada (CNH), passagem que pesa no mês, ceia com diferença de preço na mesma cidade e restituição com consulta abrindo hoje — sem repetir os temas dos últimos 7 dias nem as pautas de ontem.",
+  "leituraDoCanal": "Fechamento de 22/12 à noite: 332.436 views e 1.136 seguidores somados, contra 224.225 views e 1.002 no fechamento de 21/12 (▲ +108.211 views, +48,3%; ▲ +134 seguidores, +13,4%) — cobertura maior pelo vídeo novo da foto do empreendedor, que estreou com 7.771 views somadas em cerca de 4 horas, mas o motor segue sendo o Imposto Pop/R15/S 1000 RR: 243.100 views somadas, 73,1% do canal, 524 comentários e 2.147 compartilhamentos. Pix taxado somou 1.797 views e o salário mínimo, 4.072. Leitura: conta no bolso com fiscalização, prazo e dois lados é o que puxa; hoje a fila aposta na folga que virou preço do gás, dinheiro esquecido com prazo dia 30, IPVA de moto e de motorista de aplicativo na Paraíba, bandeira da luz anunciada hoje e roupa sem nota apreendida na BR-230 — sem repetir os temas dos últimos 7 dias nem as pautas de ontem.",
   "suggestions": [
     {
       "rank": 1,
-      "title": "Paraíba, hoje é o último dia: dívida de imposto com multa e juros zerados?",
-      "hook": "Hoje, terça, acaba o prazo na Paraíba pra renegociar dívida de ICMS com 100% de desconto em multa e juros. Quem pagou em dia, fica como?",
-      "fact": "A Sefaz-PB prorrogou até hoje, 22/12/2026, a adesão ao Refis do ICMS 2026 (Decreto 49.367, após instabilidade nos sistemas no dia 18); o pagamento em cota única segue até amanhã, 23/12. Entram débitos de ICMS — o imposto que já vem embutido no preço da mercadoria — vencidos até 30/06/2026, com redução de 100% das multas e dos juros e de 95% das multas por obrigação acessória (papelada). Conta pra tela: o desconto zera multa e juros, mas não apaga o imposto principal — quem devia o imposto continua devendo o imposto. Adesão e simulação pela Sefaz Virtual ou presencial em 20 municípios. Auditar antes de roteirizar: condições de parcelamento e quem pode aderir, direto na simulação oficial.",
+      "title": "Paraíba, duas folgas por semana: e o botijão subiu R$ 5?",
+      "hook": "Desde 16 de dezembro, quem tem carteira assinada tem duas folgas por semana. Na Paraíba, o botijão de gás subiu cerca de R$ 5 no mesmo dia. Quem paga a folga?",
+      "fact": "A Emenda Constitucional 141/2026 acabou com a escala 6x1 como regra: desde 16/12/2026 a jornada máxima caiu de 44 para 42 horas por semana, com dois dias de descanso remunerado e sem corte de salário; em 16/12/2027 cai para 40 horas. No mesmo 16/12, o Sinregás-PB anunciou alta de cerca de R$ 5 no botijão de gás na Paraíba, atribuída pelo sindicato à contratação de mais gente pra manter o atendimento no sábado na escala 5x2; o Procon-JP passou a fiscalizar se o aumento é justificado, e na pesquisa de 30/11 o botijão à vista já variava de R$ 110 a R$ 125 em João Pessoa. Conta pra tela: R$ 5 a mais por botijão, um por mês, são R$ 60 por ano — e um botijão de R$ 125 passa de dois dias de salário mínimo atual (R$ 1.621 ÷ 30 ≈ R$ 54 por dia). Auditar antes de roteirizar: preço médio do botijão hoje em Campina Grande/Juazeirinho e o resultado da fiscalização do Procon.",
       "debate": [
-        "Lado A: mercadinho e empresa pequena sufocados ganham chance de ficar em dia, manter emprego e voltar a comprar e vender sem trava.",
-        "Lado B: quem pagou tudo em dia, apertado, vê quem atrasou ganhar perdão de multa e juros — o certo vira trouxa."
+        "Lado A: duas folgas são direito e qualidade de vida; empresa que lucrava com a 6x1 tem que se organizar sem jogar tudo no preço.",
+        "Lado B: folga a mais exige contratar mais gente, e o custo aparece no gás, no mercado e no serviço — quem paga é o consumidor, inclusive o trabalhador."
       ],
-      "closingQuestion": "Perdão de multa e juros pra quem atrasou: fôlego pra empresa ou injustiça com quem pagou em dia?",
-      "technique": "Prazo/urgência vencendo hoje + número chocante dos 100% + dilema moral pagou em dia × atrasou, que todo comerciante e cliente comentam.",
-      "risk": "Não dizer que a dívida some: o imposto principal continua. E não prometer o desconto pra qualquer dívida — é ICMS vencido até 30/06/2026.",
-      "source": "https://www.sefaz.pb.gov.br/announcements/18296-prazo-de-adesao-ao-refis-do-icms-2026-e-prorrogado-ate-22-de-dezembro"
+      "closingQuestion": "Duas folgas por semana: conquista do trabalhador ou conta que volta no preço do gás?",
+      "technique": "Comparação injusta folga × botijão + tradução em dias de salário + todo mundo conta nos comentários se a escala já mudou no emprego e quanto pagou no gás.",
+      "risk": "Não cravar que toda alta de preço é culpa da 5x2: a ligação é a explicação do sindicato do gás, e o Procon fiscaliza abuso. Preço final varia por revenda.",
+      "source": "https://sites.joaopessoa.pb.gov.br/procon/fiscalizacao-de-gas-de-cozinha-15-12-2026/"
     },
     {
       "rank": 2,
-      "title": "Paraíba, CNH vencida: até 8 de janeiro ou multa de R$ 293?",
-      "hook": "Sua carteira venceu entre junho e dezembro? Você tem até 8 de janeiro pra renovar. Dia 9, a multa é R$ 293,47 e a moto pode ficar retida.",
-      "fact": "Motoristas da Paraíba e do Brasil com CNH ou ACC vencidas entre 05/06 e 08/12/2026 tiveram a validade prorrogada até 09/12 e ganharam mais 30 dias: podem dirigir e renovar até 08/01/2027 (Deliberação Contran 279, Resolução 1.033/2026), sem precisar pedir nada ao Detran. A partir de 09/01, dirigir com a habilitação vencida há mais de 30 dias é infração gravíssima: multa de R$ 293,47, 7 pontos e retenção do veículo até aparecer outro condutor habilitado. Conta pra tela: R$ 293,47 são mais de 5 dias de salário mínimo atual (R$ 1.621 ÷ 30 ≈ R$ 54 por dia). Não vale pra quem está suspenso ou cassado. Auditar antes de roteirizar: custo e agendamento da renovação no Detran-PB.",
+      "title": "Paraíba, R$ 291 milhões esquecidos: seu abono vence dia 30?",
+      "hook": "Tem 265 mil trabalhadores com dinheiro do abono salarial parado, somando R$ 291,1 milhões. O prazo pra sacar acaba dia 30 de dezembro. Você conferiu o seu?",
+      "fact": "Segundo o Ministério do Trabalho e Emprego, 265.180 trabalhadores ainda não sacaram o abono salarial PIS/Pasep de 2026 (ano-base 2024), com R$ 291,1 milhões disponíveis na Caixa e no Banco do Brasil; o saque vai até 30/12/2026. O valor vai de R$ 136 a R$ 1.621 conforme os meses trabalhados com carteira assinada em 2024 — a média esquecida é de cerca de R$ 1,1 mil por pessoa. Conta pra tela: quem trabalhou 8 meses em 2024 tem R$ 1.081 esperando. Tem direito quem está inscrito no PIS/Pasep há pelo menos 5 anos, trabalhou no mínimo 30 dias em 2024 e recebeu em média até R$ 2.766 por mês. Depois do dia 30 o dinheiro volta ao FAT e só sai por recurso ao Ministério. Consulta gratuita na Carteira de Trabalho Digital. Auditar antes de roteirizar: balanço mais recente do Ministério, pois o número de não sacados cai a cada dia.",
       "debate": [
-        "Lado A: prazo extra evita punir quem foi pego pela mudança de sistema e dá tempo de renovar sem correria de fim de ano.",
-        "Lado B: carteira vencida é carteira vencida — exame atrasado coloca todo mundo em risco e a regra tinha que valer igual pra todos."
+        "Lado A: é dinheiro do trabalhador parado por falta de aviso; o governo devia avisar um por um antes de recolher.",
+        "Lado B: o calendário foi divulgado o ano todo e a consulta é grátis no celular; quem não confere, perde o prazo."
       ],
-      "closingQuestion": "Prazo extra pra renovar a CNH: bom senso ou afrouxaram a fiscalização?",
-      "technique": "Prazo com data marcada + tradução da multa em dias de salário + público de moto do canal conferindo a própria carteira nos comentários.",
-      "risk": "Deixar claro o recorte: só vencimentos de 05/06 a 08/12/2026. Quem venceu depois segue a tolerância normal de 30 dias.",
-      "source": "https://paraibabusiness.com.br/cnh-prorrogada-motoristas-tem-ate-8-de-janeiro-para-renovar/"
+      "closingQuestion": "Dinheiro esquecido voltando pro fundo dia 30: falta de aviso ou descuido de quem não conferiu?",
+      "technique": "Prazo/urgência com data + número chocante dos R$ 291,1 milhões traduzido em média por pessoa + todo mundo corre pra consultar e volta pra comentar.",
+      "risk": "Não dizer que o dinheiro some pra sempre: após 30/12 dá pra pedir por recurso em até 5 anos. E alertar contra golpe: consulta só nos canais oficiais, sem link de terceiros.",
+      "source": "https://rankia.com.br/abono-pis-pasep-2026-prazo-saque-30-dezembro/"
     },
     {
       "rank": 3,
-      "title": "Paraíba, passagem a R$ 5,45: R$ 239,80 por mês pra ir trabalhar?",
-      "hook": "Em João Pessoa, ir e voltar de ônibus todo dia útil custa R$ 239,80 por mês. E a prefeitura abriu mais R$ 200 mil pra segurar a passagem. Quem paga essa conta?",
-      "fact": "A passagem convencional de João Pessoa está em R$ 5,45 desde 25/01/2026 (era R$ 4,90 em 2024 e R$ 5,20 em 2025, alta de 11,22% em dois anos) e o valor de 2027 ainda não foi anunciado. Em 14/12, a prefeitura abriu crédito suplementar de R$ 200 mil (Decreto 11.476/2026) pro subsídio do transporte — dinheiro público que ajuda a pagar o custo do ônibus pra passagem não subir tudo de uma vez — remanejado da fiscalização de trânsito da Semob. Conta pra tela: 2 passagens por dia × 22 dias úteis = R$ 239,80 por mês, sem desconto. As empresas já cogitaram até suspender ônibus aos domingos alegando dificuldade financeira. Auditar antes de roteirizar: se o crédito já foi repassado e a planilha de custo do sistema.",
+      "title": "Paraíba, IPVA 2027: moto até 170 não paga, motorista de app também não?",
+      "hook": "Na Paraíba, mais de 320 mil donos de moto até 170 cilindradas não pagam IPVA em 2027. E agora motorista de aplicativo também entra na isenção. Quem sobra pagando?",
+      "fact": "A Sefaz-PB publicou o calendário do IPVA 2027 (Portaria 255/2026): cota única com 10% de desconto na data da primeira parcela do final da placa, de 29/01/2027 (final 1) a 29/10/2027 (final 0), ou 3 parcelas sem desconto; a alíquota é de 2,5% para carros e motos acima de 170 cilindradas. Moto de até 170 cilindradas segue isenta em 2027 (Lei 12.489/2022, automática, mais de 320 mil proprietários), veículo com mais de 15 anos também, e a novidade é a isenção para motorista de aplicativo a partir de 01/01/2027 (Decreto 49.170/2026, um veículo por motorista, automática). Conta pra tela: uma moto acima de 170 avaliada em R$ 26 mil paga R$ 650 de IPVA, ou R$ 585 com os 10%; a de 160 cilindradas paga zero de IPVA. Isenção não dispensa licenciamento e taxa de bombeiro. Auditar antes de roteirizar: critério de viagens exigido do motorista de app e valores do licenciamento 2027 no Detran-PB.",
       "debate": [
-        "Lado A: subsídio segura a passagem de quem depende do ônibus e evita corte de domingo, quando muita gente ainda trabalha.",
-        "Lado B: R$ 200 mil de dinheiro público pra empresa de ônibus, tirado da fiscalização — e a passagem continua entre as mais caras do Nordeste."
+        "Lado A: moto pequena e carro de aplicativo são ferramenta de trabalho de quem ganha pouco; isenção alivia quem vive da rua.",
+        "Lado B: cada isenção nova encolhe a arrecadação e a conta sobra pra quem paga cheio — inclusive o assalariado com carro popular."
       ],
-      "closingQuestion": "Dinheiro público pra segurar a passagem: proteção ao trabalhador ou socorro pra empresa de ônibus?",
-      "technique": "Tradução em salário/mês (R$ 239,80 na tela) + escalada passagem → subsídio → risco de domingo sem ônibus + comparação com 2024.",
-      "risk": "Não afirmar que a passagem vai subir nem que o dinheiro já chegou às empresas: o crédito foi aberto e a tarifa de 2027 não foi anunciada.",
-      "source": "https://onibusetransporte.com/2026/12/15/joao-pessoa-credito-200-mil-subsidio-onibus/"
+      "closingQuestion": "Isenção de IPVA pra moto até 170 e motorista de app: justiça com quem trabalha ou privilégio que os outros pagam?",
+      "technique": "Comparação injusta zero × R$ 650 lado a lado + público de moto do canal conferindo a cilindrada da própria moto + prazo do desconto por final de placa.",
+      "risk": "Não dizer que isento não paga nada: licenciamento e taxa de bombeiro continuam. E confirmar o critério do motorista de app antes de afirmar quem entra.",
+      "source": "https://sefaz.pb.gov.br/legislacao/43-portarias/400-portarias-2026/18215-portaria-n-00255-2026-sefaz"
     },
     {
       "rank": 4,
-      "title": "Campina Grande, mesmo presunto: R$ 11,99 num mercado e R$ 49,90 no outro?",
-      "hook": "Em Campina Grande, o quilo do presunto foi achado a R$ 11,99 num supermercado e a R$ 49,90 em outro. É o mesmo produto — ou não é?",
-      "fact": "Pesquisa do Procon de Campina Grande em 14/12/2026, em nove estabelecimentos e 18 itens da ceia, achou diferenças de até cerca de R$ 40: presunto de R$ 11,99 a R$ 49,90 o quilo, apresuntado de R$ 8,99 a R$ 44,95, frango congelado de R$ 7,99 a R$ 19,98 e panetone de 400g de R$ 10,99 a R$ 17,99. Conta pra tela: só no presunto, a diferença é de R$ 37,91 por quilo. Ao mesmo tempo, a soma dos menores preços dos 18 itens subiu pouco: de R$ 336,69 em dezembro de 2025 para R$ 342,35 em 2026 (+1,68%, ou R$ 5,66). Auditar antes de roteirizar: marca, peso e validade de cada item na tabela completa do Procon-CG, pra comparar igual com igual.",
+      "title": "Paraíba, bandeira da luz de janeiro sai hoje: verde alivia ou a tarifa já subiu?",
+      "hook": "Hoje a Aneel anuncia a bandeira da conta de luz de janeiro. Dezembro é verde, sem taxa extra. Mas a tarifa da Energisa Paraíba já subiu 4,81% pros residenciais. Alivia mesmo?",
+      "fact": "Dezembro de 2026 tem bandeira verde pelo terceiro mês seguido, sem cobrança extra na conta de luz; a cor de janeiro de 2027 é anunciada hoje, 23/12, pelo calendário da Aneel. A bandeira é só o extra: na amarela são R$ 1,885 a cada 100 kWh, na vermelha patamar 1 R$ 4,46 e no patamar 2 R$ 7,87, antes dos impostos. Conta pra tela: numa casa que gasta 200 kWh, a vermelha patamar 2 somaria R$ 15,74 no mês; a verde soma zero. Só que a tarifa base da Energisa Paraíba, que atende cerca de 1,94 milhão de unidades consumidoras, teve reajuste aprovado pela Aneel com 4,81% para consumidores residenciais, valendo desde 28 de agosto. Auditar antes de roteirizar: a cor anunciada hoje pela Aneel — previsão de consultoria não é decisão.",
       "debate": [
-        "Lado A: quem pesquisa e anda um pouco monta a ceia quase pelo mesmo preço do ano passado — o problema é comprar no primeiro mercado.",
-        "Lado B: diferença de quase R$ 38 no mesmo quilo não é concorrência, é abuso com quem não tem tempo nem transporte pra rodar a cidade."
+        "Lado A: bandeira verde é alívio real no verão, quando ventilador e ar-condicionado pesam na conta.",
+        "Lado B: verde só tira o extra; a tarifa base subiu, e a conta continua maior que a do ano passado mesmo sem bandeira."
       ],
-      "closingQuestion": "Diferença de R$ 37,91 no quilo do presunto: mercado livre ou abuso com o cliente?",
-      "technique": "Comparação injusta lado a lado na mesma cidade + número chocante por quilo + todo mundo marca o mercado do bairro e conta onde comprou.",
-      "risk": "Conferir se é o mesmo produto/marca antes de cravar: apresuntado não é presunto, e preço de pesquisa de 14/12 pode ter mudado.",
-      "source": "https://procon.campinagrande.pb.gov.br/pesquisa-do-procon-cg-identifica-diferencas-de-precos-de-ate-r-40-em-produtos-da-ceia-natalina/"
+      "closingQuestion": "Bandeira verde na conta de luz: alívio de verdade ou só tiraram o extra de uma tarifa que já subiu?",
+      "technique": "Prazo de hoje (anúncio da cor) + conta por 200 kWh na tela + todo mundo compara a conta deste mês com a do ano passado nos comentários.",
+      "risk": "Não anunciar a cor de janeiro antes da Aneel: até o anúncio oficial é previsão. E separar bandeira (extra) de tarifa (base), que são cobranças diferentes.",
+      "source": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reajuste-tarifario-da-energisa-paraiba"
     },
     {
       "rank": 5,
-      "title": "Paraíba, restituição do Imposto de Renda: consulta abre hoje às 9h",
-      "hook": "Hoje às 9h abre a consulta de um lote de R$ 498,5 milhões de restituição. São 141.594 pessoas. Você é uma delas — e por que seu dinheiro ficou preso até dezembro?",
-      "fact": "A Receita Federal libera hoje, 22/12/2026 às 9h, a consulta ao lote residual de restituição do IRPF de dezembro: 141.594 restituições somando R$ 498.500.863,31, com pagamento em 30/12. Conta pra tela: a média é de cerca de R$ 3.521 por pessoa — mas média não é promessa, cada um recebe o seu. Entram declarações de 2026 entregues fora do prazo ou que saíram da malha fina (a revisão da Receita), além de restituições de anos anteriores; R$ 332,3 milhões vão pra prioridades legais (idosos, pessoas com deficiência ou doença grave e professores). Consulta no site ou aplicativo da Receita, em 'Consultar minha restituição'; pagamento só em conta do titular. Auditar antes de roteirizar: nada além do comunicado oficial — nunca pedir CPF ou dado de ninguém nos comentários.",
+      "title": "BR-230, Junco do Seridó: R$ 3 milhões em roupa sem nota fiscal?",
+      "hook": "Na BR-230, em Junco do Seridó, a fiscalização apreendeu sete ônibus e dois caminhões com roupa sem nota fiscal, avaliados em até R$ 3 milhões. Isso protege o comércio ou encarece a feira?",
+      "fact": "Na madrugada de 17/12/2026, operação da Sefaz-PB na BR-230, km 261, em Junco do Seridó, apreendeu sete ônibus e dois caminhões vindos de outros estados com confecções sem documentação fiscal, avaliadas preliminarmente em até R$ 3 milhões, com suspeita de sonegação de ICMS — o imposto que já vem embutido no preço da mercadoria. A carga foi levada ao Centro de Operações da Sefaz-PB em Campina Grande pra conferência, contagem e apuração do imposto devido; a operação mobilizou 50 auditores fiscais, 80 policiais militares, 9 policiais civis e 8 agentes da PRF. Conta pra tela: são 147 profissionais pra parar 9 veículos — e R$ 3 milhões em roupa é mercadoria de muita loja e feira da região. Auditar antes de roteirizar: valor final apurado, imposto cobrado e destino da mercadoria, direto com a Sefaz-PB.",
       "debate": [
-        "Lado A: dinheiro de volta no dia 30, corrigido, pra quem regularizou — melhor receber em dezembro do que nunca.",
-        "Lado B: o imposto foi descontado mês a mês do salário e a devolução só chega no fim do ano, depois de malha fina e espera."
+        "Lado A: quem vende sem nota não paga o imposto que a loja da cidade paga; fiscalização protege o comerciante honesto e o emprego local.",
+        "Lado B: roupa de feira e sacoleiro é o que veste quem ganha pouco; apertar a fiscalização encarece a peça e quebra o pequeno vendedor."
       ],
-      "closingQuestion": "Restituição em 30 de dezembro: alívio de fim de ano ou devolução atrasada do seu próprio dinheiro?",
-      "technique": "Prazo de hoje às 9h + número chocante dos R$ 498,5 milhões traduzido em média por pessoa + dilema dinheiro seu preso × alívio.",
-      "risk": "Não prometer valor pra ninguém e alertar contra golpe: consulta só nos canais oficiais da Receita, sem link de terceiros.",
-      "source": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+      "closingQuestion": "Apreender roupa sem nota na BR-230: proteção ao comércio honesto ou aperto que encarece a feira?",
+      "technique": "Número chocante dos R$ 3 milhões + escalada 9 veículos e 147 profissionais + lugar nomeado no gancho, no corredor da BR-230 que o público já conhece dos vídeos de blitz.",
+      "risk": "Tratar como suspeita em apuração, não como crime provado: valor é preliminar e dono/destino da carga ainda não foram divulgados. Não nomear loja nem pessoa.",
+      "source": "https://alertaparaiba.com.br/noticias/apreensao-sefaz-pb-br-230-sonegacao-icms/"
     }
   ]
 }
