@@ -554,5 +554,15 @@
       "comments": 2,
       "shares": 7
     }
-  ]
+  ],
+  "challenge": {
+    "title": "Desafio 1M no Facebook",
+    "goal": 1000000,
+    "current": 0,
+    "start": "2026-12-23",
+    "end": "2027-01-22",
+    "daysLeft": 30,
+    "updatedAt": "2026-12-23T15:36:00-03:00",
+    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam."
+  }
 }
