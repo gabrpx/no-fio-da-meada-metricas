@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T14:58:03-03:00",
+  "updatedAt": "2026-12-26T20:36:14-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Tarde de 26/12: vídeo novo no Facebook (salário caiu. 14h41) ainda com 0 views nos insights. Caulim em 4.359 somadas (FB 3.621 + TikTok 486 + YouTube 252). Imposto no topo com 286.400 somadas (228K FB + 58.4K TikTok. arredondados). Foto do empreendedor 56.894 somadas.",
+  "highlight": "Noite de 26/12: salário novo (26/12) em 1.080 somadas (FB 978 + TikTok 42 + YouTube 60). Caulim em 4.454 somadas (FB 3.669 + TikTok 506 + YouTube 279). Imposto no topo com 286.500 somadas (228K FB + 58.5K TikTok, arredondados). Foto do empreendedor 57.094 somadas.",
   "caveats": [
-    "Coleta da tarde de 26/12/2026 (Facebook ~14h42 via conector; TikTok/YouTube ~14h43–14h57), America/Fortaleza. Nenhum número estimado.",
-    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 228K (=228.000); TikTok Imposto 58.4K (=58.400), Foto do empreendedor 25K (=25.000), Origem 14.3K (=14.300) e Chico/BR-230 15.2K (=15.200); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 10.7K (=10.700).",
-    "Cobertura maior que o fechamento de 25/12: caulim novo entrou nas 3 plataformas (Facebook 21 vídeos, TikTok 18 visíveis na grade, YouTube 7 shorts), o duplicado de Escolas do TikTok (8 views) aparece na grade e um vídeo novo do Facebook (salário caiu, 26/12 14h41, 0 views nos insights nesta coleta) entrou; parte do salto vs. 25/12 é vídeo novo/cobertura, não só crescimento dos já medidos. Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos. Vídeo novo do salário não visível na grade do TikTok nem nos Shorts do YouTube nesta coleta.",
-    "Facebook: seguidores 621. Insights de 28 dias (28/11–25/12): 305K views e 249K espectadores únicos (arredondados), 19.181 engajamentos incluindo cliques, 617 novos seguidores.",
-    "TikTok: views reconferidas na grade (Imposto fixado no topo); curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; caulim e duplicado de Escolas sem esses números coletados.",
+    "Coleta da noite de 26/12/2026 (Facebook ~20h29 via conector; TikTok/YouTube ~20h30–20h34), America/Fortaleza. Nenhum número estimado.",
+    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 228K (=228.000); TikTok Imposto 58.5K (=58.500), Foto do empreendedor 25.2K (=25.200), Origem 14.4K (=14.400) e Chico/BR-230 15.2K (=15.200); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 10.8K (=10.800).",
+    "Cobertura maior que o fechamento de 25/12: caulim e salário novo entraram nas 3 plataformas (Facebook 21 vídeos, TikTok 19 visíveis na grade, YouTube 8 shorts) e o duplicado de Escolas do TikTok (8 views, com cadeado na miniatura) aparece na grade; parte do salto vs. 25/12 é vídeo novo/cobertura, não só crescimento dos já medidos. Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos.",
+    "Facebook: seguidores 626. Insights de 28 dias (28/11–25/12): 305K views e 249K espectadores únicos (arredondados), 19.181 engajamentos incluindo cliques, 617 novos seguidores.",
+    "TikTok: views reconferidas na grade (Imposto fixado no topo); curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; caulim, salário novo e duplicado de Escolas sem esses números coletados.",
     "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.063 e 1.090 views.",
     "Seguidores somados: Facebook + TikTok + YouTube (3 inscritos visíveis).",
-    "YouTube: soma individual dos 7 shorts; total do Sobre exibe 2.149 visualizações nesta coleta; ambos transcritos como exibidos e a soma do painel usa os shorts.",
-    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.654 + caulim 3.621 + salário novo 0 = 5.275).",
+    "YouTube: soma individual dos 8 shorts; salário novo com 60 views na grade e 36 na descrição do Short nesta coleta (usa-se a grade); total do Sobre exibe 2.149 visualizações; ambos transcritos como exibidos e a soma do painel usa os shorts.",
+    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.654 + caulim 3.669 + salário novo 978 = 6.301).",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 462835,
-    "followers": 1383,
-    "likes": 18461,
+    "views": 464639,
+    "followers": 1391,
+    "likes": 18467,
     "comments": 949,
     "shares": 4022
   },
@@ -42,7 +42,7 @@
         "followers": 1
       }
     },
-    "coverageNote": "Cobertura maior que o fechamento de 25/12: caulim novo entrou nas 3 plataformas (FB 3.621 + TikTok 486 + YouTube 252 = 4.359 views), o duplicado de Escolas do TikTok (8 views) entrou na grade e um vídeo novo do Facebook (salário caiu, 0 views nesta coleta) entrou; parte do salto é vídeo novo/cobertura. O resto é crescimento dos já medidos, puxado pelo Imposto (FB 226K→228K; TikTok 58K→58,4K, arredondados) e pela foto do empreendedor (FB 31.681→31.894 de manhã→tarde; TikTok 24,4K→25K)."
+    "coverageNote": "Cobertura maior que o fechamento de 25/12: caulim (FB 3.669 + TikTok 506 + YouTube 279 = 4.454 views) e salário novo de 26/12 (FB 978 + TikTok 42 + YouTube 60 = 1.080) entraram nas 3 plataformas e o duplicado de Escolas do TikTok (8 views) entrou na grade; parte do salto é vídeo novo/cobertura. O resto é crescimento dos já medidos, puxado pelo Imposto (FB 226K→228K; TikTok 58K→58,5K, arredondados) e pela foto do empreendedor (FB 31.681→31.894; TikTok 24,4K→25,2K)."
   },
   "platforms": [
     {
@@ -50,27 +50,27 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 621,
-      "views": 308351,
-      "likes": 8366,
+      "followers": 626,
+      "views": 309377,
+      "likes": 8372,
       "comments": 618,
       "shares": 2387,
-      "note": "Últimos 28 dias (28/11–25/12, insights): 305K views (arredondado), 249K espectadores únicos (arredondado), 19.181 engajamentos incluindo cliques, 617 novos seguidores. Imposto exibido arredondado como 228K. Vídeo novo do salário (26/12 14h41) com 0 views nos insights nesta coleta; caulim em 3.621; deputado × diarista em 23.333, água em 1.654 e foto do empreendedor em 31.894. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
+      "note": "Últimos 28 dias (28/11–25/12, insights): 305K views (arredondado), 249K espectadores únicos (arredondado), 19.181 engajamentos incluindo cliques, 617 novos seguidores. Imposto exibido arredondado como 228K. Vídeo novo do salário (26/12 14h41) em 978 views; caulim em 3.669; deputado × diarista em 23.333, água em 1.654 e foto do empreendedor em 31.894. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
       "videos": [
         {
           "title": "Salário caiu, mas já tinha dono (novo)",
           "url": "https://facebook.com/reel/1741593654651914/",
-          "views": 0,
-          "likes": 0,
+          "views": 978,
+          "likes": 6,
           "comments": 1,
           "shares": 0,
           "saves": 0,
-          "newFollowers": 0
+          "newFollowers": 1
         },
         {
           "title": "Caulim de Juazeirinho (novo)",
           "url": "https://facebook.com/reel/1494718362858126/",
-          "views": 3621,
+          "views": 3669,
           "likes": 23,
           "comments": 1,
           "shares": 2,
@@ -274,18 +274,27 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 759,
-      "profileLikes": 10700,
-      "views": 152132,
+      "followers": 762,
+      "profileLikes": 10800,
+      "views": 152822,
       "likes": 10095,
       "comments": 331,
       "shares": 1635,
-      "note": "18 vídeos visíveis na grade medidos (inclui caulim e o duplicado de Escolas com 8 views); vídeo novo do salário (26/12) não visível na grade nesta coleta; Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 10.7K (arredondado). Views reconferidas na grade em 26/12 à tarde; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; caulim e duplicado de Escolas sem curtidas/comentários coletados.",
+      "note": "19 vídeos visíveis na grade medidos (inclui caulim, salário novo de 26/12 com 42 views e o duplicado de Escolas com 8 views, este com cadeado na miniatura na conta logada, pode não estar público); Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 10.8K (arredondado). Views reconferidas na grade em 26/12 à noite; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; caulim, salário novo e duplicado de Escolas sem curtidas/comentários coletados.",
       "videos": [
+        {
+          "title": "Salário caiu, mas já tinha dono (novo)",
+          "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723670109272722696",
+          "views": 42,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null
+        },
         {
           "title": "Caulim de Juazeirinho (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723407649907248391",
-          "views": 486,
+          "views": 506,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -294,7 +303,7 @@
         {
           "title": "Água R$ 100 por 1.000 litros (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722630997451230516",
-          "views": 1634,
+          "views": 1667,
           "likes": 80,
           "comments": 0,
           "shares": 9,
@@ -303,7 +312,7 @@
         {
           "title": "Deputado R$ 46.366 × diarista",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722513635423096065",
-          "views": 550,
+          "views": 553,
           "likes": 9,
           "comments": 0,
           "shares": 0,
@@ -312,7 +321,7 @@
         {
           "title": "Foto do empreendedor/carro e moto apreendidos",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722208590307642644",
-          "views": 25000,
+          "views": 25200,
           "likes": 907,
           "comments": 17,
           "shares": 48,
@@ -321,7 +330,7 @@
         {
           "title": "Pix taxado? Alberto/mercadinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721906050869366024",
-          "views": 278,
+          "views": 279,
           "likes": 9,
           "comments": 1,
           "shares": 1,
@@ -339,7 +348,7 @@
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721434149780753685",
-          "views": 3224,
+          "views": 3253,
           "likes": 155,
           "comments": 6,
           "shares": 33,
@@ -348,7 +357,7 @@
         {
           "title": "Campina Grande",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721225410142326037",
-          "views": 569,
+          "views": 570,
           "likes": 26,
           "comments": 1,
           "shares": 2,
@@ -357,7 +366,7 @@
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 7479,
+          "views": 7519,
           "likes": 172,
           "comments": 10,
           "shares": 26,
@@ -366,7 +375,7 @@
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1779,
+          "views": 1783,
           "likes": 78,
           "comments": 7,
           "shares": 34,
@@ -375,7 +384,7 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 58400,
+          "views": 58500,
           "likes": 4967,
           "comments": 118,
           "shares": 482,
@@ -384,7 +393,7 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 4226,
+          "views": 4252,
           "likes": 252,
           "comments": 10,
           "shares": 65,
@@ -393,7 +402,7 @@
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 9899,
+          "views": 9975,
           "likes": 493,
           "comments": 28,
           "shares": 57,
@@ -402,7 +411,7 @@
         {
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
-          "views": 14300,
+          "views": 14400,
           "likes": 973,
           "comments": 21,
           "shares": 259,
@@ -411,7 +420,7 @@
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 6291,
+          "views": 6304,
           "likes": 466,
           "comments": 20,
           "shares": 104,
@@ -420,7 +429,7 @@
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2328,
+          "views": 2330,
           "likes": 147,
           "comments": 13,
           "shares": 36,
@@ -452,16 +461,21 @@
       "handle": "@NoFioDa_Meada",
       "color": "#1B5E3A",
       "followers": 3,
-      "views": 2352,
+      "views": 2440,
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. 3 inscritos visíveis. 7 shorts visíveis (caulim incluído; vídeo novo do salário não visível nesta coleta); deputado × diarista exibido como 1,2 mil (arredondado). Total do Sobre exibe 2.149 visualizações nesta coleta, abaixo da soma dos shorts; ambos transcritos como exibidos, sem estimativa. Soma usada no painel: soma individual dos shorts.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. 3 inscritos visíveis. 8 shorts visíveis (caulim e salário novo de 26/12 incluídos; salário com 60 views na grade e 36 na descrição do Short nesta coleta, usa-se a grade); deputado × diarista exibido como 1,2 mil (arredondado). Total do Sobre exibe 2.149 visualizações nesta coleta, abaixo da soma dos shorts; ambos transcritos como exibidos, sem estimativa. Soma usada no painel: soma individual dos shorts.",
       "videos": [
+        {
+          "title": "R$ 2.000 de salário: sobram só R$ 100 no fim do mês?",
+          "url": "https://www.youtube.com/shorts/OqOAHfvHOHM",
+          "views": 60
+        },
         {
           "title": "Caulim de Juazeirinho (novo)",
           "url": "https://www.youtube.com/shorts/W0NzVgv0bHM",
-          "views": 252
+          "views": 279
         },
         {
           "title": "Deputado R$ 46.366 × diarista",
@@ -476,7 +490,7 @@
         {
           "title": "Você passa todo dia pelo lugar onde Juazeirinho nasceu",
           "url": "https://www.youtube.com/shorts/13qBK_xAHHY",
-          "views": 83
+          "views": 84
         },
         {
           "title": "Em época de política, tinha vale-gasolina",
@@ -499,21 +513,21 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 286400,
+      "views": 286500,
       "likes": 11579,
       "comments": 606,
       "shares": 2497
     },
     {
       "title": "Foto do empreendedor/carro e moto apreendidos",
-      "views": 56894,
+      "views": 57094,
       "likes": 1857,
       "comments": 71,
       "shares": 155
     },
     {
       "title": "Deputado R$ 46.366 × diarista",
-      "views": 25083,
+      "views": 25086,
       "likes": 534,
       "comments": 35,
       "shares": 223
@@ -527,7 +541,7 @@
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 14383,
+      "views": 14484,
       "likes": 973,
       "comments": 21,
       "shares": 259,
@@ -535,21 +549,21 @@
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 10130,
+      "views": 10206,
       "likes": 495,
       "comments": 29,
       "shares": 57
     },
     {
       "title": "Conta da blitz",
-      "views": 8022,
+      "views": 8062,
       "likes": 183,
       "comments": 11,
       "shares": 26
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6624,
+      "views": 6637,
       "likes": 468,
       "comments": 20,
       "shares": 104
@@ -564,7 +578,7 @@
     },
     {
       "title": "Caulim de Juazeirinho",
-      "views": 4359,
+      "views": 4454,
       "likes": 23,
       "comments": 1,
       "shares": 2,
@@ -572,7 +586,7 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 4348,
+      "views": 4374,
       "likes": 253,
       "comments": 10,
       "shares": 65
@@ -594,42 +608,42 @@
     },
     {
       "title": "Trajanão/Praça Ageu",
-      "views": 3911,
+      "views": 3940,
       "likes": 166,
       "comments": 6,
       "shares": 33
     },
     {
       "title": "Água R$ 100 por 1.000 litros",
-      "views": 3582,
+      "views": 3615,
       "likes": 100,
       "comments": 5,
       "shares": 9
     },
     {
       "title": "Resposta ao José",
-      "views": 2648,
+      "views": 2650,
       "likes": 149,
       "comments": 13,
       "shares": 37
     },
     {
       "title": "Mpox",
-      "views": 2041,
+      "views": 2045,
       "likes": 79,
       "comments": 8,
       "shares": 34
     },
     {
       "title": "Pix taxado? Alberto/mercadinho",
-      "views": 1974,
+      "views": 1975,
       "likes": 21,
       "comments": 7,
       "shares": 2
     },
     {
       "title": "Campina Grande",
-      "views": 1406,
+      "views": 1407,
       "likes": 32,
       "comments": 2,
       "shares": 4
@@ -644,8 +658,8 @@
     },
     {
       "title": "Salário caiu, mas já tinha dono",
-      "views": 0,
-      "likes": 0,
+      "views": 1080,
+      "likes": 6,
       "comments": 1,
       "shares": 0,
       "partial": true
@@ -654,11 +668,11 @@
   "challenge": {
     "title": "Desafio 1M no Facebook",
     "goal": 1000000,
-    "current": 5275,
+    "current": 6301,
     "start": "2026-12-23",
     "end": "2027-01-22",
     "daysLeft": 27,
-    "updatedAt": "2026-12-26T14:58:03-03:00",
-    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 5.275 = água (1.654, 23/12) + caulim (3.621, 25/12) + salário novo (0, 26/12), posts novos após o aceite."
+    "updatedAt": "2026-12-26T20:36:14-03:00",
+    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 6.301 = água (1.654, 23/12) + caulim (3.669, 25/12) + salário novo (978, 26/12), posts novos após o aceite."
   }
 }
