@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-25T20:31:00-03:00",
+  "updatedAt": "2026-12-26T08:48:00-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Fechamento de 25/12: Imposto no topo com 284.000 somadas (226K FB + 58K TikTok, arredondados). Foto do empreendedor 55.795 somadas (TikTok 24,4K). Deputado × diarista 24.757 somadas. Água chegou a 3.418 somadas.",
+  "highlight": "Manhã de 26/12: caulim novo entrou com 3.595 somadas (FB 3.109 + TikTok 282 + YouTube 204). Imposto no topo com 285.200 somadas (227K FB + 58,2K TikTok, arredondados). Foto do empreendedor 56.481 somadas.",
   "caveats": [
-    "Coleta da noite de 25/12/2026, fechamento do dia (Facebook ~20h29 via conector; TikTok/YouTube ~20h30), America/Fortaleza. Nenhum número estimado.",
-    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 226K (=226.000); TikTok Imposto 58K (=58.000), Foto do empreendedor 24.4K (=24.400), Origem 14.2K (=14.200) e Chico/BR-230 15.1K (=15.100); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 10.6K (=10.600).",
-    "Mesma cobertura do fechamento de 24/12 (Facebook 19 vídeos, TikTok 16 públicos, YouTube 6 shorts); variação vs. 24/12 é crescimento dos vídeos já medidos, sem cobertura nova e sem vídeo novo. Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos.",
-    "Facebook: views por vídeo iguais às da coleta da tarde no conector; seguidores 613. Insights de 28 dias (27/11–24/12): 300K views e 247K espectadores únicos (arredondados), 18.998 engajamentos incluindo cliques, 611 novos seguidores.",
-    "TikTok: views reconferidas na grade (Imposto fixado no topo); curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um. 1 vídeo privado de Escolas (8 views) fora da soma.",
-    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.055 e 1.087 views.",
-    "Seguidores somados: Facebook + TikTok + YouTube (1 inscrito visível).",
-    "YouTube: soma individual dos 6 shorts (2.096); total do Sobre exibe 2.129 visualizações nesta coleta; ambos transcritos como exibidos e a soma do painel usa os shorts.",
-    "Desafio 1M: contador do painel não reconferido nesta coleta; current = 1.647 views do post novo da água (23/12 19h20, após o aceite das 15h36), único post novo do Facebook depois do aceite.",
+    "Coleta da manhã de 26/12/2026 (Facebook ~08h41 via conector; TikTok/YouTube ~08h44–08h48), America/Fortaleza. Nenhum número estimado.",
+    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 227K (=227.000); TikTok Imposto 58.2K (=58.200), Foto do empreendedor 24.8K (=24.800), Origem 14.3K (=14.300) e Chico/BR-230 15.1K (=15.100); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 10.7K (=10.700).",
+    "Cobertura maior que o fechamento de 25/12: caulim novo entrou nas 3 plataformas (Facebook 20 vídeos, TikTok 18 visíveis na grade, YouTube 7 shorts) e o duplicado de Escolas do TikTok (8 views), antes fora da soma, agora aparece na grade; parte do salto vs. 25/12 é vídeo novo/cobertura, não só crescimento dos já medidos. Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos.",
+    "Facebook: seguidores 616. Insights de 28 dias (28/11–25/12): 305K views e 249K espectadores únicos (arredondados), 19.181 engajamentos incluindo cliques, 617 novos seguidores. Chico/blitz BR-230 mantido da coleta de 25/12 à noite (265 views) por falha do cursor da lista nesta coleta.",
+    "TikTok: views reconferidas na grade (Imposto fixado no topo); curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; caulim e duplicado de Escolas sem esses números coletados.",
+    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.059 e 1.088 views.",
+    "Seguidores somados: Facebook + TikTok + YouTube (3 inscritos visíveis).",
+    "YouTube: soma individual dos 7 shorts; total do Sobre exibe 2.143 visualizações nesta coleta; ambos transcritos como exibidos e a soma do painel usa os shorts.",
+    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.651 + caulim 3.109 = 4.760).",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 453796,
-    "followers": 1366,
-    "likes": 18366,
-    "comments": 944,
-    "shares": 4000
+    "views": 459939,
+    "followers": 1373,
+    "likes": 18422,
+    "comments": 946,
+    "shares": 4014
   },
   "previousDay": {
-    "date": "2026-12-24",
-    "label": "vs. ontem (fechamento de 24/12)",
+    "date": "2026-12-25",
+    "label": "vs. ontem (fechamento de 25/12)",
     "totals": {
-      "views": 443373,
-      "followers": 1349
+      "views": 453796,
+      "followers": 1366
     },
     "platforms": {
       "facebook": {
-        "views": 294993,
-        "followers": 607
+        "views": 301900,
+        "followers": 613
       },
       "tiktok": {
-        "views": 146330,
-        "followers": 741
+        "views": 149800,
+        "followers": 752
       },
       "youtube": {
-        "views": 2050,
+        "views": 2096,
         "followers": 1
       }
     },
-    "coverageNote": "Mesma cobertura do fechamento de 24/12 (Facebook 19 vídeos, TikTok 16 públicos, YouTube 6 shorts); o salto é crescimento dos vídeos já medidos, puxado pelo deputado × diarista no Facebook (19.039→23.032), pelo Imposto (Facebook 224K→226K; TikTok 57,4K→58K, arredondados) e pela foto do empreendedor (Facebook 30.501→31.395; TikTok 22,9K→24,4K)."
+    "coverageNote": "Cobertura maior que o fechamento de 25/12: caulim novo entrou nas 3 plataformas (FB 3.109 + TikTok 282 + YouTube 204 = 3.595 views) e o duplicado de Escolas do TikTok (8 views) entrou na grade; parte do salto é vídeo novo/cobertura. O resto é crescimento dos já medidos, puxado pelo Imposto (FB 226K→227K; TikTok 58K→58,2K, arredondados) e pela foto do empreendedor no TikTok (24,4K→24,8K)."
   },
   "platforms": [
     {
@@ -50,17 +50,27 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 613,
-      "views": 301900,
-      "likes": 8271,
-      "comments": 613,
-      "shares": 2365,
-      "note": "Últimos 28 dias (27/11–24/12, insights): 300K views (arredondado), 247K espectadores únicos (arredondado), 18.998 engajamentos incluindo cliques, 611 novos seguidores. Imposto exibido arredondado como 226K. Deputado × diarista em 23.032, água em 1.647 e foto do empreendedor em 31.395; views por vídeo iguais às da tarde no conector. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
+      "followers": 616,
+      "views": 306489,
+      "likes": 8327,
+      "comments": 615,
+      "shares": 2379,
+      "note": "Últimos 28 dias (28/11–25/12, insights): 305K views (arredondado), 249K espectadores únicos (arredondado), 19.181 engajamentos incluindo cliques, 617 novos seguidores. Imposto exibido arredondado como 227K. Caulim (novo, 25/12 21h34) em 3.109; deputado × diarista em 23.217, água em 1.651 e foto do empreendedor em 31.681. Chico/blitz BR-230 mantido da coleta de 25/12 à noite (265) por falha do cursor da lista nesta coleta. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
       "videos": [
+        {
+          "title": "Caulim de Juazeirinho (novo)",
+          "url": "https://facebook.com/reel/1494718362858126/",
+          "views": 3109,
+          "likes": 19,
+          "comments": 1,
+          "shares": 2,
+          "saves": 0,
+          "newFollowers": 2
+        },
         {
           "title": "Água R$ 100 por 1.000 litros (novo)",
           "url": "https://facebook.com/reel/1192819043096270/",
-          "views": 1647,
+          "views": 1651,
           "likes": 20,
           "comments": 5,
           "shares": 0,
@@ -70,22 +80,22 @@
         {
           "title": "Deputado R$ 46.366 × diarista",
           "url": "https://facebook.com/reel/1168155469454656/",
-          "views": 23032,
-          "likes": 519,
+          "views": 23217,
+          "likes": 523,
           "comments": 35,
-          "shares": 220,
-          "saves": 34,
+          "shares": 223,
+          "saves": 35,
           "newFollowers": 47
         },
         {
           "title": "Foto do empreendedor/carro e moto apreendidos",
           "url": "https://facebook.com/reel/29881898541406846/",
-          "views": 31395,
-          "likes": 937,
+          "views": 31681,
+          "likes": 944,
           "comments": 54,
-          "shares": 106,
+          "shares": 107,
           "saves": 22,
-          "newFollowers": 68
+          "newFollowers": 69
         },
         {
           "title": "Pix taxado? Alberto/mercadinho",
@@ -140,7 +150,7 @@
         {
           "title": "Mané Buchada/deputado",
           "url": "https://facebook.com/reel/1214878418158275/",
-          "views": 4055,
+          "views": 4059,
           "likes": 81,
           "comments": 12,
           "shares": 19,
@@ -150,7 +160,7 @@
         {
           "title": "Cartório PB 2027",
           "url": "https://facebook.com/reel/1176237554795069/",
-          "views": 1087,
+          "views": 1088,
           "likes": 12,
           "comments": 1,
           "shares": 2,
@@ -190,12 +200,12 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://facebook.com/reel/1344291294556954/",
-          "views": 226000,
-          "likes": 6559,
-          "comments": 485,
-          "shares": 1999,
+          "views": 227000,
+          "likes": 6585,
+          "comments": 486,
+          "shares": 2007,
           "saves": 394,
-          "newFollowers": 428
+          "newFollowers": 429
         },
         {
           "title": "Escolas/ficar ou sair",
@@ -254,18 +264,27 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 752,
-      "profileLikes": 10600,
-      "views": 149800,
+      "followers": 754,
+      "profileLikes": 10700,
+      "views": 151146,
       "likes": 10095,
       "comments": 331,
       "shares": 1635,
-      "note": "16 vídeos públicos medidos; 1 privado de Escolas (8 views) fora da soma; Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 10.6K (arredondado). Views reconferidas na grade em 25/12 à noite; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um.",
+      "note": "18 vídeos visíveis na grade medidos (inclui caulim novo e o duplicado de Escolas com 8 views, antes fora da soma como privado — cobertura +8 views); Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 10.7K (arredondado). Views reconferidas na grade em 26/12 de manhã; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; caulim e duplicado de Escolas sem curtidas/comentários coletados.",
       "videos": [
+        {
+          "title": "Caulim de Juazeirinho (novo)",
+          "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723407649907248391",
+          "views": 282,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null
+        },
         {
           "title": "Água R$ 100 por 1.000 litros (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722630997451230516",
-          "views": 1477,
+          "views": 1561,
           "likes": 80,
           "comments": 0,
           "shares": 9,
@@ -274,7 +293,7 @@
         {
           "title": "Deputado R$ 46.366 × diarista",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722513635423096065",
-          "views": 525,
+          "views": 543,
           "likes": 9,
           "comments": 0,
           "shares": 0,
@@ -283,7 +302,7 @@
         {
           "title": "Foto do empreendedor/carro e moto apreendidos",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722208590307642644",
-          "views": 24400,
+          "views": 24800,
           "likes": 907,
           "comments": 17,
           "shares": 48,
@@ -292,7 +311,7 @@
         {
           "title": "Pix taxado? Alberto/mercadinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721906050869366024",
-          "views": 262,
+          "views": 275,
           "likes": 9,
           "comments": 1,
           "shares": 1,
@@ -301,7 +320,7 @@
         {
           "title": "Salário mínimo R$ 1.743",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721796872234470676",
-          "views": 472,
+          "views": 480,
           "likes": 16,
           "comments": 1,
           "shares": 0,
@@ -310,7 +329,7 @@
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721434149780753685",
-          "views": 3110,
+          "views": 3166,
           "likes": 155,
           "comments": 6,
           "shares": 33,
@@ -319,7 +338,7 @@
         {
           "title": "Campina Grande",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721225410142326037",
-          "views": 564,
+          "views": 568,
           "likes": 26,
           "comments": 1,
           "shares": 2,
@@ -328,7 +347,7 @@
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 7417,
+          "views": 7453,
           "likes": 172,
           "comments": 10,
           "shares": 26,
@@ -337,7 +356,7 @@
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1770,
+          "views": 1777,
           "likes": 78,
           "comments": 7,
           "shares": 34,
@@ -346,7 +365,7 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 58000,
+          "views": 58200,
           "likes": 4967,
           "comments": 118,
           "shares": 482,
@@ -355,7 +374,7 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 4183,
+          "views": 4209,
           "likes": 252,
           "comments": 10,
           "shares": 65,
@@ -364,7 +383,7 @@
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 9751,
+          "views": 9821,
           "likes": 493,
           "comments": 28,
           "shares": 57,
@@ -373,7 +392,7 @@
         {
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
-          "views": 14200,
+          "views": 14300,
           "likes": 973,
           "comments": 21,
           "shares": 259,
@@ -382,7 +401,7 @@
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 6258,
+          "views": 6279,
           "likes": 466,
           "comments": 20,
           "shares": 104,
@@ -391,7 +410,7 @@
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2311,
+          "views": 2324,
           "likes": 147,
           "comments": 13,
           "shares": 36,
@@ -405,6 +424,15 @@
           "comments": 78,
           "shares": 479,
           "saves": 93
+        },
+        {
+          "title": "Escolas/ficar ou sair (duplicado, agora visível na grade)",
+          "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719516086839954689",
+          "views": 8,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null
         }
       ]
     },
@@ -413,42 +441,47 @@
       "name": "YouTube",
       "handle": "@NoFioDa_Meada",
       "color": "#1B5E3A",
-      "followers": 1,
-      "views": 2096,
+      "followers": 3,
+      "views": 2304,
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. 1 inscrito visível. 6 shorts visíveis; deputado × diarista exibido como 1,2 mil (arredondado). Total do Sobre exibe 2.129 visualizações nesta coleta, acima da soma dos shorts (2.096); ambos transcritos como exibidos, sem estimativa. Soma usada no painel: soma individual dos shorts.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. 3 inscritos visíveis. 7 shorts visíveis (caulim novo incluído); deputado × diarista exibido como 1,2 mil (arredondado). Total do Sobre exibe 2.143 visualizações nesta coleta, abaixo da soma dos shorts; ambos transcritos como exibidos, sem estimativa. Soma usada no painel: soma individual dos shorts.",
       "videos": [
         {
+          "title": "Caulim de Juazeirinho (novo)",
+          "url": "https://www.youtube.com/shorts/W0NzVgv0bHM",
+          "views": 204
+        },
+        {
           "title": "Deputado R$ 46.366 × diarista",
-          "url": "https://www.youtube.com/shorts/Fn7Jv3hC1oM",
+          "url": "https://www.youtube.com/shorts/-HgcAEG5t0Q",
           "views": 1200
         },
         {
           "title": "Água R$ 100 por 1.000 litros",
-          "url": "https://www.youtube.com/shorts/1pXyN9f_azU",
+          "url": "https://www.youtube.com/shorts/LeMIX9-1u-A",
           "views": 294
         },
         {
           "title": "Você passa todo dia pelo lugar onde Juazeirinho nasceu",
-          "url": "https://www.youtube.com/shorts/MvQn2b5O3g4",
-          "views": 80
+          "url": "https://www.youtube.com/shorts/13qBK_xAHHY",
+          "views": 83
         },
         {
           "title": "Em época de política, tinha vale-gasolina",
-          "url": "https://www.youtube.com/shorts/0D8iR0qR9d4",
+          "url": "https://www.youtube.com/shorts/1gcWqtbNLwY",
           "views": 29
         },
         {
           "title": "Só tem moto quem pode, não quem quer",
-          "url": "https://www.youtube.com/shorts/LrV8x6s9WkI",
+          "url": "https://www.youtube.com/shorts/mgIDLRIKsAE",
           "views": 63
         },
         {
           "title": "A conta da BR-230 entre Soledade e Juazeirinho não fecha",
-          "url": "https://www.youtube.com/shorts/v7sQ6v5H0mQ",
-          "views": 430
+          "url": "https://www.youtube.com/shorts/JH7VPJaxfWw",
+          "views": 431
         }
       ]
     }
@@ -456,35 +489,35 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 284000,
-      "likes": 11526,
-      "comments": 603,
-      "shares": 2481
+      "views": 285200,
+      "likes": 11552,
+      "comments": 604,
+      "shares": 2489
     },
     {
       "title": "Foto do empreendedor/carro e moto apreendidos",
-      "views": 55795,
-      "likes": 1844,
+      "views": 56481,
+      "likes": 1851,
       "comments": 71,
-      "shares": 154
+      "shares": 155
     },
     {
       "title": "Deputado R$ 46.366 × diarista",
-      "views": 24757,
-      "likes": 528,
+      "views": 24960,
+      "likes": 532,
       "comments": 35,
-      "shares": 220
+      "shares": 223
     },
     {
       "title": "Chico/blitz BR-230",
-      "views": 15795,
+      "views": 15796,
       "likes": 1348,
       "comments": 79,
       "shares": 483
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 14280,
+      "views": 14383,
       "likes": 973,
       "comments": 21,
       "shares": 259,
@@ -492,21 +525,21 @@
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 9982,
+      "views": 10052,
       "likes": 495,
       "comments": 29,
       "shares": 57
     },
     {
       "title": "Conta da blitz",
-      "views": 7959,
+      "views": 7995,
       "likes": 183,
       "comments": 11,
       "shares": 26
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6591,
+      "views": 6612,
       "likes": 468,
       "comments": 20,
       "shares": 104
@@ -521,21 +554,21 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 4297,
+      "views": 4331,
       "likes": 253,
       "comments": 10,
       "shares": 65
     },
     {
       "title": "Salário mínimo R$ 1.743",
-      "views": 4199,
+      "views": 4207,
       "likes": 62,
       "comments": 11,
       "shares": 8
     },
     {
       "title": "Mané Buchada/deputado",
-      "views": 4055,
+      "views": 4059,
       "likes": 81,
       "comments": 12,
       "shares": 19,
@@ -543,49 +576,57 @@
     },
     {
       "title": "Trajanão/Praça Ageu",
-      "views": 3796,
+      "views": 3852,
       "likes": 166,
       "comments": 6,
       "shares": 33
     },
     {
+      "title": "Caulim de Juazeirinho",
+      "views": 3595,
+      "likes": 19,
+      "comments": 1,
+      "shares": 2,
+      "partial": true
+    },
+    {
       "title": "Água R$ 100 por 1.000 litros",
-      "views": 3418,
+      "views": 3506,
       "likes": 100,
       "comments": 5,
       "shares": 9
     },
     {
       "title": "Resposta ao José",
-      "views": 2631,
+      "views": 2644,
       "likes": 149,
       "comments": 13,
       "shares": 37
     },
     {
       "title": "Mpox",
-      "views": 2032,
+      "views": 2039,
       "likes": 79,
       "comments": 8,
       "shares": 34
     },
     {
       "title": "Pix taxado? Alberto/mercadinho",
-      "views": 1955,
+      "views": 1968,
       "likes": 21,
       "comments": 7,
       "shares": 2
     },
     {
       "title": "Campina Grande",
-      "views": 1400,
+      "views": 1404,
       "likes": 32,
       "comments": 2,
       "shares": 4
     },
     {
       "title": "Cartório PB 2027",
-      "views": 1087,
+      "views": 1088,
       "likes": 12,
       "comments": 1,
       "shares": 2,
@@ -595,11 +636,11 @@
   "challenge": {
     "title": "Desafio 1M no Facebook",
     "goal": 1000000,
-    "current": 1647,
+    "current": 4760,
     "start": "2026-12-23",
     "end": "2027-01-22",
-    "daysLeft": 28,
-    "updatedAt": "2026-12-25T20:31:00-03:00",
-    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 1.647 = views do post da água (23/12 19h20), único novo após o aceite."
+    "daysLeft": 27,
+    "updatedAt": "2026-12-26T08:48:00-03:00",
+    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 4.760 = água (1.651, 23/12) + caulim (3.109, 25/12), posts novos após o aceite."
   }
 }
