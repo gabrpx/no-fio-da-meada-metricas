@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-27T14:58:32-03:00",
+  "updatedAt": "2026-12-27T20:37:22-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Tarde de 27/12: vídeo novo da lore Bevilacqua (hoje) em 544 somadas (FB 411 + TikTok 126 + YouTube 7). Salário novo (26/12) em 3.421 somadas. Caulim em 4.612 somadas. Imposto no topo com 287.800 somadas (229K FB + 58.8K TikTok, arredondados). Foto do empreendedor 57.694 somadas.",
+  "highlight": "Noite de 27/12: lore Bevilacqua (hoje) saltou para 4.432 somadas (FB 3.853 + TikTok 503 + YouTube 76; à tarde eram 544). Salário novo (26/12) em 3.436 somadas. Caulim em 4.656 somadas. Imposto no topo com 287.900 somadas (229K FB + 58.9K TikTok, arredondados). Foto do empreendedor 57.894 somadas.",
   "caveats": [
-    "Coleta da tarde de 27/12/2026 (Facebook ~14h44 via conector; YouTube ~14h48–14h49; TikTok ~14h54–14h55), America/Fortaleza. Nenhum número estimado.",
-    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 229K (=229.000); TikTok Imposto 58.8K (=58.800), Foto do empreendedor 25.5K (=25.500), Origem 14.5K (=14.500), Chico/BR-230 15.3K (=15.300) e Caixa 10.1K (=10.100); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 10.9K (=10.900).",
+    "Coleta da noite de 27/12/2026 (Facebook ~20h32 via conector; TikTok e YouTube ~20h33–20h36 no navegador), America/Fortaleza. Nenhum número estimado.",
+    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 229K (=229.000); TikTok Imposto 58.9K (=58.900), Foto do empreendedor 25.7K (=25.700), Origem 14.6K (=14.600), Chico/BR-230 15.4K (=15.400) e Caixa 10.2K (=10.200); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 10.9K (=10.900).",
     "Cobertura maior que o fechamento de 26/12 por vídeo novo de 27/12 (lore Bevilacqua nas 3 plataformas): Facebook 22 vídeos, TikTok 20 visíveis na grade (inclui o duplicado de Escolas, 8 views) e YouTube 9 shorts. Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos.",
-    "Facebook: seguidores 631. Insights de 28 dias (29/11–26/12): 312K views e 251K espectadores únicos (arredondados), 19.392 engajamentos incluindo cliques, 630 novos seguidores.",
+    "Facebook: seguidores 636. Insights de 28 dias (29/11–26/12): 312K views e 251K espectadores únicos (arredondados), 19.392 engajamentos incluindo cliques, 630 novos seguidores.",
     "TikTok: views reconferidas na grade (Imposto fixado no topo); curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; Bevilacqua, caulim, salário novo e duplicado de Escolas sem esses números coletados.",
     "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.064 e 1.090 views.",
     "Seguidores somados: Facebook + TikTok + YouTube (3 inscritos visíveis).",
-    "YouTube: soma individual dos 9 shorts (2.567); total do Sobre exibe 2.594 visualizações; ambos transcritos como exibidos e a soma do painel usa os shorts.",
-    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.655 + caulim 3.691 + salário novo 3.173 + Bevilacqua 411 = 8.930).",
+    "YouTube: soma individual dos 9 shorts (2.648); total do Sobre exibe 2.594 visualizações; ambos transcritos como exibidos e a soma do painel usa os shorts.",
+    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.655 + caulim 3.691 + salário novo 3.173 + Bevilacqua 3.853 = 12.372).",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 470521,
-    "followers": 1404,
-    "likes": 18528,
-    "comments": 954,
-    "shares": 4031
+    "views": 475419,
+    "followers": 1413,
+    "likes": 18553,
+    "comments": 958,
+    "shares": 4036
   },
   "previousDay": {
     "date": "2026-12-26",
@@ -42,7 +42,7 @@
         "followers": 3
       }
     },
-    "coverageNote": "Cobertura maior que o fechamento de 26/12 por vídeo novo de 27/12 (lore Bevilacqua: FB 411 + TikTok 126 + YouTube 7 = 544 views são vídeo novo, não crescimento dos já medidos; Facebook 21→22 vídeos, TikTok 19→20 visíveis, YouTube 8→9 shorts). Restante puxado pelo salário novo de 26/12 (FB 978→3.173; TikTok 42→117; YouTube 60→131), pelo Imposto (FB 228K→229K; TikTok 58,5K→58,8K, arredondados) e pela foto do empreendedor (FB 31.894→32.194; TikTok 25,2K→25,5K)."
+    "coverageNote": "Cobertura maior que o fechamento de 26/12 por vídeo novo de 27/12 (lore Bevilacqua: FB 3.853 + TikTok 503 + YouTube 76 = 4.432 views são vídeo novo, não crescimento dos já medidos; Facebook 21→22 vídeos, TikTok 19→20 visíveis, YouTube 8→9 shorts). Restante puxado pelo salário novo de 26/12 (FB 978→3.173; TikTok 42→124; YouTube 60→139), pelo Imposto (FB 228K→229K; TikTok 58,5K→58,9K, arredondados) e pela foto do empreendedor (FB 31.894→32.194; TikTok 25,2K→25,7K)."
   },
   "platforms": [
     {
@@ -50,22 +50,22 @@
       "name": "Facebook",
       "handle": "No fio da Meada",
       "color": "#F2A007",
-      "followers": 631,
-      "views": 313459,
-      "likes": 8433,
-      "comments": 623,
-      "shares": 2396,
-      "note": "Últimos 28 dias (29/11–26/12, insights): 312K views (arredondado), 251K espectadores únicos (arredondado), 19.392 engajamentos incluindo cliques, 630 novos seguidores. Imposto exibido arredondado como 229K. Vídeo novo da lore Bevilacqua (27/12 13h06) em 411 views; salário (26/12) em 3.173; caulim em 3.691; deputado × diarista em 23.483, água em 1.655 e foto do empreendedor em 32.194. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
+      "followers": 636,
+      "views": 316901,
+      "likes": 8458,
+      "comments": 627,
+      "shares": 2401,
+      "note": "Últimos 28 dias (29/11–26/12, insights): 312K views (arredondado), 251K espectadores únicos (arredondado), 19.392 engajamentos incluindo cliques, 630 novos seguidores. Imposto exibido arredondado como 229K. Vídeo novo da lore Bevilacqua (27/12 13h06) em 3.853 views (saltou de 411 na coleta da tarde); salário (26/12) em 3.173; caulim em 3.691; deputado × diarista em 23.483, água em 1.655 e foto do empreendedor em 32.194. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
       "videos": [
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre (novo)",
           "url": "https://facebook.com/reel/1183093627769888/",
-          "views": 411,
-          "likes": 2,
-          "comments": 2,
-          "shares": 0,
+          "views": 3853,
+          "likes": 27,
+          "comments": 6,
+          "shares": 5,
           "saves": 0,
-          "newFollowers": 0
+          "newFollowers": 4
         },
         {
           "title": "Salário caiu, mas já tinha dono (novo)",
@@ -284,18 +284,18 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 770,
+      "followers": 774,
       "profileLikes": 10900,
-      "views": 154495,
+      "views": 155870,
       "likes": 10095,
       "comments": 331,
       "shares": 1635,
-      "note": "20 vídeos visíveis na grade medidos (inclui lore Bevilacqua de 27/12 com 126 views, caulim, salário novo de 26/12 com 117 views e o duplicado de Escolas com 8 views); Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 10.9K (arredondado). Views reconferidas na grade em 27/12 à tarde; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; Bevilacqua, caulim, salário novo e duplicado de Escolas sem curtidas/comentários coletados.",
+      "note": "20 vídeos visíveis na grade medidos (inclui lore Bevilacqua de 27/12 com 503 views, caulim com 636, salário novo de 26/12 com 124 views e o duplicado de Escolas com 8 views); Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 10.9K (arredondado). Views reconferidas na grade em 27/12 à noite; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; Bevilacqua, caulim, salário novo e duplicado de Escolas sem curtidas/comentários coletados.",
       "videos": [
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7724017482092121352",
-          "views": 126,
+          "views": 503,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -304,7 +304,7 @@
         {
           "title": "Salário caiu, mas já tinha dono (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723670109272722696",
-          "views": 117,
+          "views": 124,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -313,7 +313,7 @@
         {
           "title": "Caulim de Juazeirinho (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723407649907248391",
-          "views": 596,
+          "views": 636,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -322,7 +322,7 @@
         {
           "title": "Água R$ 100 por 1.000 litros (novo)",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722630997451230516",
-          "views": 1744,
+          "views": 1769,
           "likes": 80,
           "comments": 0,
           "shares": 9,
@@ -331,7 +331,7 @@
         {
           "title": "Deputado R$ 46.366 × diarista",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722513635423096065",
-          "views": 558,
+          "views": 561,
           "likes": 9,
           "comments": 0,
           "shares": 0,
@@ -340,7 +340,7 @@
         {
           "title": "Foto do empreendedor/carro e moto apreendidos",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722208590307642644",
-          "views": 25500,
+          "views": 25700,
           "likes": 907,
           "comments": 17,
           "shares": 48,
@@ -349,7 +349,7 @@
         {
           "title": "Pix taxado? Alberto/mercadinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721906050869366024",
-          "views": 285,
+          "views": 287,
           "likes": 9,
           "comments": 1,
           "shares": 1,
@@ -358,7 +358,7 @@
         {
           "title": "Salário mínimo R$ 1.743",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721796872234470676",
-          "views": 486,
+          "views": 487,
           "likes": 16,
           "comments": 1,
           "shares": 0,
@@ -367,7 +367,7 @@
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721434149780753685",
-          "views": 3345,
+          "views": 3417,
           "likes": 155,
           "comments": 6,
           "shares": 33,
@@ -376,7 +376,7 @@
         {
           "title": "Campina Grande",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721225410142326037",
-          "views": 574,
+          "views": 576,
           "likes": 26,
           "comments": 1,
           "shares": 2,
@@ -385,7 +385,7 @@
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 7681,
+          "views": 7876,
           "likes": 172,
           "comments": 10,
           "shares": 26,
@@ -394,7 +394,7 @@
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1796,
+          "views": 1804,
           "likes": 78,
           "comments": 7,
           "shares": 34,
@@ -403,7 +403,7 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719709404706131218",
-          "views": 58800,
+          "views": 58900,
           "likes": 4967,
           "comments": 118,
           "shares": 482,
@@ -412,7 +412,7 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 4310,
+          "views": 4332,
           "likes": 252,
           "comments": 10,
           "shares": 65,
@@ -421,7 +421,7 @@
         {
           "title": "Juazeirinho sem agência da Caixa",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719183540386123029",
-          "views": 10100,
+          "views": 10200,
           "likes": 493,
           "comments": 28,
           "shares": 57,
@@ -430,7 +430,7 @@
         {
           "title": "Origem de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718979433243151624",
-          "views": 14500,
+          "views": 14600,
           "likes": 973,
           "comments": 21,
           "shares": 259,
@@ -439,7 +439,7 @@
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 6336,
+          "views": 6353,
           "likes": 466,
           "comments": 20,
           "shares": 104,
@@ -448,7 +448,7 @@
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2333,
+          "views": 2337,
           "likes": 147,
           "comments": 13,
           "shares": 36,
@@ -457,7 +457,7 @@
         {
           "title": "Chico/blitz BR-230",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718224531093048584",
-          "views": 15300,
+          "views": 15400,
           "likes": 1345,
           "comments": 78,
           "shares": 479,
@@ -480,26 +480,26 @@
       "handle": "@NoFioDa_Meada",
       "color": "#1B5E3A",
       "followers": 3,
-      "views": 2567,
+      "views": 2648,
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. 3 inscritos visíveis. 9 shorts visíveis (lore Bevilacqua de 27/12 com 7 views, caulim e salário novo de 26/12 incluídos; salário com 131 views na grade); deputado × diarista exibido como 1,2 mil (arredondado). Total do Sobre exibe 2.594 visualizações nesta coleta, acima da soma dos shorts; ambos transcritos como exibidos, sem estimativa. Soma usada no painel: soma individual dos shorts.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. 3 inscritos visíveis. 9 shorts visíveis (lore Bevilacqua de 27/12 com 76 views, caulim com 329 e salário novo de 26/12 com 139 views); deputado × diarista exibido como 1,2 mil (arredondado). Total do Sobre exibe 2.594 visualizações nesta coleta, abaixo da soma dos shorts (2.648); ambos transcritos como exibidos, sem estimativa. Soma usada no painel: soma individual dos shorts.",
       "videos": [
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre (novo)",
           "url": "https://www.youtube.com/shorts/UgNZ15RlF_w",
-          "views": 7
+          "views": 76
         },
         {
           "title": "R$ 2.000 de salário: sobram só R$ 100 no fim do mês?",
           "url": "https://www.youtube.com/shorts/OqOAHfvHOHM",
-          "views": 131
+          "views": 139
         },
         {
           "title": "Caulim de Juazeirinho (novo)",
           "url": "https://www.youtube.com/shorts/W0NzVgv0bHM",
-          "views": 325
+          "views": 329
         },
         {
           "title": "Deputado R$ 46.366 × diarista",
@@ -537,35 +537,35 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 287800,
+      "views": 287900,
       "likes": 11615,
       "comments": 608,
       "shares": 2505
     },
     {
       "title": "Foto do empreendedor/carro e moto apreendidos",
-      "views": 57694,
+      "views": 57894,
       "likes": 1864,
       "comments": 71,
       "shares": 155
     },
     {
       "title": "Deputado R$ 46.366 × diarista",
-      "views": 25241,
+      "views": 25244,
       "likes": 537,
       "comments": 35,
       "shares": 224
     },
     {
       "title": "Chico/blitz BR-230",
-      "views": 15999,
+      "views": 16099,
       "likes": 1348,
       "comments": 79,
       "shares": 483
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 14587,
+      "views": 14687,
       "likes": 973,
       "comments": 21,
       "shares": 259,
@@ -573,21 +573,21 @@
     },
     {
       "title": "Juazeirinho sem agência da Caixa",
-      "views": 10331,
+      "views": 10431,
       "likes": 495,
       "comments": 29,
       "shares": 59
     },
     {
       "title": "Conta da blitz",
-      "views": 8224,
+      "views": 8419,
       "likes": 183,
       "comments": 11,
       "shares": 26
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6669,
+      "views": 6686,
       "likes": 468,
       "comments": 20,
       "shares": 104
@@ -602,7 +602,7 @@
     },
     {
       "title": "Caulim de Juazeirinho",
-      "views": 4612,
+      "views": 4656,
       "likes": 23,
       "comments": 1,
       "shares": 2,
@@ -610,17 +610,32 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 4432,
+      "views": 4454,
       "likes": 253,
       "comments": 10,
       "shares": 65
     },
     {
+      "title": "Lore Bevilacqua/R$ 2,10 no cofre",
+      "views": 4432,
+      "likes": 27,
+      "comments": 6,
+      "shares": 5,
+      "partial": true
+    },
+    {
       "title": "Salário mínimo R$ 1.743",
-      "views": 4215,
+      "views": 4216,
       "likes": 62,
       "comments": 11,
       "shares": 8
+    },
+    {
+      "title": "Trajanão/Praça Ageu",
+      "views": 4104,
+      "likes": 166,
+      "comments": 6,
+      "shares": 33
     },
     {
       "title": "Mané Buchada/deputado",
@@ -631,22 +646,15 @@
       "partial": true
     },
     {
-      "title": "Trajanão/Praça Ageu",
-      "views": 4032,
-      "likes": 166,
-      "comments": 6,
-      "shares": 33
-    },
-    {
       "title": "Água R$ 100 por 1.000 litros",
-      "views": 3693,
+      "views": 3718,
       "likes": 100,
       "comments": 5,
       "shares": 9
     },
     {
       "title": "Salário caiu, mas já tinha dono",
-      "views": 3421,
+      "views": 3436,
       "likes": 19,
       "comments": 2,
       "shares": 0,
@@ -654,28 +662,28 @@
     },
     {
       "title": "Resposta ao José",
-      "views": 2653,
+      "views": 2657,
       "likes": 149,
       "comments": 13,
       "shares": 37
     },
     {
       "title": "Mpox",
-      "views": 2058,
+      "views": 2066,
       "likes": 79,
       "comments": 8,
       "shares": 34
     },
     {
       "title": "Pix taxado? Alberto/mercadinho",
-      "views": 1983,
+      "views": 1985,
       "likes": 21,
       "comments": 7,
       "shares": 2
     },
     {
       "title": "Campina Grande",
-      "views": 1411,
+      "views": 1413,
       "likes": 32,
       "comments": 2,
       "shares": 4
@@ -687,24 +695,16 @@
       "comments": 1,
       "shares": 2,
       "partial": true
-    },
-    {
-      "title": "Lore Bevilacqua/R$ 2,10 no cofre",
-      "views": 544,
-      "likes": 2,
-      "comments": 2,
-      "shares": 0,
-      "partial": true
     }
   ],
   "challenge": {
     "title": "Desafio 1M no Facebook",
     "goal": 1000000,
-    "current": 8930,
+    "current": 12372,
     "start": "2026-12-23",
     "end": "2027-01-22",
     "daysLeft": 26,
-    "updatedAt": "2026-12-27T14:58:32-03:00",
-    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 8.930 = água (1.655, 23/12) + caulim (3.691, 25/12) + salário novo (3.173, 26/12) + lore Bevilacqua (411, 27/12), posts novos após o aceite."
+    "updatedAt": "2026-12-27T20:37:22-03:00",
+    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 12.372 = água (1.655, 23/12) + caulim (3.691, 25/12) + salário novo (3.173, 26/12) + lore Bevilacqua (3.853, 27/12), posts novos após o aceite."
   }
 }
