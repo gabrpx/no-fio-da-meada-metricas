@@ -1,24 +1,25 @@
 {
-  "updatedAt": "2026-12-28T14:45:00-03:00",
+  "updatedAt": "2026-12-28T20:33:00-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Tarde de 28/12: passagem intermunicipal PB em 562 somadas (FB 408 + TikTok 154). Lore Bevilacqua em 4.853 somadas (FB 4.019 + TikTok 738 + YouTube 96 da manhã). Imposto no topo com 289.100 somadas (230K FB + 59,1K TikTok, arredondados). Foto do empreendedor 58.327 somadas. YouTube bloqueado nesta coleta; valores da manhã mantidos.",
+  "highlight": "Noite de 28/12 (fechamento): passagem intermunicipal PB em 1.147 somadas (FB 993 + TikTok 154 da tarde). Lore Bevilacqua em 4.868 somadas (FB 4.019 + TikTok 738 da tarde + YouTube 111). Imposto no topo com 289.100 somadas (230K FB + 59,1K TikTok da tarde, arredondados). TikTok com 790 seguidores; grade bloqueada por CAPTCHA à noite, views por vídeo mantidas da tarde.",
   "caveats": [
-    "Coleta da tarde de 28/12/2026 (Facebook ~14h43 via conector; TikTok ~14h43–14h45 no navegador), America/Fortaleza. Nenhum número estimado.",
-    "YouTube bloqueou a coleta da tarde (página 'Sorry...' por consultas automatizadas); mantidos os últimos valores válidos da manhã de 28/12/2026 às 08h46 (3 inscritos, soma dos 9 shorts 2.672, Sobre 2.706), rotulados com essa data, sem estimativa.",
-    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 230K (=230.000); TikTok Imposto 59,1K (=59.100), Foto do empreendedor 25,9K (=25.900), Origem 14,7K (=14.700), Chico/BR-230 15,5K (=15.500) e Caixa 10,3K (=10.300); YouTube deputado 1,2 mil (=1.200, manhã). Curtidas do perfil do TikTok exibidas como 11K (=11.000).",
-    "Cobertura maior que o fechamento de 27/12 por vídeo novo de 28/12 (passagem intermunicipal PB no Facebook e no TikTok, sem short no YouTube na coleta da manhã): Facebook 23 vídeos, TikTok 21 visíveis na grade (inclui o duplicado de Escolas, 8 views) e YouTube 9 shorts (manhã). Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos.",
+    "Coleta da noite de 28/12/2026 (Facebook ~20h30–20h32 via conector; TikTok e YouTube ~20h32–20h33 no navegador), America/Fortaleza. Nenhum número estimado.",
+    "TikTok: grade de vídeos bloqueada à noite por CAPTCHA ('Drag the slider to fit the puzzle'); seguidores (790) e curtidas do perfil (11,1K) lidos no cabeçalho, mas views por vídeo mantidas da coleta da tarde de 28/12 às 14h45, rotuladas com essa data, sem estimativa. Não foi possível verificar vídeo novo na grade à noite.",
+    "YouTube coletado à noite sem bloqueio: 3 inscritos, 9 shorts, soma dos shorts 2.695 e total do Sobre 2.721. Sem short novo de 28/12 (passagem PB não está no YouTube).",
+    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 230K (=230.000); TikTok (tarde) Imposto 59,1K (=59.100), Foto do empreendedor 25,9K (=25.900), Origem 14,7K (=14.700), Chico/BR-230 15,5K (=15.500) e Caixa 10,3K (=10.300); YouTube deputado 1,2 mil (=1.200). Curtidas do perfil do TikTok exibidas como 11,1K (=11.100).",
+    "Cobertura maior que o fechamento de 27/12 por vídeo novo de 28/12 (passagem intermunicipal PB no Facebook e no TikTok, sem short no YouTube): Facebook 23 vídeos, TikTok 21 visíveis na grade da tarde (inclui o duplicado de Escolas, 8 views) e YouTube 9 shorts. Foto do Facebook de 22/12 11h40 (0 views) fora da soma de vídeos.",
     "Facebook: seguidores 639. Insights de 28 dias (30/11–27/12): 318K views e 256K espectadores únicos (arredondados), 19.547 engajamentos incluindo cliques, 639 novos seguidores.",
-    "TikTok: views reconferidas na grade (Imposto fixado no topo); curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; passagem, Bevilacqua, caulim, salário novo e duplicado de Escolas sem esses números coletados.",
-    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.065 e 1.090 views.",
-    "Seguidores somados: Facebook + TikTok + YouTube (3 inscritos visíveis, manhã).",
-    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.655 + caulim 3.702 + salário novo 3.188 + Bevilacqua 4.019 + passagem 408 = 12.972).",
+    "TikTok: curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; passagem, Bevilacqua, caulim, salário novo e duplicado de Escolas sem esses números coletados.",
+    "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok (tarde); fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.065 e 1.090 views.",
+    "Seguidores somados: Facebook + TikTok + YouTube (3 inscritos visíveis).",
+    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite (água 1.655 + caulim 3.702 + salário novo 3.188 + Bevilacqua 4.019 + passagem 993 = 13.557).",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube, não coletados, e Instagram, fora deste painel)."
   ],
   "totals": {
-    "views": 479661,
-    "followers": 1424,
+    "views": 480269,
+    "followers": 1432,
     "likes": 18598,
-    "comments": 963,
+    "comments": 964,
     "shares": 4044
   },
   "previousDay": {
@@ -42,7 +43,7 @@
         "followers": 3
       }
     },
-    "coverageNote": "Cobertura maior que o fechamento de 27/12 por vídeo novo de 28/12 (passagem intermunicipal PB: FB 408 + TikTok 154 = 562 views são vídeo novo, não crescimento dos já medidos; Facebook 22→23 vídeos, TikTok 20→21 visíveis, YouTube segue 9 shorts da coleta da manhã, pois bloqueou à tarde). Parte do salto é arredondamento da plataforma: Imposto FB 229K→230K e TikTok 58,9K→59,1K, foto TikTok 25,7K→25,9K, Caixa 10,2K→10,3K, Origem 14,6K→14,7K e Chico/BR-230 15,4K→15,5K."
+    "coverageNote": "Cobertura maior que o fechamento de 27/12 por vídeo novo de 28/12 (passagem intermunicipal PB: FB 993 + TikTok 154 da tarde = 1.147 views são vídeo novo, não crescimento dos já medidos; Facebook 22→23 vídeos, TikTok 20→21 visíveis na tarde, YouTube segue 9 shorts). Views do TikTok são da tarde de 28/12 (grade bloqueada por CAPTCHA à noite; seguidores 790 lidos à noite). Parte do salto é arredondamento da plataforma: Imposto FB 229K→230K e TikTok 58,9K→59,1K, foto TikTok 25,7K→25,9K, Caixa 10,2K→10,3K, Origem 14,6K→14,7K e Chico/BR-230 15,4K→15,5K."
   },
   "platforms": [
     {
@@ -51,18 +52,18 @@
       "handle": "No fio da Meada",
       "color": "#F2A007",
       "followers": 639,
-      "views": 318810,
+      "views": 319395,
       "likes": 8503,
-      "comments": 632,
+      "comments": 633,
       "shares": 2409,
-      "note": "Últimos 28 dias (30/11–27/12, insights): 318K views (arredondado), 256K espectadores únicos (arredondado), 19.547 engajamentos incluindo cliques, 639 novos seguidores. Imposto exibido arredondado como 230K. Vídeo da passagem intermunicipal PB (28/12 08h33) em 408 views; lore Bevilacqua (27/12) em 4.019; salário (26/12) em 3.188; caulim em 3.702; deputado × diarista em 23.558, água em 1.655 e foto do empreendedor em 32.427. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
+      "note": "Últimos 28 dias (30/11–27/12, insights): 318K views (arredondado), 256K espectadores únicos (arredondado), 19.547 engajamentos incluindo cliques, 639 novos seguidores. Imposto exibido arredondado como 230K. Vídeo da passagem intermunicipal PB (28/12 08h33) em 993 views; lore Bevilacqua (27/12) em 4.019; salário (26/12) em 3.188; caulim em 3.702; deputado × diarista em 23.558, água em 1.655 e foto do empreendedor em 32.427. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
       "videos": [
         {
           "title": "Passagem intermunicipal PB +4,82% (novo)",
           "url": "https://facebook.com/reel/1214479984377118/",
-          "views": 408,
+          "views": 993,
           "likes": 0,
-          "comments": 1,
+          "comments": 2,
           "shares": 0,
           "saves": 0,
           "newFollowers": 0
@@ -294,13 +295,13 @@
       "name": "TikTok",
       "handle": "@no.fio.da.meada",
       "color": "#D64533",
-      "followers": 782,
-      "profileLikes": 11000,
+      "followers": 790,
+      "profileLikes": 11100,
       "views": 158179,
       "likes": 10095,
       "comments": 331,
       "shares": 1635,
-      "note": "21 vídeos visíveis na grade medidos (inclui passagem intermunicipal PB de 28/12 com 154 views, lore Bevilacqua com 738, caulim com 742, salário novo de 26/12 com 139 views e o duplicado de Escolas com 8 views); Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas do perfil exibidas como 11K (arredondado). Views reconferidas na grade em 28/12 à tarde; curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; passagem, Bevilacqua, caulim, salário novo e duplicado de Escolas sem curtidas/comentários coletados.",
+      "note": "Seguidores 790 e curtidas do perfil 11,1K (arredondado) lidos no cabeçalho na noite de 28/12; grade de vídeos bloqueada por CAPTCHA à noite, então as views por vídeo são as da tarde de 28/12 (21 vídeos visíveis, inclui passagem intermunicipal PB com 154 views, lore Bevilacqua com 738, caulim com 742, salário novo de 26/12 com 139 views e o duplicado de Escolas com 8 views); Mané Buchada/deputado e Cartório PB não visíveis na grade da tarde. Curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12; passagem, Bevilacqua, caulim, salário novo e duplicado de Escolas sem curtidas/comentários coletados.",
       "videos": [
         {
           "title": "Passagem intermunicipal PB +4,82% (novo)",
@@ -499,16 +500,16 @@
       "handle": "@NoFioDa_Meada",
       "color": "#1B5E3A",
       "followers": 3,
-      "views": 2672,
+      "views": 2695,
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. YouTube bloqueou a coleta da tarde de 28/12 (página 'Sorry...' por consultas automatizadas); mantidos os últimos valores válidos da manhã de 28/12/2026 às 08h46: 3 inscritos visíveis, 9 shorts (lore Bevilacqua 96, caulim 330, salário novo 142; deputado × diarista 1,2 mil arredondado), soma dos shorts 2.672 e total do Sobre 2.706. Sem estimativa.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Coleta da noite de 28/12 sem bloqueio: 3 inscritos visíveis, 9 shorts (lore Bevilacqua 111, caulim 333, salário novo 142; deputado × diarista 1,2 mil arredondado), soma dos shorts 2.695 e total do Sobre 2.721. Sem short novo de 28/12.",
       "videos": [
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre (novo)",
           "url": "https://www.youtube.com/shorts/UgNZ15RlF_w",
-          "views": 96
+          "views": 111
         },
         {
           "title": "R$ 2.000 de salário: sobram só R$ 100 no fim do mês?",
@@ -518,7 +519,7 @@
         {
           "title": "Caulim de Juazeirinho (novo)",
           "url": "https://www.youtube.com/shorts/W0NzVgv0bHM",
-          "views": 330
+          "views": 333
         },
         {
           "title": "Deputado R$ 46.366 × diarista",
@@ -528,12 +529,12 @@
         {
           "title": "Água R$ 100 por 1.000 litros",
           "url": "https://www.youtube.com/shorts/LeMIX9-1u-A",
-          "views": 294
+          "views": 296
         },
         {
           "title": "Você passa todo dia pelo lugar onde Juazeirinho nasceu",
           "url": "https://www.youtube.com/shorts/13qBK_xAHHY",
-          "views": 87
+          "views": 90
         },
         {
           "title": "Em época de política, tinha vale-gasolina",
@@ -584,7 +585,7 @@
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 14787,
+      "views": 14790,
       "likes": 973,
       "comments": 21,
       "shares": 259,
@@ -621,7 +622,7 @@
     },
     {
       "title": "Lore Bevilacqua/R$ 2,10 no cofre",
-      "views": 4853,
+      "views": 4868,
       "likes": 30,
       "comments": 6,
       "shares": 5,
@@ -629,7 +630,7 @@
     },
     {
       "title": "Caulim de Juazeirinho",
-      "views": 4774,
+      "views": 4777,
       "likes": 23,
       "comments": 1,
       "shares": 2,
@@ -666,7 +667,7 @@
     },
     {
       "title": "Água R$ 100 por 1.000 litros",
-      "views": 3769,
+      "views": 3771,
       "likes": 100,
       "comments": 5,
       "shares": 9
@@ -708,30 +709,30 @@
       "shares": 4
     },
     {
+      "title": "Passagem intermunicipal PB +4,82%",
+      "views": 1147,
+      "likes": 0,
+      "comments": 2,
+      "shares": 0,
+      "partial": true
+    },
+    {
       "title": "Cartório PB 2027",
       "views": 1090,
       "likes": 12,
       "comments": 1,
       "shares": 2,
       "partial": true
-    },
-    {
-      "title": "Passagem intermunicipal PB +4,82%",
-      "views": 562,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "partial": true
     }
   ],
   "challenge": {
     "title": "Desafio 1M no Facebook",
     "goal": 1000000,
-    "current": 12972,
+    "current": 13557,
     "start": "2026-12-23",
     "end": "2027-01-22",
     "daysLeft": 25,
-    "updatedAt": "2026-12-28T14:45:00-03:00",
-    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 12.972 = água (1.655, 23/12) + caulim (3.702, 25/12) + salário novo (3.188, 26/12) + lore Bevilacqua (4.019, 27/12) + passagem PB (408, 28/12), posts novos após o aceite."
+    "updatedAt": "2026-12-28T20:33:00-03:00",
+    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 13.557 = água (1.655, 23/12) + caulim (3.702, 25/12) + salário novo (3.188, 26/12) + lore Bevilacqua (4.019, 27/12) + passagem PB (993, 28/12), posts novos após o aceite."
   }
 }
