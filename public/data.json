@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-30T20:31:00-03:00",
+  "updatedAt": "2026-12-31T08:46:12-03:00",
   "timezone": "America/Fortaleza",
-  "highlight": "Fechamento de 30/12: 491.096 views e 1.455 seguidores somados. Facebook 325.322/644, TikTok 162.802/808 e YouTube 2.972/3. Sem vídeo novo hoje; os 3 de 29/12 somam no Facebook cesta JP 1.551, botijão PB 1.394 e escala 6x1 885.",
+  "highlight": "Manhã de 31/12: 492.459 views e 1.455 seguidores somados. Facebook 326.397/644. TikTok 163.078/808 e YouTube 2.984/3. Sem vídeo novo; Imposto do Facebook virou 232K arredondado.",
   "caveats": [
-    "Coleta da noite de 30/12/2026, fechamento do dia (Facebook ~20h28 via conector; TikTok e YouTube ~20h29–20h30 no navegador), America/Fortaleza. Nenhum número estimado.",
-    "TikTok: grade completa sem CAPTCHA, 24 vídeos. Views somadas 162.802; seguidores 808 e curtidas do perfil 11,3K (arredondado).",
-    "YouTube: 3 inscritos, 12 shorts, soma dos shorts 2.972 e total do Sobre 2.944 (defasado). Deputado × diarista mantido em 1.251 exatas conferidas à tarde abrindo o Short (grade mostra 1,2 mil); +51 vs. coletas anteriores a 30/12 é refinamento de medição, não crescimento.",
-    "Facebook: 644 seguidores, 26 vídeos. Insights de 28 dias (02/12–29/12): 323K views e 260K espectadores únicos (arredondados), 19.710 engajamentos incluindo cliques, 645 novos seguidores.",
-    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 231K (=231.000); TikTok Imposto 59,4K (=59.400), Foto do empreendedor 26,3K (=26.300), Origem 15,1K (=15.100), Chico/BR-230 15,8K (=15.800) e Caixa 10,6K (=10.600). Curtidas do perfil do TikTok exibidas como 11,3K (=11.300).",
-    "Cobertura maior que o fechamento de 29/12 só no TikTok: 21→24 vídeos (os 3 novos de 29/12 não estavam medidos no fechamento, cuja grade estava bloqueada por CAPTCHA e usou views da tarde). Facebook (26 vídeos) e YouTube (12 shorts) com a mesma cobertura; no YouTube, +51 é refinamento (deputado exato 1.251 vs. 1,2 mil arredondado).",
+    "Coleta da manhã de 31/12/2026 (Facebook ~08h41 via conector; TikTok e YouTube ~08h42–08h45 no navegador), America/Fortaleza. Nenhum número estimado.",
+    "TikTok: grade completa sem CAPTCHA, 24 vídeos. Views somadas 163078; seguidores 808 e curtidas do perfil 11,3K (arredondado).",
+    "YouTube: 3 inscritos, 12 shorts, soma dos shorts 2984 e total do Sobre 2.974. Deputado × diarista mantido em 1.251 exatas conferidas em 30/12 abrindo o Short (grade mostra 1,2 mil). Primeira leitura da grade veio desalinhada na segunda fileira e foi reconferida cartão a cartão antes de gravar.",
+    "Facebook: 644 seguidores, 26 vídeos. Insights de 28 dias (03/12–30/12): 326K views e 261K espectadores únicos (arredondados), 19.793 engajamentos incluindo cliques, 646 novos seguidores.",
+    "Views arredondadas pela plataforma entram assim nas somas: Facebook Imposto 232K (=232.000); TikTok Imposto 59,4K (=59.400), Foto do empreendedor 26,3K (=26.300), Origem 15,1K (=15.100), Chico/BR-230 15,9K (=15.900) e Caixa 10,6K (=10.600). Curtidas do perfil do TikTok exibidas como 11,3K (=11.300). Parte do salto do Facebook vs. fechamento de 30/12 é o arredondamento do Imposto (231K→232K = +1.000 na soma).",
+    "Mesma cobertura do fechamento de 30/12 nas 3 plataformas (Facebook 26 vídeos, TikTok 24, YouTube 12 shorts); sem vídeo novo.",
     "TikTok: curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12, sem reabrir cada um; vídeos novos sem essas métricas.",
     "Mané Buchada/deputado e Cartório PB seguem não visíveis na grade do TikTok; fora da soma do TikTok, sem estimativa. No Facebook seguem com 4.065 e 1.090 views.",
     "Seguidores somados: Facebook + TikTok + YouTube (3 inscritos visíveis).",
-    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite, incluindo os 3 de 29/12 (3.830).",
+    "Desafio 1M: contador do painel não reconferido nesta coleta; current = soma dos posts novos do Facebook após o aceite, incluindo os 3 de 29/12.",
     "Ranking com + indica plataforma não medida para aquele vídeo (inclui curtidas/comentários do YouTube não coletados e Instagram fora deste painel)."
   ],
   "totals": {
-    "views": 491096,
+    "views": 492459,
     "followers": 1455,
-    "likes": 18675,
+    "likes": 18679,
     "comments": 968,
-    "shares": 4058
+    "shares": 4059
   },
   "previousDay": {
-    "date": "2026-12-29",
-    "label": "vs. ontem (fechamento de 29/12)",
+    "date": "2026-12-30",
+    "label": "vs. ontem (fechamento de 30/12)",
     "totals": {
-      "views": 485727,
-      "followers": 1447
+      "views": 491096,
+      "followers": 1455
     },
     "platforms": {
       "facebook": {
-        "views": 322019,
-        "followers": 643
+        "views": 325322,
+        "followers": 644
       },
       "tiktok": {
-        "views": 160869,
-        "followers": 801
+        "views": 162802,
+        "followers": 808
       },
       "youtube": {
-        "views": 2839,
+        "views": 2972,
         "followers": 3
       }
     },
-    "coverageNote": "Cobertura maior que o fechamento de 29/12 só no TikTok (21→24 vídeos): os 3 vídeos de 29/12 entraram na medição na manhã de 30/12; no fechamento a grade estava bloqueada por CAPTCHA e as views do TikTok eram as da tarde, sem os novos. Parte do salto do TikTok é cobertura, não crescimento dos antigos. No YouTube, +51 é refinamento de medição (deputado × diarista exato 1.251 vs. 1,2 mil arredondado nas coletas anteriores). Arredondamentos TikTok desde o fechamento: Imposto 59,3K→59,4K, foto 26,1K→26,2K, Origem 14,9K→15,1K, Chico/BR-230 15,7K→15,8K e Caixa 10,4K→10,5K."
+    "coverageNote": "Mesma cobertura do fechamento de 30/12 nas 3 plataformas (Facebook 26 vídeos, TikTok 24, YouTube 12 shorts), sem vídeo novo. Parte do salto do Facebook é arredondamento: Imposto 231K→232K soma +1.000 de uma vez; no TikTok, Chico/BR-230 15,8K→15,9K soma +100 arredondado."
   },
   "platforms": [
     {
@@ -52,16 +52,16 @@
       "handle": "No fio da Meada",
       "color": "#F2A007",
       "followers": 644,
-      "views": 325322,
-      "likes": 8580,
+      "views": 326397,
+      "likes": 8584,
       "comments": 637,
-      "shares": 2423,
-      "note": "Últimos 28 dias (02/12–29/12, insights): 323K views (arredondado), 260K espectadores únicos (arredondado), 19.710 engajamentos incluindo cliques, 645 novos seguidores. Noite de 30/12 (fechamento): 644 seguidores e 26 vídeos; os 3 de 29/12 somam 3.830 views (cesta JP 1.551, botijão PB 1.394, escala 6x1/42h 885). Imposto exibido arredondado como 231K. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
+      "shares": 2424,
+      "note": "Últimos 28 dias (03/12–30/12, insights): 326K views (arredondado), 261K espectadores únicos (arredondado), 19.793 engajamentos incluindo cliques, 646 novos seguidores. Manhã de 31/12: 644 seguidores e 26 vídeos; os 3 de 29/12 somam 3.856 views (cesta JP 1.553, botijão PB 1.418, escala 6x1/42h 885). Imposto exibido arredondado como 232K. Foto publicada 22/12 às 11h40 com 0 views não entra na soma de vídeos.",
       "videos": [
         {
           "title": "Botijão de gás PB R$ 110–130",
           "url": "https://facebook.com/reel/1208491501689071/",
-          "views": 1394,
+          "views": 1418,
           "likes": 5,
           "comments": 1,
           "shares": 0,
@@ -71,7 +71,7 @@
         {
           "title": "Cesta básica JP R$ 736,85/100h",
           "url": "https://facebook.com/reel/1525211436207857/",
-          "views": 1551,
+          "views": 1553,
           "likes": 14,
           "comments": 0,
           "shares": 3,
@@ -91,7 +91,7 @@
         {
           "title": "Passagem intermunicipal PB +4,82%",
           "url": "https://facebook.com/reel/1214479984377118/",
-          "views": 1724,
+          "views": 1725,
           "likes": 0,
           "comments": 2,
           "shares": 0,
@@ -101,7 +101,7 @@
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre",
           "url": "https://facebook.com/reel/1183093627769888/",
-          "views": 4054,
+          "views": 4056,
           "likes": 30,
           "comments": 6,
           "shares": 5,
@@ -111,7 +111,7 @@
         {
           "title": "Salário caiu, mas já tinha dono",
           "url": "https://facebook.com/reel/1741593654651914/",
-          "views": 3216,
+          "views": 3224,
           "likes": 19,
           "comments": 2,
           "shares": 0,
@@ -121,7 +121,7 @@
         {
           "title": "Caulim de Juazeirinho",
           "url": "https://facebook.com/reel/1494718362858126/",
-          "views": 3706,
+          "views": 3707,
           "likes": 23,
           "comments": 1,
           "shares": 2,
@@ -141,7 +141,7 @@
         {
           "title": "Deputado R$ 46.366 × diarista",
           "url": "https://facebook.com/reel/1168155469454656/",
-          "views": 23625,
+          "views": 23630,
           "likes": 528,
           "comments": 35,
           "shares": 225,
@@ -151,8 +151,8 @@
         {
           "title": "Foto do empreendedor/carro e moto apreendidos",
           "url": "https://facebook.com/reel/29881898541406846/",
-          "views": 32646,
-          "likes": 972,
+          "views": 32677,
+          "likes": 973,
           "comments": 55,
           "shares": 108,
           "saves": 22,
@@ -171,7 +171,7 @@
         {
           "title": "Salário mínimo R$ 1.743 (repost)",
           "url": "https://facebook.com/reel/1715491923304146/",
-          "views": 1913,
+          "views": 1914,
           "likes": 27,
           "comments": 5,
           "shares": 4,
@@ -261,11 +261,11 @@
         {
           "title": "Imposto Pop/R15/S 1000 RR",
           "url": "https://facebook.com/reel/1344291294556954/",
-          "views": 231000,
-          "likes": 6731,
+          "views": 232000,
+          "likes": 6734,
           "comments": 494,
-          "shares": 2040,
-          "saves": 409,
+          "shares": 2041,
+          "saves": 410,
           "newFollowers": 442
         },
         {
@@ -327,16 +327,16 @@
       "color": "#D64533",
       "followers": 808,
       "profileLikes": 11300,
-      "views": 162802,
+      "views": 163078,
       "likes": 10095,
       "comments": 331,
       "shares": 1635,
-      "note": "Noite de 30/12 (fechamento), sem CAPTCHA: 808 seguidores, curtidas do perfil 11,3K (arredondado) e grade completa com 24 vídeos (os 3 de 29/12: escala 6x1 175, botijão PB 171, cesta JP 168), soma 162.802 views. Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12 (vídeos novos sem essas métricas).",
+      "note": "Manhã de 31/12, sem CAPTCHA: 808 seguidores, curtidas do perfil 11,3K (arredondado) e grade completa com 24 vídeos (os 3 de 29/12: escala 6x1 179, botijão PB 178, cesta JP 175), soma 163078 views. Mané Buchada/deputado e Cartório PB seguem não visíveis na grade. Curtidas/comentários/compartilhamentos por vídeo mantidos da coleta da manhã de 24/12 (vídeos novos sem essas métricas).",
       "videos": [
         {
           "title": "Botijão de gás PB R$ 110–130",
           "url": "https://www.tiktok.com/@no.fio.da.meada",
-          "views": 171,
+          "views": 178,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -345,7 +345,7 @@
         {
           "title": "Cesta básica JP R$ 736,85/100h",
           "url": "https://www.tiktok.com/@no.fio.da.meada",
-          "views": 168,
+          "views": 175,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -354,7 +354,7 @@
         {
           "title": "Escala 6x1/42h",
           "url": "https://www.tiktok.com/@no.fio.da.meada",
-          "views": 175,
+          "views": 179,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -363,7 +363,7 @@
         {
           "title": "Passagem intermunicipal PB +4,82%",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7724318421139180818",
-          "views": 272,
+          "views": 284,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -372,7 +372,7 @@
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7724017482092121352",
-          "views": 1161,
+          "views": 1189,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -381,7 +381,7 @@
         {
           "title": "Salário caiu, mas já tinha dono",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723670109272722696",
-          "views": 156,
+          "views": 158,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -390,7 +390,7 @@
         {
           "title": "Caulim de Juazeirinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7723407649907248391",
-          "views": 841,
+          "views": 855,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -399,7 +399,7 @@
         {
           "title": "Água R$ 100 por 1.000 litros",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7722630997451230516",
-          "views": 1967,
+          "views": 1977,
           "likes": 80,
           "comments": 0,
           "shares": 9,
@@ -426,7 +426,7 @@
         {
           "title": "Pix taxado? Alberto/mercadinho",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721906050869366024",
-          "views": 300,
+          "views": 302,
           "likes": 9,
           "comments": 1,
           "shares": 1,
@@ -435,7 +435,7 @@
         {
           "title": "Salário mínimo R$ 1.743",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721796872234470676",
-          "views": 494,
+          "views": 495,
           "likes": 16,
           "comments": 1,
           "shares": 0,
@@ -444,7 +444,7 @@
         {
           "title": "Trajanão/Praça Ageu",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7721434149780753685",
-          "views": 3779,
+          "views": 3827,
           "likes": 155,
           "comments": 6,
           "shares": 33,
@@ -462,7 +462,7 @@
         {
           "title": "Conta da blitz",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7720608982334852360",
-          "views": 9788,
+          "views": 9797,
           "likes": 172,
           "comments": 10,
           "shares": 26,
@@ -471,7 +471,7 @@
         {
           "title": "Mpox",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719737256344308993",
-          "views": 1833,
+          "views": 1834,
           "likes": 78,
           "comments": 7,
           "shares": 34,
@@ -489,7 +489,7 @@
         {
           "title": "Escolas/ficar ou sair",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7719526619890666770",
-          "views": 4519,
+          "views": 4541,
           "likes": 252,
           "comments": 10,
           "shares": 65,
@@ -516,7 +516,7 @@
         {
           "title": "Eleição/blitz vale-gasolina",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718650451826085127",
-          "views": 6459,
+          "views": 6465,
           "likes": 466,
           "comments": 20,
           "shares": 104,
@@ -525,7 +525,7 @@
         {
           "title": "Resposta ao José",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718531329624657170",
-          "views": 2357,
+          "views": 2360,
           "likes": 147,
           "comments": 13,
           "shares": 36,
@@ -534,7 +534,7 @@
         {
           "title": "Chico/blitz BR-230",
           "url": "https://www.tiktok.com/@no.fio.da.meada/video/7718224531093048584",
-          "views": 15800,
+          "views": 15900,
           "likes": 1345,
           "comments": 78,
           "shares": 479,
@@ -557,26 +557,26 @@
       "handle": "@NoFioDa_Meada",
       "color": "#1B5E3A",
       "followers": 3,
-      "views": 2972,
+      "views": 2984,
       "likes": null,
       "comments": null,
       "shares": null,
-      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Noite de 30/12 (fechamento): 3 inscritos, 12 shorts (escala 6x1 174, cesta JP 26, botijão 10; deputado × diarista 1.251 exatas conferidas à tarde abrindo o Short, grade arredonda 1,2 mil), soma dos shorts 2.972 e total do Sobre 2.944.",
+      "note": "Canal Na ponta da caneta, entrou em 11/12/2026. Manhã de 31/12: 3 inscritos, 12 shorts (escala 6x1 179, cesta JP 27, botijão 11; deputado × diarista mantido em 1.251 exatas conferidas em 30/12 abrindo o Short, grade arredonda 1,2 mil), soma dos shorts 2984 e total do Sobre 2.974.",
       "videos": [
         {
           "title": "Botijão na Paraíba: R$ 110 a R$ 130 e completo varia R$ 75",
           "url": "https://www.youtube.com/@NoFioDa_Meada",
-          "views": 10
+          "views": 11
         },
         {
           "title": "João Pessoa: cesta de R$ 736,85 leva 100 horas de trabalho",
           "url": "https://www.youtube.com/@NoFioDa_Meada",
-          "views": 26
+          "views": 27
         },
         {
           "title": "Escala 6x1 acabou: 42 horas e duas folgas sem cortar salário?",
           "url": "https://www.youtube.com/@NoFioDa_Meada",
-          "views": 174
+          "views": 179
         },
         {
           "title": "Lore Bevilacqua/R$ 2,10 no cofre",
@@ -586,7 +586,7 @@
         {
           "title": "R$ 2.000 de salário: sobram só R$ 100 no fim do mês?",
           "url": "https://www.youtube.com/shorts/OqOAHfvHOHM",
-          "views": 142
+          "views": 144
         },
         {
           "title": "Caulim de Juazeirinho",
@@ -606,7 +606,7 @@
         {
           "title": "Você passa todo dia pelo lugar onde Juazeirinho nasceu",
           "url": "https://www.youtube.com/shorts/13qBK_xAHHY",
-          "views": 97
+          "views": 100
         },
         {
           "title": "Em época de política, tinha vale-gasolina",
@@ -629,35 +629,35 @@
   "ranking": [
     {
       "title": "Imposto Pop/R15/S 1000 RR",
-      "views": 290400,
-      "likes": 11698,
+      "views": 291400,
+      "likes": 11701,
       "comments": 612,
-      "shares": 2522
+      "shares": 2523
     },
     {
       "title": "Foto do empreendedor/carro e moto apreendidos",
-      "views": 58946,
-      "likes": 1879,
+      "views": 58977,
+      "likes": 1880,
       "comments": 72,
       "shares": 156
     },
     {
       "title": "Deputado R$ 46.366 × diarista",
-      "views": 25450,
+      "views": 25455,
       "likes": 537,
       "comments": 35,
       "shares": 225
     },
     {
       "title": "Chico/blitz BR-230",
-      "views": 16501,
+      "views": 16601,
       "likes": 1348,
       "comments": 79,
       "shares": 483
     },
     {
       "title": "Origem de Juazeirinho",
-      "views": 15197,
+      "views": 15200,
       "likes": 973,
       "comments": 21,
       "shares": 259,
@@ -672,14 +672,14 @@
     },
     {
       "title": "Conta da blitz",
-      "views": 10331,
+      "views": 10340,
       "likes": 183,
       "comments": 11,
       "shares": 26
     },
     {
       "title": "Eleição/blitz vale-gasolina",
-      "views": 6794,
+      "views": 6800,
       "likes": 468,
       "comments": 20,
       "shares": 104
@@ -694,7 +694,7 @@
     },
     {
       "title": "Lore Bevilacqua/R$ 2,10 no cofre",
-      "views": 5329,
+      "views": 5359,
       "likes": 30,
       "comments": 6,
       "shares": 5,
@@ -702,7 +702,7 @@
     },
     {
       "title": "Caulim de Juazeirinho",
-      "views": 4880,
+      "views": 4895,
       "likes": 23,
       "comments": 1,
       "shares": 2,
@@ -710,21 +710,21 @@
     },
     {
       "title": "Escolas/ficar ou sair",
-      "views": 4641,
+      "views": 4655,
       "likes": 253,
       "comments": 10,
       "shares": 65
     },
     {
       "title": "Trajanão/Praça Ageu",
-      "views": 4466,
+      "views": 4514,
       "likes": 166,
       "comments": 6,
       "shares": 33
     },
     {
       "title": "Salário mínimo R$ 1.743",
-      "views": 4231,
+      "views": 4233,
       "likes": 62,
       "comments": 11,
       "shares": 8
@@ -739,14 +739,14 @@
     },
     {
       "title": "Água R$ 100 por 1.000 litros",
-      "views": 3919,
+      "views": 3929,
       "likes": 100,
       "comments": 5,
       "shares": 9
     },
     {
       "title": "Salário caiu, mas já tinha dono",
-      "views": 3514,
+      "views": 3526,
       "likes": 19,
       "comments": 2,
       "shares": 0,
@@ -754,36 +754,36 @@
     },
     {
       "title": "Resposta ao José",
-      "views": 2678,
+      "views": 2681,
       "likes": 149,
       "comments": 13,
       "shares": 37
     },
     {
       "title": "Mpox",
-      "views": 2095,
+      "views": 2096,
       "likes": 79,
       "comments": 8,
       "shares": 34
     },
     {
-      "title": "Pix taxado? Alberto/mercadinho",
-      "views": 2000,
-      "likes": 21,
-      "comments": 7,
-      "shares": 2
-    },
-    {
       "title": "Passagem intermunicipal PB +4,82%",
-      "views": 1996,
+      "views": 2009,
       "likes": 0,
       "comments": 2,
       "shares": 0,
       "partial": true
     },
     {
+      "title": "Pix taxado? Alberto/mercadinho",
+      "views": 2002,
+      "likes": 21,
+      "comments": 7,
+      "shares": 2
+    },
+    {
       "title": "Cesta básica JP R$ 736,85/100h",
-      "views": 1745,
+      "views": 1755,
       "likes": 14,
       "comments": 0,
       "shares": 3,
@@ -791,7 +791,7 @@
     },
     {
       "title": "Botijão de gás PB R$ 110–130",
-      "views": 1575,
+      "views": 1607,
       "likes": 5,
       "comments": 1,
       "shares": 0,
@@ -806,7 +806,7 @@
     },
     {
       "title": "Escala 6x1/42h",
-      "views": 1234,
+      "views": 1243,
       "likes": 2,
       "comments": 2,
       "shares": 0,
@@ -824,11 +824,11 @@
   "challenge": {
     "title": "Desafio 1M no Facebook",
     "goal": 1000000,
-    "current": 18185,
+    "current": 18223,
     "start": "2026-12-23",
     "end": "2027-01-22",
-    "daysLeft": 23,
-    "updatedAt": "2026-12-30T20:31:00-03:00",
-    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 18.185 = água r$ 100 por 1.000 litros (1.655, 23/12) + caulim de juazeirinho (3.706, 25/12) + salário caiu, mas já tinha dono (3.216, 26/12) + lore bevilacqua (4.054, 27/12) + passagem intermunicipal pb +4,82% (1.724, 28/12) + escala 6x1 (885, 29/12) + cesta básica jp r$ 736,85 (1.551, 29/12) + botijão de gás pb r$ 110–130 (1.394, 29/12), posts novos após o aceite."
+    "daysLeft": 22,
+    "updatedAt": "2026-12-31T08:46:12-03:00",
+    "note": "Só contam views em posts novos e originais no Facebook. Antigo, crosspost e reutilizado não contam. Contador do painel não reconferido nesta coleta; 18223 = água r$ 100 por 1.000 litros (1.655. 23/12) + caulim de juazeirinho (3.707. 25/12) + salário caiu. mas já tinha dono (3.224. 26/12) + lore bevilacqua/r$ 2.10 no cofre (4.056. 27/12) + passagem intermunicipal pb +4.82% (1.725. 28/12) + escala 6x1/42h (885. 29/12) + cesta básica jp r$ 736.85/100h (1.553. 29/12) + botijão de gás pb r$ 110–130 (1.418. 29/12), posts novos após o aceite."
   }
 }
